@@ -1,0 +1,862 @@
+{
+ "meta": {
+  "as_of": "2026-11-30",
+  "last_update": "2026-11-30T10:10:47Z",
+  "update_note": "1 action added (Save the Children / EU early warning programme); regional outlook refreshed",
+  "next_update": "every 5 days"
+ },
+ "outlook": [
+  {
+   "label": "Global outlook",
+   "text": "NOAA CPC (12 Nov): strong-to-very strong El Niño likely through Jan–Mar 2027, about a 60% chance of a historic event.",
+   "source": "NOAA CPC",
+   "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
+  },
+  {
+   "label": "Regional outlook",
+   "text": "ASEAN Specialised Meteorological Centre (5 Nov): high chance of above-normal temperatures over most of Southeast Asia for Nov 2026–Jan 2027, with a slightly higher chance of below-normal rainfall in southeastern parts of the mainland.",
+   "source": "ASMC",
+   "url": "https://asmc.asean.org/asmc-seasonal-outlook/"
+  },
+  {
+   "label": "National",
+   "text": "MOWRAM expects El Niño to persist through February 2027. NCDM: drought affected 302,121 ha of rice between January and September 2026.",
+   "source": "Cambodianess",
+   "url": "https://cambodianess.com/article/natural-disasters-79-people-dead-18000-rice-field-hectares-destroyed-since-january"
+  }
+ ],
+ "observations": [
+  {
+   "title": "Water comes first",
+   "text": "Most government actions so far focus on storing and rationing water. MOWRAM, MRD, MISTI and the Prime Minister all put household drinking water ahead of dry-season rice."
+  },
+  {
+   "title": "Funding not yet quantified",
+   "text": "The NCSD working group is mobilising funds for El Niño, but no national El Niño budget or appeal amount has been published so far."
+  },
+  {
+   "title": "Limited pre-arranged financing",
+   "text": "The Anticipation Hub lists one active drought anticipatory-action framework for Cambodia (FAO: 11,500 people, US$500,000). A regional EU-funded Save the Children early-action programme with a crisis modifier also covers Cambodia. Cambodia is not among the 22 priority countries of the June 2026 FAO–WFP global El Niño anticipatory action appeal."
+  },
+  {
+   "title": "Irrigation coverage",
+   "text": "Dry-season irrigation covers about 600,000 ha, roughly 20% of the rice crop (CAPRED, Sept 2026). This limits how many farmers water-storage measures can protect."
+  }
+ ],
+ "themes": [
+  {
+   "key": "water",
+   "label": "Water & early warning"
+  },
+  {
+   "key": "agri",
+   "label": "Agriculture & inputs"
+  },
+  {
+   "key": "health",
+   "label": "Health, nutrition & WASH"
+  },
+  {
+   "key": "sp",
+   "label": "Social protection & finance"
+  },
+  {
+   "key": "coord",
+   "label": "Coordination & funding"
+  },
+  {
+   "key": "analysis",
+   "label": "Monitoring & analysis"
+  }
+ ],
+ "groups": [
+  {
+   "key": "gov",
+   "label": "Government – national"
+  },
+  {
+   "key": "sub",
+   "label": "Government – provincial"
+  },
+  {
+   "key": "un",
+   "label": "UN agencies"
+  },
+  {
+   "key": "dp",
+   "label": "Development partners & IFIs"
+  },
+  {
+   "key": "ngo",
+   "label": "NGOs, Red Cross & research"
+  }
+ ],
+ "actors": [
+  {
+   "key": "pm",
+   "name": "Office of the Prime Minister",
+   "group": "gov"
+  },
+  {
+   "key": "mowram",
+   "name": "Ministry of Water Resources & Meteorology (MOWRAM)",
+   "group": "gov"
+  },
+  {
+   "key": "maff",
+   "name": "Ministry of Agriculture, Forestry & Fisheries (MAFF)",
+   "group": "gov"
+  },
+  {
+   "key": "moe",
+   "name": "Ministry of Environment / NCSD",
+   "group": "gov"
+  },
+  {
+   "key": "mrd",
+   "name": "Ministry of Rural Development (MRD)",
+   "group": "gov"
+  },
+  {
+   "key": "misti",
+   "name": "Ministry of Industry, Science, Technology & Innovation (MISTI)",
+   "group": "gov"
+  },
+  {
+   "key": "ncdm",
+   "name": "National Committee for Disaster Management (NCDM)",
+   "group": "gov"
+  },
+  {
+   "key": "ardb",
+   "name": "Agricultural & Rural Development Bank (ARDB)",
+   "group": "gov"
+  },
+  {
+   "key": "pursat",
+   "name": "Pursat Provincial Administration",
+   "group": "sub"
+  },
+  {
+   "key": "fao",
+   "name": "FAO",
+   "group": "un"
+  },
+  {
+   "key": "wfp",
+   "name": "WFP",
+   "group": "un"
+  },
+  {
+   "key": "unicef",
+   "name": "UNICEF",
+   "group": "un"
+  },
+  {
+   "key": "adb",
+   "name": "Asian Development Bank (ADB)",
+   "group": "dp"
+  },
+  {
+   "key": "aus",
+   "name": "Australia (DFAT)",
+   "group": "dp"
+  },
+  {
+   "key": "jica",
+   "name": "AIIB & JICA (co-financing with ADB)",
+   "group": "dp"
+  },
+  {
+   "key": "crc",
+   "name": "Cambodian Red Cross",
+   "group": "ngo"
+  },
+  {
+   "key": "gd",
+   "name": "GiveDirectly",
+   "group": "ngo"
+  },
+  {
+   "key": "pin",
+   "name": "People in Need (PIN)",
+   "group": "ngo"
+  },
+  {
+   "key": "capred",
+   "name": "CAPRED",
+   "group": "ngo"
+  },
+  {
+   "key": "stc",
+   "name": "Save the Children",
+   "group": "ngo"
+  },
+  {
+   "key": "eu",
+   "name": "European Union (EU)",
+   "group": "dp"
+  }
+ ],
+ "actions": [
+  {
+   "id": "a001",
+   "label": "Heat & drought readiness",
+   "actors": [
+    "pm"
+   ],
+   "date": "2026-11-21",
+   "title": "Ordered stronger preparations for drought and extreme heat",
+   "text": "Prime Minister Hun Manet told authorities to step up preparations for dry-season drought and extreme heat. Ministries were instructed to strengthen disaster response, protect farmers and secure emergency funding.",
+   "themes": [
+    "coord",
+    "water"
+   ],
+   "status": "Directive",
+   "headline_only": false,
+   "flood_related": false,
+   "source": "Bernama",
+   "url": "https://www.bernama.com/en/world/news.php?id=2637398"
+  },
+  {
+   "id": "a002",
+   "label": "Seed & water priority",
+   "actors": [
+    "pm",
+    "maff",
+    "mowram",
+    "mrd"
+   ],
+   "date": "2026-10-30",
+   "title": "Drinking water first, then dry-season rice",
+   "text": "In flood-hit Battambang, the Prime Minister told MAFF to deliver rice and crop seed, MOWRAM to repair irrigation and store floodwater for the dry season, and rural development to rebuild roads. With El Niño expected to last to February 2027, household drinking water takes priority. More than 10,000 families each received 100 kg of rice seed and KHR 100,000.",
+   "themes": [
+    "water",
+    "agri",
+    "sp"
+   ],
+   "status": "Directive",
+   "headline_only": false,
+   "flood_related": false,
+   "source": "Jianhua Daily",
+   "url": "https://jianhuadaily.com/20261030/376052"
+  },
+  {
+   "id": "a003",
+   "label": "Disaster risk coordination",
+   "actors": [
+    "pm",
+    "ncdm"
+   ],
+   "date": "2026-10-11",
+   "title": "National Disaster Day call for joint risk management",
+   "text": "NCDM was asked to strengthen inter-ministerial disaster risk management. Families were urged to keep home emergency kits, with attention to children, older people and pregnant women.",
+   "themes": [
+    "coord"
+   ],
+   "status": "Directive",
+   "headline_only": false,
+   "flood_related": false,
+   "source": "Cambodianess",
+   "url": "https://cambodianess.com/article/pm-urges-stronger-disaster-preparedness"
+  },
+  {
+   "id": "a004",
+   "label": "Water rationing",
+   "actors": [
+    "mowram"
+   ],
+   "date": "2026-10-20",
+   "title": "Water conservation order: households before dry-season rice",
+   "text": "MOWRAM expects El Niño to weaken rainfall through February 2027. Provincial water departments must conserve water in reservoirs and lakes, assess supplies and plan use, putting household needs ahead of dry-season rice and other crops.",
+   "themes": [
+    "water"
+   ],
+   "status": "In effect",
+   "headline_only": false,
+   "flood_related": false,
+   "source": "Cambodianess",
+   "url": "https://cambodianess.com/article/cambodia-urges-water-conservation-as-el-nino-persists"
+  },
+  {
+   "id": "a005",
+   "label": "River basin planning",
+   "actors": [
+    "mowram",
+    "adb"
+   ],
+   "date": "2026-11-15",
+   "title": "River basin consultations for a resilient basin masterplan",
+   "text": "With ADB support, MOWRAM consulted nearly 500 stakeholders across 12 river basins, with workshops from 28 October to 4 November in Kampong Thom, Siem Reap, Battambang and Pursat. Inputs feed the Cambodia Resilient River Basin Masterplan; the next round is planned for February 2027.",
+   "themes": [
+    "water",
+    "coord"
+   ],
+   "status": "Ongoing",
+   "headline_only": false,
+   "flood_related": false,
+   "source": "News of Bahrain (citing Kiripost)",
+   "url": "https://www.newsofbahrain.com/en/article/cambodia-braces-for-el-nino-as-water-crisis-deepens"
+  },
+  {
+   "id": "a006",
+   "label": "Joint infrastructure group",
+   "actors": [
+    "mowram",
+    "mrd"
+   ],
+   "date": "2026-11-21",
+   "title": "Joint working group on resilient water infrastructure",
+   "text": "MOWRAM, MRD and the Ministry of Public Works agreed six points on 10 November, including shared GIS data, reconstruction planned around MOWRAM's 2026 hydrological data and a joint technical working group for site inspections.",
+   "themes": [
+    "water",
+    "coord"
+   ],
+   "status": "Agreed",
+   "headline_only": false,
+   "flood_related": false,
+   "source": "Construction & Property",
+   "url": "https://construction-property.com/three-key-ministries-convene-to-strategize-flood-recovery-and-resilient-infrastructure-upgrades/"
+  },
+  {
+   "id": "a007",
+   "label": "Farm machinery, agromet",
+   "actors": [
+    "maff",
+    "fao"
+   ],
+   "date": "2026-11-20",
+   "title": "Machinery and agromet support under the PEARL project",
+   "text": "MAFF and FAO announced machinery for more than 16,000 farmers in 73 cooperatives and six agricultural communities in Kampong Thom, Preah Vihear, Oddar Meanchey and Siem Reap, including 34 tractors, 17 combine harvesters and 10 drying yards. The Green Climate Fund-financed project also runs 20 agrometeorological stations.",
+   "themes": [
+    "agri",
+    "water"
+   ],
+   "status": "Delivered",
+   "headline_only": false,
+   "flood_related": false,
+   "source": "Cambodianess",
+   "url": "https://cambodianess.com/article/farming-communities-get-agricultural-machinery-support"
+  },
+  {
+   "id": "a008",
+   "label": "Recovery seed",
+   "actors": [
+    "maff"
+   ],
+   "date": "2026-11-20",
+   "title": "Recovery rice seed ready for farmers",
+   "text": "The Agriculture Ministry says recovery rice seed is ready. MOWRAM's notice says El Niño will persist through February 2027 and urges water conservation.",
+   "themes": [
+    "agri"
+   ],
+   "status": "Ready",
+   "headline_only": false,
+   "flood_related": false,
+   "source": "CamboJA News",
+   "url": "https://cambojanews.com/smallholder-farmers-face-polycrisis-from-el-nino-unreliable-irrigation-and-rising-costs/"
+  },
+  {
+   "id": "a009",
+   "label": "Crop insurance",
+   "actors": [
+    "maff"
+   ],
+   "date": "2026-10-05",
+   "title": "Crop insurance and solar irrigation for modern cooperatives",
+   "text": "MAFF is considering buying crop insurance for about 6,000 families in its Modern Agricultural Community programme. Only one of Cambodia's 40 insurers currently offers crop insurance.",
+   "themes": [
+    "agri",
+    "sp"
+   ],
+   "status": "Under consideration",
+   "headline_only": false,
+   "flood_related": false,
+   "source": "Cambodianess",
+   "url": "https://cambodianess.com/article/climate-risks-push-cambodia-to-consider-crop-insurance-for-farmers"
+  },
+  {
+   "id": "a010",
+   "label": "Preparedness directives",
+   "actors": [
+    "moe"
+   ],
+   "date": "2026-11-11",
+   "title": "National El Niño roundtable sets preparedness directives",
+   "text": "At a 5 November roundtable with more than 200 participants, Environment Minister and NCSD Chair Eang Sophalleth asked institutions to assess risks monthly by sector and region. Sub-national administrations must check stored water and plan supplies for vulnerable residents, schools and health centres. Farmers are to be advised how much land to cultivate. The government says vulnerable families have been identified for food, nutrition and social protection support, with heat-protection measures for students and patients.",
+   "themes": [
+    "coord",
+    "water",
+    "health",
+    "sp"
+   ],
+   "status": "Directive",
+   "headline_only": false,
+   "flood_related": false,
+   "source": "Cambodianess",
+   "url": "https://cambodianess.com/article/cambodia-prioritizes-health-and-water-to-mitigate-el-nino-impacts"
+  },
+  {
+   "id": "a011",
+   "label": "Fund mobilisation",
+   "actors": [
+    "moe"
+   ],
+   "date": "2026-11-12",
+   "title": "NCSD working group to mobilise El Niño funds",
+   "text": "The National Council for Sustainable Development formed a working group to mobilise funds and plan action on water storage, wildlife and forest fires, aligned with NDC 3.0. No amount has been announced.",
+   "themes": [
+    "coord"
+   ],
+   "status": "Established",
+   "headline_only": false,
+   "flood_related": false,
+   "source": "Cambodianess",
+   "url": "https://cambodianess.com/index.php/article/cambodia-to-mobilize-funds-to-tackle-el-nino-threats"
+  },
+  {
+   "id": "a012",
+   "label": "Partner cooperation request",
+   "actors": [
+    "moe",
+    "fao"
+   ],
+   "date": "2026-11-04",
+   "title": "Request to FAO and Germany; proposed joint preparedness platform",
+   "text": "The Environment Minister asked FAO and Germany for renewed joint commitments on resources and technology. He proposed a platform for joint disaster preparedness and response, and the ministry is weighing stricter fire-use rules and protection of water sources in protected areas.",
+   "themes": [
+    "coord",
+    "water"
+   ],
+   "status": "Proposed",
+   "headline_only": false,
+   "flood_related": false,
+   "source": "The Star",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/04/cambodia-seeks-international-cooperation-to-prepare-for-climate-change-el-nio"
+  },
+  {
+   "id": "a013",
+   "label": "Mitigation measures",
+   "actors": [
+    "moe"
+   ],
+   "date": "2026-11-19",
+   "title": "MoE issues measures to mitigate potential El Niño impacts",
+   "text": "Ministry of Environment mitigation measures, followed on 21 November by a call to protect biodiversity from El Niño threats.",
+   "themes": [
+    "water",
+    "coord"
+   ],
+   "status": "Issued",
+   "headline_only": true,
+   "flood_related": false,
+   "source": "Khmer Times",
+   "url": "https://www.khmertimeskh.com/502060157/moe-issues-measures-to-mitigate-potential-el-nino-impacts"
+  },
+  {
+   "id": "a014",
+   "label": "Climate finance advocacy",
+   "actors": [
+    "moe"
+   ],
+   "date": "2026-11-18",
+   "title": "Call for simpler access to climate finance at COP31",
+   "text": "The Environment Minister told COP31 that El Niño-linked heat, drought and water shortages threaten food security and rural livelihoods. He backed at least US$300 billion a year in climate finance for developing countries and simpler, direct access to the Green Climate Fund.",
+   "themes": [
+    "coord"
+   ],
+   "status": "Statement",
+   "headline_only": false,
+   "flood_related": false,
+   "source": "Cambodianess",
+   "url": "https://cambodianess.com/article/cambodia-urges-greater-climate-finance-at-cop31"
+  },
+  {
+   "id": "a015",
+   "label": "Rural water supply",
+   "actors": [
+    "mrd"
+   ],
+   "date": "2026-11-02",
+   "title": "Rural water supply preparedness in 25 provinces",
+   "text": "Minister Chhay Rithisen told the 25 provincial rural development departments to identify El Niño-affected areas, priority zones and vulnerable groups (older people, pregnant women, people with disabilities, children) and to prepare water sources for a proactive response.",
+   "themes": [
+    "water",
+    "health"
+   ],
+   "status": "Directive",
+   "headline_only": false,
+   "flood_related": false,
+   "source": "AKP",
+   "url": "https://www.akp.gov.kh/post/detail/385398"
+  },
+  {
+   "id": "a016",
+   "label": "Water supply monitoring",
+   "actors": [
+    "misti"
+   ],
+   "date": "2026-11-05",
+   "title": "Weekly reporting by water supply operators",
+   "text": "From a 3 November meeting, water operators must report weekly on source conditions, remaining water as a share of capacity and how many days supply can last, and finish maintenance while rain can still refill sources. The ministry is mapping high- and moderate-risk areas among Cambodia's 418 water providers.",
+   "themes": [
+    "water",
+    "health"
+   ],
+   "status": "In effect",
+   "headline_only": false,
+   "flood_related": false,
+   "source": "Cambodianess",
+   "url": "https://cambodianess.com/article/cambodia-takes-steps-to-protect-water-supplies-from-el-nino-risks"
+  },
+  {
+   "id": "a017",
+   "label": "Water sector conference",
+   "actors": [
+    "misti",
+    "aus"
+   ],
+   "date": "2026-10-27",
+   "title": "Cambodian Water Conference with Australian support",
+   "text": "MISTI, the Cambodian Water Supply Association and the Australian Embassy held the sixth Cambodian Water Conference (26–27 October, over 350 attendees). Australia says its support has helped 1.3 million Cambodians access piped water.",
+   "themes": [
+    "water",
+    "health",
+    "coord"
+   ],
+   "status": "Held",
+   "headline_only": false,
+   "flood_related": false,
+   "source": "The Star (Phnom Penh Post/ANN)",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/10/27/cambodia-and-australia-strengthen-cooperation-on-water-security-amid-climate-pressures"
+  },
+  {
+   "id": "a018",
+   "label": "Water-climate funding",
+   "actors": [
+    "aus"
+   ],
+   "date": "2026-11-11",
+   "title": "Kingdom, Australia back $24M water and climate programme",
+   "text": "Reported joint water and climate programme.",
+   "themes": [
+    "water",
+    "coord"
+   ],
+   "status": "Announced",
+   "headline_only": true,
+   "flood_related": false,
+   "source": "Khmer Times",
+   "url": "https://www.khmertimeskh.com/502054470/kingdom-australia-back-24m-water-and-climate-programme"
+  },
+  {
+   "id": "a019",
+   "label": "Disaster relief",
+   "actors": [
+    "ncdm",
+    "crc"
+   ],
+   "date": "2026-10-18",
+   "title": "Disaster tracking and relief with the Cambodian Red Cross",
+   "text": "NCDM reports drought affected 302,121 ha of rice and destroyed 15,028 ha between January and September. NCDM and the Cambodian Red Cross gave US$311,950 to 6,514 windstorm-hit families and aided 12,000 flood-hit families.",
+   "themes": [
+    "analysis",
+    "sp"
+   ],
+   "status": "Ongoing",
+   "headline_only": false,
+   "flood_related": false,
+   "source": "Cambodianess",
+   "url": "https://cambodianess.com/article/natural-disasters-79-people-dead-18000-rice-field-hectares-destroyed-since-january"
+  },
+  {
+   "id": "a020",
+   "label": "Early warning roadmap",
+   "actors": [
+    "ncdm",
+    "wfp"
+   ],
+   "date": "2025-11-20",
+   "title": "National Early Warnings for All roadmap 2025–2028",
+   "text": "The Government and WFP launched the national EW4All roadmap. A funding gap of US$22.7 million (about 41% of estimated cost) remained at launch. WFP is setting up a coordination platform with UNDP, FAO, IFAD and the World Bank.",
+   "themes": [
+    "water",
+    "coord"
+   ],
+   "status": "Ongoing framework",
+   "headline_only": false,
+   "flood_related": false,
+   "source": "UN in Cambodia",
+   "url": "https://cambodia.un.org/en/node/305671"
+  },
+  {
+   "id": "a021",
+   "label": "Rice mill credit",
+   "actors": [
+    "ardb"
+   ],
+   "date": "2026-09-12",
+   "title": "US$200 million credit for rice mills to buy paddy",
+   "text": "Up to US$200 million in working-capital loans for millers in Battambang, Pursat and Banteay Meanchey, to stabilise farm-gate paddy prices at harvest.",
+   "themes": [
+    "sp",
+    "agri"
+   ],
+   "status": "Available",
+   "headline_only": false,
+   "flood_related": false,
+   "source": "Cambodianess",
+   "url": "https://cambodianess.com/article/cambodia-sets-200-million-credit-package-to-help-rice-mills-buy-and-store-paddy"
+  },
+  {
+   "id": "a022",
+   "label": "Canal water limits",
+   "actors": [
+    "pursat"
+   ],
+   "date": "2026-10-28",
+   "title": "Pursat limits canal access to preserve dwindling water reserves",
+   "text": "Provincial controls on canal water use as drought follows flood damage.",
+   "themes": [
+    "water",
+    "agri"
+   ],
+   "status": "In effect",
+   "headline_only": true,
+   "flood_related": false,
+   "source": "Khmer Times",
+   "url": "https://www.khmertimeskh.com/502046107/pursat-limits-canal-access-to-preserve-dwindling-water-reserves"
+  },
+  {
+   "id": "a023",
+   "label": "Drought alert, advisories",
+   "actors": [
+    "fao"
+   ],
+   "date": "2026-10-23",
+   "title": "Drought risk alert and agromet advisories to farmers",
+   "text": "FAO's Agricultural Stress Index System flagged Cambodia as at high risk of severe drought, with about 127,000 ha of farm and pasture land likely affected. The FAO–GCF PEARL project sends agromet advisories through the Chamka app to more than 4,000 farmers, and Farmer Field Schools promote cover crops, field dikes and adjusted cropping calendars.",
+   "themes": [
+    "agri",
+    "water"
+   ],
+   "status": "Ongoing",
+   "headline_only": false,
+   "flood_related": false,
+   "source": "FAO (via FreshFruitPortal)",
+   "url": "https://www.freshfruitportal.com/news/2026/10/23/el-nino-fao/"
+  },
+  {
+   "id": "a024",
+   "label": "Drought anticipatory action",
+   "actors": [
+    "fao"
+   ],
+   "date": "2026-11-30",
+   "title": "Drought anticipatory action framework",
+   "text": "Listed as active: drought/dry-spell framework targeting 11,500 people with US$500,000 (Anticipation Hub country page, accessed 30 November 2026).",
+   "themes": [
+    "sp",
+    "agri"
+   ],
+   "status": "Active",
+   "headline_only": false,
+   "flood_related": false,
+   "source": "Anticipation Hub",
+   "url": "https://www.anticipation-hub.org/global-overview/countries/cambodia"
+  },
+  {
+   "id": "a025",
+   "label": "Seasonal monitoring",
+   "actors": [
+    "wfp"
+   ],
+   "date": "2026-09-30",
+   "title": "Seasonal monitoring of rainfall, water and crops",
+   "text": "WFP's monthly Seasonal Monitoring tracks rainfall, Tonle Sap volume and crop conditions. In September the Tonle Sap was about 27% below normal (21 September), with drier, warmer conditions more likely from October to January, especially in the east.",
+   "themes": [
+    "analysis",
+    "water"
+   ],
+   "status": "Monthly",
+   "headline_only": false,
+   "flood_related": false,
+   "source": "WFP",
+   "url": "https://docs.wfp.org/api/documents/WFP-0000176504/download/"
+  },
+  {
+   "id": "a026",
+   "label": "Partner risk briefing",
+   "actors": [
+    "wfp",
+    "fao"
+   ],
+   "date": "2026-08-25",
+   "title": "Joint briefing to development partners on El Niño and fuel/fertilizer shocks",
+   "text": "FAO and WFP briefed development partners that Cambodia's main El Niño risk window runs from late 2026 to mid-2027, with the strongest impacts expected in March–May 2027, overlapping dry-season rice and cassava planting.",
+   "themes": [
+    "analysis",
+    "coord"
+   ],
+   "status": "Delivered",
+   "headline_only": false,
+   "flood_related": false,
+   "source": "FAO–WFP presentation, August 2026",
+   "url": ""
+  },
+  {
+   "id": "a027",
+   "label": "Polycrisis analysis",
+   "actors": [
+    "wfp",
+    "adb"
+   ],
+   "date": "2026-09-30",
+   "title": "Polycrisis analysis for Social Protection Week",
+   "text": "ADB and WFP presented evidence that the 2015–16 El Niño cut paddy and cassava output by 22% and household income by 19%. In ADB's June survey, 58% of households said their situation had worsened since February.",
+   "themes": [
+    "analysis",
+    "sp"
+   ],
+   "status": "Delivered",
+   "headline_only": false,
+   "flood_related": false,
+   "source": "ADB–WFP presentation, September 2026",
+   "url": ""
+  },
+  {
+   "id": "a028",
+   "label": "Child risk mapping",
+   "actors": [
+    "unicef"
+   ],
+   "date": "2026-10-13",
+   "title": "Child exposure analysis and facility preparedness",
+   "text": "UNICEF estimates about 1.3 million children are exposed to El Niño-related hazards. Its 30 October situation report identified 3,872 schools (about 1.07 million students) and 401 health facilities needing attention for drought preparedness.",
+   "themes": [
+    "health",
+    "analysis"
+   ],
+   "status": "Ongoing",
+   "headline_only": false,
+   "flood_related": false,
+   "source": "The Star",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/10/14/over-13-million-cambodian-children-at-risk-from-strong-el-nino-warns-unicef"
+  },
+  {
+   "id": "a029",
+   "label": "Smallholder resilience",
+   "actors": [
+    "adb"
+   ],
+   "date": "2026-10-26",
+   "title": "US$72 million Smallholder Resilient Economic Development project",
+   "text": "ADB approved US$72 million (with Green Climate Fund, ASEAN Infrastructure Fund, Japan and government co-financing, about US$112 million in total) for about 200,000 smallholders in 186 disaster-prone communes of seven provinces. It adds irrigation for 7,000 ha, rehabilitates 190 km of roads and sets up community early-warning systems.",
+   "themes": [
+    "agri",
+    "water",
+    "sp"
+   ],
+   "status": "Approved",
+   "headline_only": false,
+   "flood_related": false,
+   "source": "AKP",
+   "url": "https://www.akp.gov.kh/post/detail/384894"
+  },
+  {
+   "id": "a030",
+   "label": "Income support financing",
+   "actors": [
+    "adb",
+    "jica"
+   ],
+   "date": "2026-09-09",
+   "title": "RISE programme backing the government's intervention package",
+   "text": "A co-financed policy-based programme supporting the government's 2026–2028 Comprehensive Intervention Package against the energy shock, including targeted income support for IDPoor households and agricultural input support.",
+   "themes": [
+    "sp",
+    "agri"
+   ],
+   "status": "Approved",
+   "headline_only": false,
+   "flood_related": false,
+   "source": "AIIB",
+   "url": "https://www.aiib.org/en/projects/details/2026/_download/Cambodia/PSI-P001173-Cambodia-Rapid-Intervention-for-Stabilization-of-the-Economy-RISE-Program-under-the-Energy-Food-Security-and-Economic-Resilience-Facility-Sep_fin.pdf"
+  },
+  {
+   "id": "a031",
+   "label": "Flood cash transfers",
+   "actors": [
+    "gd"
+   ],
+   "date": "2026-10-13",
+   "title": "Cash transfers to flood survivors in Battambang",
+   "text": "About US$845 per family in unconditional cash for flood-affected households in Ek Phnom district, targeted with NCDM data, IDPoor records, satellite flood maps and field checks.",
+   "themes": [
+    "sp"
+   ],
+   "status": "Delivering",
+   "headline_only": false,
+   "flood_related": true,
+   "source": "GiveDirectly",
+   "url": "https://www.givedirectly.org/cambodia-floods"
+  },
+  {
+   "id": "a032",
+   "label": "Flood anticipatory action",
+   "actors": [
+    "pin"
+   ],
+   "date": "2026-11-30",
+   "title": "Riverine flood anticipatory action framework",
+   "text": "Listed as active: riverine flood framework targeting 800,000 people (Anticipation Hub country page, accessed 30 November 2026).",
+   "themes": [
+    "sp",
+    "water"
+   ],
+   "status": "Active",
+   "headline_only": false,
+   "flood_related": true,
+   "source": "Anticipation Hub",
+   "url": "https://www.anticipation-hub.org/global-overview/countries/cambodia"
+  },
+  {
+   "id": "a033",
+   "label": "Early action brief",
+   "actors": [
+    "capred"
+   ],
+   "date": "2026-09-16",
+   "title": "Policy brief: the case for early action",
+   "text": "Lessons from 2015–16: Tonle Sap paddy households lost about 29% of production. Dry-season irrigation covers only about 600,000 ha, roughly 20% of the rice crop. The brief argues for early action before the March–June 2027 critical window.",
+   "themes": [
+    "analysis"
+   ],
+   "status": "Published",
+   "headline_only": false,
+   "flood_related": false,
+   "source": "CAPRED policy brief, September 2026",
+   "url": ""
+  },
+  {
+   "id": "a034",
+   "label": "Early warning programme",
+   "actors": [
+    "stc",
+    "eu"
+   ],
+   "date": "2026-07-15",
+   "title": "Regional early warning, early action programme covering Cambodia",
+   "text": "Save the Children launched a two-year, EU-funded programme worth €4.5 million in Cambodia, Laos, Thailand and Viet Nam, working in 9 provinces, 20 districts and 70 communities. It aims to cover more than 223,000 people with early action and contingency plans and 56,000 with a functional early warning system, and includes a crisis modifier that releases funds on pre-agreed triggers.",
+   "themes": [
+    "coord",
+    "analysis"
+   ],
+   "status": "Active",
+   "headline_only": false,
+   "flood_related": false,
+   "source": "Save the Children",
+   "url": "https://www.savethechildren.net/news/disasters-dont-respect-borders-save-children-launches-early-warning-early-action-initiative"
+  }
+ ]
+}

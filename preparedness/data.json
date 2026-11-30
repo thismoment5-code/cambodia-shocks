@@ -857,6 +857,129 @@
    "flood_related": false,
    "source": "Save the Children",
    "url": "https://www.savethechildren.net/news/disasters-dont-respect-borders-save-children-launches-early-warning-early-action-initiative"
+  },
+  {
+   "id": "a035",
+   "label": "Cabinet coordination directive",
+   "actors": [
+    "pm",
+    "ncdm",
+    "mowram",
+    "maff"
+   ],
+   "date": "2026-07-07",
+   "title": "Cabinet orders coordinated El Niño monitoring and response",
+   "text": "At the 26 June Council of Ministers plenary, PM Hun Manet ordered ministries and national and sub-national authorities to coordinate monitoring, public awareness and emergency response for El Niño. MOWRAM was tasked with stronger weather monitoring and advisories, MAFF with food reserves and farmer support, and NCDM said it is coordinating preparedness with ministries.",
+   "themes": [
+    "coord",
+    "water"
+   ],
+   "status": "Directive",
+   "headline_only": false,
+   "flood_related": false,
+   "source": "CamboJA News",
+   "url": "https://cambojanews.com/cambodia-braces-for-el-nino-as-heat-drought-threaten-farms-and-water-supply/"
+  }
+ ],
+ "coordination": [
+  {
+   "name": "NCSD El Niño working group",
+   "convener": "National Council for Sustainable Development (chaired by the Minister of Environment)",
+   "members": "Ministry of Environment, MAFF, Ministry of Rural Development and other NCSD member institutions",
+   "focus": "Mobilise funds and plan action on water storage, wildlife and forest fires, aligned with NDC 3.0",
+   "status": "Active",
+   "since": "Nov 2026",
+   "source": "Cambodianess",
+   "url": "https://cambodianess.com/article/cambodia-to-mobilize-funds-to-tackle-el-nino-threats",
+   "note": "Formed after the 5 November national roundtable on El Niño preparedness."
+  },
+  {
+   "name": "Inter-ministerial El Niño coordination (NCDM)",
+   "convener": "National Committee for Disaster Management, on the Prime Minister's instruction",
+   "members": "Line ministries and national and sub-national authorities",
+   "focus": "Coordinated monitoring, public awareness and emergency response planning",
+   "status": "Ongoing",
+   "since": "Jun 2026",
+   "source": "CamboJA News",
+   "url": "https://cambojanews.com/cambodia-braces-for-el-nino-as-heat-drought-threaten-farms-and-water-supply/",
+   "note": "Directed at the 26 June Council of Ministers plenary; reinforced in the PM's National Disaster Day message (October)."
+  },
+  {
+   "name": "Joint water-infrastructure technical working group",
+   "convener": "MOWRAM, Ministry of Rural Development and Ministry of Public Works and Transport",
+   "members": "The three ministries",
+   "focus": "Shared GIS and hydrological data, joint site inspections, resilient reconstruction",
+   "status": "Agreed",
+   "since": "Nov 2026",
+   "source": "Construction & Property",
+   "url": "https://construction-property.com/three-key-ministries-convene-to-strategize-flood-recovery-and-resilient-infrastructure-upgrades/",
+   "note": "Agreed at a 10 November meeting."
+  },
+  {
+   "name": "Joint disaster preparedness and response platform",
+   "convener": "Ministry of Environment (proposal)",
+   "members": "Proposed: public, private, domestic and international partners",
+   "focus": "Joint preparedness and response to El Niño and climate shocks",
+   "status": "Proposed",
+   "since": "Nov 2026",
+   "source": "The Star",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/04/cambodia-seeks-international-cooperation-to-prepare-for-climate-change-el-nio",
+   "note": "Proposed by the Minister of Environment when asking FAO and Germany for renewed commitments."
+  },
+  {
+   "name": "Humanitarian Response Forum (HRF): El Niño preparedness",
+   "convener": "Co-chaired by WFP and DanChurchAid, working with NCDM and the Cambodian Red Cross",
+   "members": "UN agencies, international NGOs and international organisations",
+   "focus": "Preparedness and gap analysis, information management, advocacy and resource mobilisation for floods and droughts",
+   "status": "Planned",
+   "since": "",
+   "source": "ReliefWeb (HRF profile)",
+   "url": "https://reliefweb.int/organization/cambodia-humanitarian-response-forum",
+   "note": "El Niño preparedness planning under the HRF is being planned by the co-chairs. The HRF has coordinated partner responses since 2011."
+  },
+  {
+   "name": "Early Warnings for All coordination platform",
+   "convener": "WFP, supporting NCDM",
+   "members": "UNDP, FAO, IFAD, World Bank and NCDM",
+   "focus": "Coordinate support to the national EW4All roadmap 2025–2028",
+   "status": "Ongoing",
+   "since": "Nov 2025",
+   "source": "UN in Cambodia",
+   "url": "https://cambodia.un.org/en/node/305671",
+   "note": "The roadmap had a US$22.7 million funding gap at launch."
+  },
+  {
+   "name": "Cash Working Group",
+   "convener": "Co-chaired by UNICEF and World Vision",
+   "members": "Humanitarian cash actors",
+   "focus": "Coordinate cash assistance (set up for the border displacement response)",
+   "status": "Existing",
+   "since": "",
+   "source": "HRF Situation Report 12",
+   "url": "https://cambodia.un.org/sites/default/files/2026-01/12th-HRF%20Situation%20Report%2026%20Dec_Last%20Final.pdf",
+   "note": "A possible platform for coordinating El Niño cash responses; no El Niño role announced."
+  },
+  {
+   "name": "Development partner El Niño group (UK-convened)",
+   "convener": "UK (FCDO), reported",
+   "members": "To be confirmed",
+   "focus": "To be confirmed",
+   "status": "To be confirmed",
+   "since": "",
+   "source": "",
+   "url": "",
+   "note": "Reported to WFP Cambodia; not yet publicly documented. Globally, the UK has committed up to £15 million for El Niño anticipatory action, including in Southeast Asia (FCDO, 14 Sep 2026)."
+  },
+  {
+   "name": "NGO El Niño coordination group",
+   "convener": "NGOs, reported",
+   "members": "To be confirmed",
+   "focus": "To be confirmed",
+   "status": "To be confirmed",
+   "since": "",
+   "source": "",
+   "url": "",
+   "note": "Reported to WFP Cambodia; not yet publicly documented."
   }
  ]
 }

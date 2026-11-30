@@ -122,6 +122,18 @@ dialog p{margin:10px 0 12px}
 .src{font-size:.8rem;color:var(--muted)}
 .src a{color:var(--accent)}
 .empty{padding:24px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:10px}
+table.coord{min-width:860px}
+.coord th,.coord td{text-align:left;vertical-align:top}
+.coord td.name{font-weight:600;min-width:200px}
+.coord td.name small{display:block;font-weight:400;color:var(--muted);margin-top:3px}
+.coord td{min-width:150px}
+.coord .note{color:var(--muted);font-size:.8rem;margin-top:4px}
+.st{display:inline-block;padding:2px 9px;border-radius:999px;font-size:.74rem;font-weight:600;white-space:nowrap}
+.st-active{background:#dff3ea;color:#1d6b52}
+.st-planned,.st-proposed,.st-agreed{background:var(--accent-soft);color:var(--accent)}
+.st-existing{background:var(--cell0);color:var(--muted)}
+.st-tbc{background:transparent;border:1px dashed var(--warm);color:var(--warm)}
+tr.tbc td{background:var(--bg)}
 .obs{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
 .obs div{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--warm);border-radius:8px;padding:12px 14px;font-size:.88rem;min-width:0}
 .obs b{display:block;font-family:var(--display);font-size:1.02rem;font-weight:600;margin-bottom:3px}
@@ -182,6 +194,12 @@ footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);font-si
   <div class="tags" id="d-tags"></div>
   <div class="src" id="d-src"></div>
 </dialog>
+
+<section aria-labelledby="h-co" id="coord-sec">
+  <h2 id="h-co">Coordination groups</h2>
+  <p class="lede" style="margin:0">Working groups, forums and platforms that coordinate El Niño preparedness. Entries marked "To be confirmed" have been reported but are not yet publicly documented.</p>
+  <div class="matrix-wrap"><table class="matrix coord" id="coord"><tbody><tr><td class="empty">Loading…</td></tr></tbody></table></div>
+</section>
 
 <section aria-labelledby="h-obs">
   <h2 id="h-obs">Observations</h2>
@@ -254,6 +272,13 @@ function render(){
   document.querySelectorAll("#grpchips .chip").forEach(b=>b.setAttribute("aria-pressed",String((b.dataset.g||null)===state.grp)));
   buildMatrix();
 }
+function renderCoord(){
+  const rows=D.coordination||[];const t=document.getElementById("coord");
+  if(!rows.length){document.getElementById("coord-sec").hidden=true;return}
+  const cls=st=>{const k=(st||"").toLowerCase();return k.startsWith("to be")?"st-tbc":k==="active"||k==="ongoing"?"st-active":k==="existing"?"st-existing":"st-planned"};
+  t.innerHTML='<thead><tr><th scope="col">Group</th><th scope="col">Convened by</th><th scope="col">Members</th><th scope="col">Focus</th><th scope="col">Status</th></tr></thead><tbody>'+
+   rows.map(r=>{const u=safeUrl(r.url);const tbc=(r.status||"").toLowerCase().startsWith("to be");return `<tr class="${tbc?"tbc":""}"><td class="name">${esc(r.name)}${r.since?`<small>Since ${esc(r.since)}</small>`:""}</td><td>${esc(r.convener)}</td><td>${esc(r.members)}</td><td>${esc(r.focus)}${r.note?`<div class="note">${esc(r.note)}</div>`:""}</td><td><span class="st ${cls(r.status)}">${esc(r.status)}</span>${u?`<div class="note"><a href="${esc(u)}" target="_blank" rel="noopener">${esc(r.source)}</a></div>`:""}</td></tr>`}).join("")+'</tbody>';
+}
 function init(d){
   D=d;
   document.getElementById("asof").textContent=fmt(D.meta.as_of);
@@ -267,6 +292,7 @@ function init(d){
   document.getElementById("outlook").innerHTML=(D.outlook||[]).map(o=>{const u=safeUrl(o.url);return `<div><b>${esc(o.label)}.</b> ${esc(o.text)} ${u?`<a href="${esc(u)}" target="_blank" rel="noopener">Source</a>`:""}</div>`}).join("");
   document.getElementById("obs").innerHTML=(D.observations||[]).map(o=>`<div><b>${esc(o.title)}</b>${esc(o.text)}</div>`).join("");
   const cm=(D.meta.as_of||"").slice(0,7);document.querySelectorAll(".tl .m").forEach(m=>m.classList.toggle("now",m.dataset.m===cm));
+  renderCoord();
   chips();render();
 }
 fetch("data.json",{cache:"no-store"}).then(r=>{if(!r.ok) throw new Error(r.status);return r.json()}).then(init).catch(()=>{document.getElementById("matrix").innerHTML='<tbody><tr><td class="empty">The action data could not be loaded. Reload the page to try again.</td></tr></tbody>'});

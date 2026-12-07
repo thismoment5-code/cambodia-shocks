@@ -1,10 +1,652 @@
 {
  "meta": {
-  "last_scan": "2026-11-30T23:41:12+00:00",
-  "scan_note": "2 new items added; 1 Khmer Times / Phnom Penh Post headline",
+  "last_scan": "2026-12-06T23:42:32+00:00",
+  "scan_note": "4 new items added; 5 Khmer Times / Phnom Penh Post headlines",
   "schema": "v2"
  },
  "items": [
+  {
+   "id": "cmb-asia-rice-elevated-2026-12-05",
+   "title": "Asian rice stays elevated as India, Thailand and Vietnam pull in competing demand",
+   "org": "CMB News (Commodity Board)",
+   "org_type": "Media",
+   "date": "2026-12-05",
+   "shocks": [
+    "Prices & markets",
+    "El Niño / drought"
+   ],
+   "type": "News",
+   "scope": "Regional",
+   "summary": "Regional export quotes held near multi-month highs in early December, with Thai 5% broken at its highest since late 2024 and India's kharif crop expected to fall for the first time in a decade.",
+   "url": "https://commodity-board.com/asian-rice-stays-elevated-as-india-thailand-and-vietnam-pull-in-competing-demand",
+   "stream": "media-global",
+   "category": "Media reports",
+   "headline": "Asian rice export prices stay near multi-month highs as India's crop shrinks and El Niño risk looms for early 2027.",
+   "key_findings": [
+    "Thai 5% broken rice rose to the low US$500s per tonne FOB, the highest since late 2024; Vietnam 5% broken held in the mid-to-high US$470s–480s.",
+    "Indian 5% broken quotes of about US$396–403 per tonne are near 19-month highs; India's 2026/27 summer rice crop is projected to fall about 2.3% to roughly 122 million tonnes, the first decline in a decade.",
+    "Vietnam exported about 689,000 tonnes of rice in November and about 7.6 million tonnes in January–November, with Philippine and other Southeast Asian buyers still active."
+   ],
+   "cambodia_messages": [
+    "Tight regional supply and high export quotes favour Cambodian rice exporters, but rising regional prices can pass through to domestic retail rice for vulnerable households."
+   ],
+   "statements": [
+    {
+     "text": "Thai 5% broken rice rose to the low US$500s per tonne FOB, the highest since late 2024; Vietnam 5% broken held in the mid-to-high US$470s–480s.",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    },
+    {
+     "text": "Indian 5% broken quotes of about US$396–403 per tonne are near 19-month highs; India's 2026/27 summer rice crop is projected to fall about 2.3% to roughly 122 million tonnes, the first decline in a decade.",
+     "kind": "finding",
+     "theme": "Agriculture & fisheries"
+    },
+    {
+     "text": "Vietnam exported about 689,000 tonnes of rice in November and about 7.6 million tonnes in January–November, with Philippine and other Southeast Asian buyers still active.",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    },
+    {
+     "text": "Tight regional supply and high export quotes favour Cambodian rice exporters, but rising regional prices can pass through to domestic retail rice for vulnerable households.",
+     "kind": "message",
+     "theme": "Food prices & markets"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-06"
+  },
+  {
+   "id": "manilatimes-ph-rice-imports-43pct-2026-12-05",
+   "title": "Rice imports surge 43% with El Niño yet to peak",
+   "org": "The Manila Times",
+   "org_type": "Media",
+   "date": "2026-12-05",
+   "shocks": [
+    "Prices & markets",
+    "El Niño / drought"
+   ],
+   "type": "News",
+   "scope": "Regional",
+   "summary": "Philippine rice imports reached 4.85 million tonnes by 19 November, up 43% year on year, with Cambodia supplying about 219,000 tonnes and imports expected to exceed 5 million tonnes as El Niño cuts local output.",
+   "url": "https://www.manilatimes.net/2026/12/05/business/top-business/rice-imports-surge-43-with-el-nino-yet-to-peak/2484034",
+   "stream": "media-global",
+   "category": "Media reports",
+   "headline": "Philippine rice imports up 43% as El Niño hits output; Cambodia supplied about 219,000 tonnes this year.",
+   "key_findings": [
+    "Philippine rice imports reached 4.85 million tonnes as of 19 November 2026, up 43% from 3.39 million tonnes a year earlier.",
+    "Vietnam supplied 2.87 million tonnes, Thailand about 760,000 tonnes and Cambodia 219,367 tonnes of the total.",
+    "A farm leader expects imports above 5 million tonnes, possibly 5.5 million, by year-end; the Philippine agriculture department projects 2026 output near 18.6 million tonnes, about 1 million less than last year."
+   ],
+   "cambodia_messages": [
+    "Strong Philippine demand during El Niño supports Cambodian rice exports and farm-gate prices, but competition for supply could tighten domestic availability if Cambodia's dry-season crop falls short."
+   ],
+   "statements": [
+    {
+     "text": "Philippine rice imports reached 4.85 million tonnes as of 19 November 2026, up 43% from 3.39 million tonnes a year earlier.",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    },
+    {
+     "text": "Vietnam supplied 2.87 million tonnes, Thailand about 760,000 tonnes and Cambodia 219,367 tonnes of the total.",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    },
+    {
+     "text": "A farm leader expects imports above 5 million tonnes, possibly 5.5 million, by year-end; the Philippine agriculture department projects 2026 output near 18.6 million tonnes, about 1 million less than last year.",
+     "kind": "finding",
+     "theme": "Agriculture & fisheries"
+    },
+    {
+     "text": "Strong Philippine demand during El Niño supports Cambodian rice exports and farm-gate prices, but competition for supply could tighten domestic availability if Cambodia's dry-season crop falls short.",
+     "kind": "message",
+     "theme": "Food prices & markets"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-06"
+  },
+  {
+   "id": "xinhua-china-apterr-rice-aid-pursat-2026-12-04",
+   "title": "Asia-Pacific Community: Amid ruined harvests, Chinese rice aid eases hardship for Cambodian rural families",
+   "org": "Xinhua",
+   "org_type": "Media",
+   "date": "2026-12-04",
+   "shocks": [
+    "El Niño / drought",
+    "Floods"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "summary": "China donated 275 tonnes of rice through the ASEAN Plus Three Emergency Rice Reserve, distributed to more than 9,000 drought- and flood-hit families in four north-western provinces.",
+   "url": "https://english.news.cn/20261204/8543895e780e493e8bb5a7b912abdff0/c.html",
+   "stream": "media-global",
+   "category": "Media reports",
+   "headline": "275 tonnes of APTERR rice reach over 9,000 drought- and flood-hit families in four north-western provinces.",
+   "key_findings": [
+    "China donated 275 tonnes of rice via the ASEAN Plus Three Emergency Rice Reserve (APTERR), according to Agriculture Minister Dith Tina.",
+    "The rice went to more than 9,000 families hit by severe drought and flash floods this year in Siem Reap, Banteay Meanchey, Battambang and Pursat.",
+    "A recipient farmer said the rice would cover a household shortfall of one to two months after floods damaged paddies, cattle and property."
+   ],
+   "cambodia_messages": [
+    "Households that lost both wet-season harvests and assets in the north-west face food gaps before the next harvest; in-kind aid covers only one to two months."
+   ],
+   "statements": [
+    {
+     "text": "China donated 275 tonnes of rice via the ASEAN Plus Three Emergency Rice Reserve (APTERR), according to Agriculture Minister Dith Tina.",
+     "kind": "finding",
+     "theme": "Policy & response"
+    },
+    {
+     "text": "The rice went to more than 9,000 families hit by severe drought and flash floods this year in Siem Reap, Banteay Meanchey, Battambang and Pursat.",
+     "kind": "finding",
+     "theme": "Households & livelihoods"
+    },
+    {
+     "text": "A recipient farmer said the rice would cover a household shortfall of one to two months after floods damaged paddies, cattle and property.",
+     "kind": "finding",
+     "theme": "Households & livelihoods"
+    },
+    {
+     "text": "Households that lost both wet-season harvests and assets in the north-west face food gaps before the next harvest; in-kind aid covers only one to two months.",
+     "kind": "message",
+     "theme": "Households & livelihoods"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-05"
+  },
+  {
+   "id": "fao-ffpi-nov-2026",
+   "title": "FAO Food Price Index falls 1.3% in November as maize and sugar get cheaper",
+   "org": "FAO (via The Economy)",
+   "org_type": "UN agency",
+   "date": "2026-12-04",
+   "shocks": [
+    "Prices & markets"
+   ],
+   "type": "Outlook / forecast",
+   "scope": "Global",
+   "summary": "FAO's November 2026 Food Price Index eased to 132.0 points, led by lower maize and sugar prices, but international rice prices rose 4.8% on renewed Asian import demand.",
+   "url": "https://economy.com.pk/fao-food-price-index-november-2026-maize-sugar-rice/",
+   "stream": "analysis",
+   "category": "Climate & market outlooks",
+   "headline": "Global food prices eased in November, but international rice prices jumped 4.8% on Asian import demand.",
+   "key_findings": [
+    "FAO Food Price Index averaged 132.0 points in November 2026, down 1.3% from October but 5.4% higher than a year earlier.",
+    "Cereal prices fell 2.8% month on month, mainly on cheaper maize, while FAO's international rice price measure rose 4.8% on renewed import demand from Asian buyers.",
+    "Vegetable oils slipped 0.5%, dairy rose 1.4% and meat was broadly unchanged; sugar prices also declined."
+   ],
+   "cambodia_messages": [
+    "Firmer international rice prices support Cambodian export earnings and paddy prices, but can also lift domestic rice costs for poor net-buying households during the El Niño dry season."
+   ],
+   "statements": [
+    {
+     "text": "FAO Food Price Index averaged 132.0 points in November 2026, down 1.3% from October but 5.4% higher than a year earlier.",
+     "kind": "finding",
+     "theme": "Food prices & markets",
+     "short": "Global food price index 132.0, down 1.3% in November."
+    },
+    {
+     "text": "Cereal prices fell 2.8% month on month, mainly on cheaper maize, while FAO's international rice price measure rose 4.8% on renewed import demand from Asian buyers.",
+     "kind": "finding",
+     "theme": "Food prices & markets",
+     "short": "International rice prices rose 4.8% in November."
+    },
+    {
+     "text": "Vegetable oils slipped 0.5%, dairy rose 1.4% and meat was broadly unchanged; sugar prices also declined.",
+     "kind": "finding",
+     "theme": "Food prices & markets",
+     "short": "Vegetable oils down 0.5%; dairy up 1.4%."
+    },
+    {
+     "text": "Firmer international rice prices support Cambodian export earnings and paddy prices, but can also lift domestic rice costs for poor net-buying households during the El Niño dry season.",
+     "kind": "message",
+     "theme": "Food prices & markets",
+     "short": "Higher rice prices help exporters but may raise costs for poor buyers."
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-06"
+  },
+  {
+   "id": "thenational-oil-us-supply-hormuz-2026-12-04",
+   "title": "Oil prices edge lower as rising US supply offsets Strait of Hormuz disruption",
+   "org": "The National",
+   "org_type": "Media",
+   "date": "2026-12-04",
+   "shocks": [
+    "ME crisis / fuel & fertilizer"
+   ],
+   "type": "News",
+   "scope": "Global",
+   "summary": "Brent traded around US$90–92 a barrel on 4 December and headed for a weekly loss as US supply rose, although Hormuz traffic remained about half of pre-war levels and tanker attacks continued.",
+   "url": "https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption/",
+   "stream": "media-global",
+   "category": "Media reports",
+   "headline": "Brent eases to about US$90–92 despite Hormuz shipping at roughly half of pre-war volumes, keeping fuel-price risk alive.",
+   "key_findings": [
+    "Brent fell to between about US$90.5 and US$92 a barrel on 4 December (figures differ within the article) and was set for a weekly decline of more than 3%.",
+    "Kpler estimated Hormuz clearances at about 9 million barrels a day in the week to 2 December, roughly 52–53% of the pre-war 17.1 million.",
+    "Attacks on shipping continued, including a projectile strike on an LNG tanker, while US crude stocks rose 3.3 million barrels to 422.2 million."
+   ],
+   "cambodia_messages": [
+    "Easing crude prices may allow further cuts in Cambodian retail fuel prices, but continuing Hormuz disruption means transport and input costs for farmers remain exposed to sudden spikes."
+   ],
+   "statements": [
+    {
+     "text": "Brent fell to between about US$90.5 and US$92 a barrel on 4 December (figures differ within the article) and was set for a weekly decline of more than 3%.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "Kpler estimated Hormuz clearances at about 9 million barrels a day in the week to 2 December, roughly 52–53% of the pre-war 17.1 million.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "Attacks on shipping continued, including a projectile strike on an LNG tanker, while US crude stocks rose 3.3 million barrels to 422.2 million.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "Easing crude prices may allow further cuts in Cambodian retail fuel prices, but continuing Hormuz disruption means transport and input costs for farmers remain exposed to sudden spikes.",
+     "kind": "message",
+     "theme": "Energy, inputs & economy"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-06"
+  },
+  {
+   "id": "kt-china-donates-275-tonnes-of-emergency-rice-to-flood-hit-cambodian-families",
+   "title": "China donates 275 tonnes of emergency rice to flood-hit Cambodian families",
+   "org": "Khmer Times",
+   "org_type": "Media",
+   "date": "2026-12-04",
+   "shocks": [
+    "Floods",
+    "El Niño / drought"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date approximate, estimated from the outlet's article sequence.",
+   "url": "https://www.khmertimeskh.com/502067352/china-donates-275-tonnes-of-emergency-rice-to-flood-hit-cambodian-families",
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-06",
+   "stream": "media-local",
+   "category": "Media reports",
+   "headline": "China donates 275 tonnes of emergency rice to flood-hit Cambodian families",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: China donates 275 tonnes of emergency rice to flood-hit Cambodian families",
+     "kind": "finding",
+     "theme": "Policy & response"
+    }
+   ]
+  },
+  {
+   "id": "kt-cambodia-rejects-thai-mine-claims-cites-wider-border-crisis-in-geneva",
+   "title": "Cambodia rejects Thai mine claims, cites wider border crisis in Geneva",
+   "org": "Khmer Times",
+   "org_type": "Media",
+   "date": "2026-12-04",
+   "shocks": [
+    "Thai border closure"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date approximate, estimated from the outlet's article sequence.",
+   "url": "https://khmertimeskh.com/502067334/cambodia-rejects-thai-mine-claims-cites-wider-border-crisis-in-geneva",
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-07",
+   "stream": "media-local",
+   "category": "Media reports",
+   "headline": "Cambodia rejects Thai mine claims, cites wider border crisis in Geneva",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: Cambodia rejects Thai mine claims, cites wider border crisis in Geneva",
+     "kind": "finding",
+     "theme": "Policy & response"
+    }
+   ]
+  },
+  {
+   "id": "wmo-record-el-nino-to-march-2027-2026-12-03",
+   "title": "Record-breaking El Nino set to continue until at least March 2027: WMO",
+   "org": "World Meteorological Organization (WMO) (via Xinhua)",
+   "org_type": "Met / climate agency",
+   "date": "2026-12-03",
+   "shocks": [
+    "El Niño / drought"
+   ],
+   "type": "Outlook / forecast",
+   "scope": "Global",
+   "summary": "WMO's December El Niño/La Niña Update says the 2026/27 event is the strongest since records began in 1950 and will very likely persist through March 2027, with warmth and rainfall deficits pressuring agriculture and water in Southeast Asia.",
+   "url": "https://english.news.cn/20261203/5b7801c904514a45b242c2eeb5b1b59e/c.html",
+   "stream": "analysis",
+   "category": "Climate & market outlooks",
+   "headline": "Strongest El Niño on record to persist through March 2027, extending dry-season drought and heat risk for Cambodia.",
+   "key_findings": [
+    "WMO describes the 2026/27 El Niño as the strongest since modern records began in 1950, above the top 'very strong' category threshold.",
+    "Probability of El Niño persisting is nearly 100% through March 2027, 90% for February–April and 80% for March–May 2027; the peak is expected in December 2026–January 2027.",
+    "Above-normal temperatures are likely across almost all land areas in December 2026–February 2027; in Southeast Asia warmth plus rainfall deficits could pressure agriculture and water resources and raise wildfire risk."
+   ],
+   "cambodia_messages": [
+    "Cambodia's dry season and early 2027 dry-season rice will unfold under peak El Niño, so water rationing, drought-tolerant planting and anticipatory cash for at-risk farm households should be prepared now."
+   ],
+   "statements": [
+    {
+     "text": "WMO describes the 2026/27 El Niño as the strongest since modern records began in 1950, above the top 'very strong' category threshold.",
+     "kind": "finding",
+     "theme": "Climate & water",
+     "short": "Strongest El Niño since 1950 records, says WMO."
+    },
+    {
+     "text": "Probability of El Niño persisting is nearly 100% through March 2027, 90% for February–April and 80% for March–May 2027; the peak is expected in December 2026–January 2027.",
+     "kind": "finding",
+     "theme": "Climate & water",
+     "short": "Near-100% chance El Niño lasts through March 2027."
+    },
+    {
+     "text": "Above-normal temperatures are likely across almost all land areas in December 2026–February 2027; in Southeast Asia warmth plus rainfall deficits could pressure agriculture and water resources and raise wildfire risk.",
+     "kind": "finding",
+     "theme": "Climate & water",
+     "short": "Heat and rain deficits to strain Southeast Asian farms and water."
+    },
+    {
+     "text": "Cambodia's dry season and early 2027 dry-season rice will unfold under peak El Niño, so water rationing, drought-tolerant planting and anticipatory cash for at-risk farm households should be prepared now.",
+     "kind": "message",
+     "theme": "Policy & response",
+     "short": "Dry-season rice faces peak El Niño; prepare water and cash support."
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-05"
+  },
+  {
+   "id": "reuters-asia-rice-2026-12-03",
+   "title": "Asia rice: India prices steady near 19-month high, Thai rates edge higher",
+   "org": "Reuters (via Business Recorder)",
+   "org_type": "Media",
+   "date": "2026-12-03",
+   "shocks": [
+    "Prices & markets",
+    "El Niño / drought"
+   ],
+   "type": "News",
+   "scope": "Regional",
+   "summary": "Thai 5% broken rice rose to US$523–530/t and Vietnam held at US$475–485/t, while India's summer rice output is forecast to fall for the first time in a decade.",
+   "url": "https://www.brecorder.com/news/40451925/asia-rice-india-prices-steady-near-19-month-high-thai-rates-edge-higher",
+   "stream": "media-global",
+   "category": "Media reports",
+   "headline": "Regional rice export prices stay near two-year highs as India's crop falls; Thai rates rise further.",
+   "key_findings": [
+    "Thailand 5% broken rose to US$523–530/t from US$520 a week earlier; Vietnam 5% broken was unchanged at US$475–485/t; India 5% parboiled held at US$396–401/t.",
+    "India's summer-sown rice output is forecast to fall 2.3% to 121.91 million tonnes in 2026/27, its first annual decline in a decade.",
+    "Vietnam's November rice exports rose 85% year on year to 689,000 tonnes; January–November shipments reached 7.6 million tonnes."
+   ],
+   "cambodia_messages": [
+    "Firm regional export prices support Cambodian paddy prices and exports, but can raise domestic rice costs for net-buying poor and returnee households."
+   ],
+   "statements": [
+    {
+     "text": "Thailand 5% broken rose to US$523–530/t from US$520 a week earlier; Vietnam 5% broken was unchanged at US$475–485/t; India 5% parboiled held at US$396–401/t.",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    },
+    {
+     "text": "India's summer-sown rice output is forecast to fall 2.3% to 121.91 million tonnes in 2026/27, its first annual decline in a decade.",
+     "kind": "finding",
+     "theme": "Agriculture & fisheries"
+    },
+    {
+     "text": "Vietnam's November rice exports rose 85% year on year to 689,000 tonnes; January–November shipments reached 7.6 million tonnes.",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    },
+    {
+     "text": "Firm regional export prices support Cambodian paddy prices and exports, but can raise domestic rice costs for net-buying poor and returnee households.",
+     "kind": "message",
+     "theme": "Food prices & markets"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-05"
+  },
+  {
+   "id": "ppp-el-nino-set-to-last-through-march-2027-fuelling-heat-and-fire-risks-in-southeast-asia",
+   "title": "El Niño set to last through March 2027, fuelling heat and fire risks in Southeast Asia",
+   "org": "Phnom Penh Post",
+   "org_type": "Media",
+   "date": "2026-12-03",
+   "shocks": [
+    "El Niño / drought"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date matched to parallel coverage of the same event.",
+   "url": "https://phnompenhpost.com/international/el-nino-set-to-last-through-march-2027-fuelling-heat-and-fire-risks-in-southeast-asia/",
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-05",
+   "stream": "media-local",
+   "category": "Media reports",
+   "headline": "El Niño set to last through March 2027, fuelling heat and fire risks in Southeast Asia",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: El Niño set to last through March 2027, fuelling heat and fire risks in Southeast Asia",
+     "kind": "finding",
+     "theme": "Climate & water"
+    }
+   ]
+  },
+  {
+   "id": "gov-ly-thuch-geneva-20000-displaced-2026-12-03",
+   "title": "Cambodia tells Geneva meeting border crisis goes beyond mine allegations, with over 20,000 people still unable to return home",
+   "org": "Royal Government of Cambodia (CMAA)",
+   "org_type": "Government",
+   "date": "2026-12-03",
+   "shocks": [
+    "Thai border closure"
+   ],
+   "type": "High-level remark",
+   "scope": "Cambodia",
+   "summary": "At the Mine Ban Convention's 23rd Meeting of States Parties, Senior Minister Ly Thuch said more than 20,000 Cambodians cannot return home because of the continued Thai presence on disputed border land, and urged full implementation of the 27 December 2025 Joint Statement.",
+   "url": "https://gsmglobalnews.com/article/d20261204-ctry-khm2.html",
+   "stream": "government",
+   "category": "Royal Government of Cambodia",
+   "speaker": "Ly Thuch, Senior Minister and First Vice President, Cambodian Mine Action and Victim Assistance Authority",
+   "reported_by": "GSM Global News (relaying AKP)",
+   "headline": "Government says over 20,000 border residents still cannot return home, keeping displacement and livelihood losses unresolved.",
+   "key_findings": [
+    "Cambodia stated that more than 20,000 Cambodians remain unable to return home, framing this as a humanitarian crisis involving safety, explosive hazards and the right to return.",
+    "Cambodia said Thailand has suspended all bilateral mechanisms except the joint humanitarian demining task force and asked for full implementation of the 27 December 2025 Joint Statement.",
+    "Cambodia rejected Thai mine-use accusations and offered an independent fact-finding process involving the ASEAN Observer Team."
+   ],
+   "cambodia_messages": [
+    "Displaced border families face a prolonged loss of land, farming and income, so continued food, cash and mine-risk support is needed into the El Niño dry season."
+   ],
+   "statements": [
+    {
+     "text": "Cambodia stated that more than 20,000 Cambodians remain unable to return home, framing this as a humanitarian crisis involving safety, explosive hazards and the right to return.",
+     "kind": "finding",
+     "theme": "Households & livelihoods"
+    },
+    {
+     "text": "Cambodia said Thailand has suspended all bilateral mechanisms except the joint humanitarian demining task force and asked for full implementation of the 27 December 2025 Joint Statement.",
+     "kind": "finding",
+     "theme": "Policy & response"
+    },
+    {
+     "text": "Cambodia rejected Thai mine-use accusations and offered an independent fact-finding process involving the ASEAN Observer Team.",
+     "kind": "finding",
+     "theme": "Policy & response"
+    },
+    {
+     "text": "Displaced border families face a prolonged loss of land, farming and income, so continued food, cash and mine-risk support is needed into the El Niño dry season.",
+     "kind": "message",
+     "theme": "Households & livelihoods"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-06"
+  },
+  {
+   "id": "star-st-cambodia-economic-turmoil-2026-12-03",
+   "title": "From 7-Eleven exits to factory closures: How Cambodia's economic turmoil affects regional commerce",
+   "org": "The Star / The Straits Times (ANN)",
+   "org_type": "Media",
+   "date": "2026-12-03",
+   "shocks": [
+    "Thai border closure",
+    "Macro / fiscal",
+    "US tariffs / trade",
+    "Remittances & migration"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "summary": "The report describes factory closures and the exit of 7-Eleven from Cambodia amid weak consumption, a 32% fall in Cambodia–Thailand trade and the return of about one million migrant workers.",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/03/from-7-eleven-exits-to-factory-closures-how-cambodias-economic-turmoil-affects-regional-commerce",
+   "stream": "media-global",
+   "category": "Media reports",
+   "headline": "Factory closures, a 32% drop in Thai trade and returning migrants are squeezing Cambodian workers' jobs and incomes.",
+   "key_findings": [
+    "A Malaysian-owned garment factory will close on 8 January, laying off about 700 workers; at least five factories have closed in Cambodia so far in 2026.",
+    "Cambodia–Thailand trade fell 32% to US$1.61 billion in January–July 2026, and border closures sent about one million migrant workers home.",
+    "CP ALL will close all its 7-Eleven stores in Cambodia from 25 December; the World Bank cut Cambodia's 2026 growth forecast to 3.5% in October citing weaker consumption and higher inflation."
+   ],
+   "cambodia_messages": [
+    "Garment layoffs and lost Thai jobs and remittances reduce cash incomes for urban and rural households, increasing the number relying on credit and social assistance."
+   ],
+   "statements": [
+    {
+     "text": "A Malaysian-owned garment factory will close on 8 January, laying off about 700 workers; at least five factories have closed in Cambodia so far in 2026.",
+     "kind": "finding",
+     "theme": "Households & livelihoods"
+    },
+    {
+     "text": "Cambodia–Thailand trade fell 32% to US$1.61 billion in January–July 2026, and border closures sent about one million migrant workers home.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "CP ALL will close all its 7-Eleven stores in Cambodia from 25 December; the World Bank cut Cambodia's 2026 growth forecast to 3.5% in October citing weaker consumption and higher inflation.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "Garment layoffs and lost Thai jobs and remittances reduce cash incomes for urban and rural households, increasing the number relying on credit and social assistance.",
+     "kind": "message",
+     "theme": "Households & livelihoods"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-06"
+  },
+  {
+   "id": "platts-thai-rice-firm-q1-2027-2026-12-02",
+   "title": "Thai rice prices seen firm in Q1 2027 on tight global supply, strong demand",
+   "org": "S&P Global (Platts)",
+   "org_type": "Media",
+   "date": "2026-12-02",
+   "shocks": [
+    "Prices & markets",
+    "El Niño / drought"
+   ],
+   "type": "News",
+   "scope": "Regional",
+   "summary": "Platts expects Thai rice export prices to stay firm into early 2027 as USDA projects global rice output and stocks to fall in 2026/27 and Thai output is estimated lower.",
+   "url": "https://www.spglobal.com/energy/en/news-research/latest-news/agriculture/120226-thai-rice-prices-seen-firm-in-q1-2027-on-tight-global-supply-strong-demand",
+   "stream": "media-global",
+   "category": "Media reports",
+   "headline": "Thai rice prices expected to stay firm into early 2027 as global rice output and stocks decline.",
+   "key_findings": [
+    "USDA projects 2026/27 global rice output at 533.1 million tonnes, down 2.3% from 545.6 million, with ending stocks down about 2.5% to 199.8 million tonnes.",
+    "Thai output is estimated at 19.9–20.3 million tonnes, 1.9–3.9% lower year on year, while Thai exports could reach 6.8–7 million tonnes.",
+    "Traders expect prices to stay flat to firm even after February harvest arrivals."
+   ],
+   "cambodia_messages": [
+    "Firm regional prices into the 2027 dry season support Cambodian export earnings, but can keep domestic rice costs high for poor net-buying and returnee households."
+   ],
+   "statements": [
+    {
+     "text": "USDA projects 2026/27 global rice output at 533.1 million tonnes, down 2.3% from 545.6 million, with ending stocks down about 2.5% to 199.8 million tonnes.",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    },
+    {
+     "text": "Thai output is estimated at 19.9–20.3 million tonnes, 1.9–3.9% lower year on year, while Thai exports could reach 6.8–7 million tonnes.",
+     "kind": "finding",
+     "theme": "Agriculture & fisheries"
+    },
+    {
+     "text": "Traders expect prices to stay flat to firm even after February harvest arrivals.",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    },
+    {
+     "text": "Firm regional prices into the 2027 dry season support Cambodian export earnings, but can keep domestic rice costs high for poor net-buying and returnee households.",
+     "kind": "message",
+     "theme": "Food prices & markets"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-07"
+  },
+  {
+   "id": "almonitor-oil-96-hormuz-2026-12-02",
+   "title": "Oil breaches $96 as Hormuz tensions unsettle markets despite supply gains",
+   "org": "Al-Monitor",
+   "org_type": "Media",
+   "date": "2026-12-02",
+   "shocks": [
+    "ME crisis / fuel & fertilizer"
+   ],
+   "type": "News",
+   "scope": "Global",
+   "summary": "Brent briefly topped US$96 a barrel on 2 December after reports of tankers striking mines in the Strait of Hormuz, after an 18% fall in November.",
+   "url": "https://www.al-monitor.com/originals/2026/12/oil-breaches-96-hormuz-tensions-unsettle-markets-despite-supply-gains",
+   "stream": "media-global",
+   "category": "Media reports",
+   "headline": "Hormuz tanker attacks briefly pushed Brent above US$96, showing fuel prices can rebound quickly despite November's fall.",
+   "key_findings": [
+    "Brent rose above US$96 a barrel on 2 December after gaining about 5% the previous day, then eased back below that level.",
+    "Brent fell about 18% in November, its first monthly decline since June, after nearing US$120 in October.",
+    "Iran's IRGC said five tankers hit sea mines in the Strait of Hormuz, and UKMTO reported an LNG tanker struck by a projectile."
+   ],
+   "cambodia_messages": [
+    "The latest Cambodian fuel price cuts could be reversed if Hormuz disruption pushes crude back up, so transport and pumping costs for farmers remain volatile."
+   ],
+   "statements": [
+    {
+     "text": "Brent rose above US$96 a barrel on 2 December after gaining about 5% the previous day, then eased back below that level.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "Brent fell about 18% in November, its first monthly decline since June, after nearing US$120 in October.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "Iran's IRGC said five tankers hit sea mines in the Strait of Hormuz, and UKMTO reported an LNG tanker struck by a projectile.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "The latest Cambodian fuel price cuts could be reversed if Hormuz disruption pushes crude back up, so transport and pumping costs for farmers remain volatile.",
+     "kind": "message",
+     "theme": "Energy, inputs & economy"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-07"
+  },
   {
    "id": "reuters-oil-first-monthly-loss-since-june-2026-12-01",
    "title": "Oil gains but heads for first monthly loss since June on ME exports",
@@ -54,6 +696,161 @@
      "theme": "Food prices & markets"
     }
    ]
+  },
+  {
+   "id": "xinhua-tourism-arrivals-down-42pct-2026-12-01",
+   "title": "Cambodia rolls out digital tourism licensing amid sharp drop in int'l visitors",
+   "org": "Xinhua",
+   "org_type": "Media",
+   "date": "2026-12-01",
+   "shocks": [
+    "ME crisis / fuel & fertilizer",
+    "Macro / fiscal"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "summary": "Xinhua reports Cambodia's international arrivals fell 42.6% year on year to 2.72 million in January–October 2026, linked partly to fuel-price-driven travel costs, as the Tourism Ministry launched e-licensing.",
+   "url": "https://english.news.cn/asiapacific/20261201/50b4eb347b9046e490e08dc2251c2e2a/c.html",
+   "origin": "Web scan",
+   "added_at": "2026-12-02",
+   "stream": "media-global",
+   "category": "Media reports",
+   "headline": "Foreign tourist arrivals down 42.6% in ten months, squeezing a key source of urban and service-sector jobs.",
+   "key_findings": [
+    "International arrivals totalled 2.72 million in January–October 2026, down 42.6% year on year.",
+    "Xinhua attributes the fall to scam-network publicity and geopolitical tensions that raised fuel prices and dampened travel.",
+    "The Ministry of Tourism launched an online licensing platform on 1 December covering nine tourism licence categories."
+   ],
+   "cambodia_messages": [
+    "A near-halving of foreign arrivals cuts earnings for hotel, restaurant, transport and informal workers around Siem Reap and Phnom Penh, adding to income losses among returnee and farm households."
+   ],
+   "statements": [
+    {
+     "text": "International arrivals totalled 2.72 million in January–October 2026, down 42.6% year on year.",
+     "kind": "finding",
+     "theme": "Households & livelihoods"
+    },
+    {
+     "text": "Xinhua attributes the fall to scam-network publicity and geopolitical tensions that raised fuel prices and dampened travel.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "The Ministry of Tourism launched an online licensing platform on 1 December covering nine tourism licence categories.",
+     "kind": "finding",
+     "theme": "Policy & response"
+    },
+    {
+     "text": "A near-halving of foreign arrivals cuts earnings for hotel, restaurant, transport and informal workers around Siem Reap and Phnom Penh, adding to income losses among returnee and farm households.",
+     "kind": "message",
+     "theme": "Households & livelihoods"
+    }
+   ]
+  },
+  {
+   "id": "gov-moc-fuel-prices-2026-12-01",
+   "title": "Cambodia gasoline prices fall below pre-Middle East conflict levels while diesel stays high",
+   "org": "Ministry of Commerce, Cambodia",
+   "org_type": "Government",
+   "date": "2026-12-01",
+   "shocks": [
+    "ME crisis / fuel & fertilizer",
+    "Prices & markets"
+   ],
+   "type": "Government action",
+   "scope": "Cambodia",
+   "summary": "The Ministry of Commerce cut retail gasoline to 3,800 riels per litre and diesel to 4,650 riels on 1 December; gasoline is now just below its pre-conflict price, but diesel remains about 21% above it.",
+   "url": "https://english.news.cn/20261201/11a79ad58e614aad888a13c9b568710a/c.html",
+   "stream": "government",
+   "category": "Royal Government of Cambodia",
+   "speaker": "",
+   "reported_by": "Xinhua",
+   "headline": "Gasoline back below pre-war price at 3,800 riels, but diesel for farm machinery and transport stays about 21% higher.",
+   "key_findings": [
+    "Regular gasoline fell to 3,800 riels (about US$0.94) per litre on 1 December 2026, just below the late-February pre-conflict price of 3,850 riels.",
+    "Diesel fell to 4,650 riels per litre, still about 20.7% above its pre-conflict level of US$0.95 per litre.",
+    "Cambodia imports all of its fuel, so retail prices track international markets set by the Middle East conflict."
+   ],
+   "cambodia_messages": [
+    "Diesel, which powers irrigation pumps, tractors and food transport, remains costlier than before the conflict just as El Niño raises dry-season pumping needs, keeping production costs high for rice farmers."
+   ],
+   "statements": [
+    {
+     "text": "Regular gasoline fell to 3,800 riels (about US$0.94) per litre on 1 December 2026, just below the late-February pre-conflict price of 3,850 riels.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "Diesel fell to 4,650 riels per litre, still about 20.7% above its pre-conflict level of US$0.95 per litre.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "Cambodia imports all of its fuel, so retail prices track international markets set by the Middle East conflict.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "Diesel, which powers irrigation pumps, tractors and food transport, remains costlier than before the conflict just as El Niño raises dry-season pumping needs, keeping production costs high for rice farmers.",
+     "kind": "message",
+     "theme": "Agriculture & fisheries"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-07"
+  },
+  {
+   "id": "bga-us-18pct-tariff-cambodia-2026-12-01",
+   "title": "Cambodia Proposed 18% US Tariff Creates a Brief Strategic Opening for Its Exports",
+   "org": "BowerGroupAsia",
+   "org_type": "Think tank / research",
+   "date": "2026-12-01",
+   "shocks": [
+    "US tariffs / trade"
+   ],
+   "type": "Analysis / assessment",
+   "scope": "Cambodia",
+   "summary": "A BowerGroupAsia client update reviews USTR's proposed Section 301 tariff of up to 18% on Cambodian exports, which could rise to 25%, and the sectors and exemptions involved.",
+   "url": "https://bowergroupasia.com/?p=8212",
+   "stream": "analysis",
+   "category": "Research & think tanks",
+   "headline": "Proposed US tariff of up to 18% on Cambodian exports could rise to 25%, putting garment and footwear jobs at risk.",
+   "key_findings": [
+    "USTR proposed a Section 301 tariff of up to 18% on Cambodian exports, and may consider up to 25% if consultations and trade commitments are judged insufficient.",
+    "The proposed rate takes account of the existing 10% Section 301 forced-labour tariff and Section 232 duties; goods under Section 232 actions would be exempt.",
+    "USTR cites reliance on Chinese inputs, labour protections and excess production, and floats a textile mechanism with lower rates for Cambodian apparel; garment, footwear, travel goods, tyre and solar sectors are under review."
+   ],
+   "cambodia_messages": [
+    "Higher US tariffs would add to job losses in export factories, a key income source for low-wage workers and their rural families already hit by drought and the border closure."
+   ],
+   "statements": [
+    {
+     "text": "USTR proposed a Section 301 tariff of up to 18% on Cambodian exports, and may consider up to 25% if consultations and trade commitments are judged insufficient.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy",
+     "short": "US proposes tariff of up to 18% on Cambodian exports, possibly 25%."
+    },
+    {
+     "text": "The proposed rate takes account of the existing 10% Section 301 forced-labour tariff and Section 232 duties; goods under Section 232 actions would be exempt.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy",
+     "short": "Proposed rate builds on existing 10% forced-labour tariff and Section 232 duties."
+    },
+    {
+     "text": "USTR cites reliance on Chinese inputs, labour protections and excess production, and floats a textile mechanism with lower rates for Cambodian apparel; garment, footwear, travel goods, tyre and solar sectors are under review.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy",
+     "short": "Garment, footwear, travel goods, tyre and solar sectors under US review."
+    },
+    {
+     "text": "Higher US tariffs would add to job losses in export factories, a key income source for low-wage workers and their rural families already hit by drought and the border closure.",
+     "kind": "message",
+     "theme": "Households & livelihoods",
+     "short": "Higher tariffs threaten factory jobs that support low-income rural families."
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-07"
   },
   {
    "id": "cambodianess-cop31-failed-cambodia-cannot-wait-2026-11-29",
@@ -823,6 +1620,35 @@
    ]
   },
   {
+   "id": "kt-serey-cites-us-rates-as-pressures-on-cambodia-s-economy-in-bloomberg-interview",
+   "title": "Serey cites US rates as pressures on Cambodia's economy in Bloomberg interview",
+   "org": "Khmer Times",
+   "org_type": "Media",
+   "date": "2026-11-24",
+   "shocks": [
+    "Macro / fiscal",
+    "US tariffs / trade"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date approximate, estimated from the outlet's article sequence.",
+   "url": "https://khmertimeskh.com/502062319/serey-cites-us-rates-as-pressures-on-cambodias-economy-in-bloomberg-interview",
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-02",
+   "stream": "media-local",
+   "category": "Media reports",
+   "headline": "Serey cites US rates as pressures on Cambodia's economy in Bloomberg interview",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: Serey cites US rates as pressures on Cambodia's economy in Bloomberg interview",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    }
+   ]
+  },
+  {
    "id": "mekong-memo-cambodia-weekly-2026-11-23",
    "title": "Cambodia 20261123 (Mekong Memo Cambodia Weekly)",
    "org": "The Mekong Memo",
@@ -960,6 +1786,57 @@
    ]
   },
   {
+   "id": "cambodianess-water-reserves-4-7bn-m3-2026-11-23",
+   "title": "Cambodia Holds 4.7 Billion Cubic Meters of Water as El Nino Threatens 2027 Dry Season",
+   "org": "Ministry of Water Resources and Meteorology",
+   "org_type": "Government",
+   "date": "2026-11-23",
+   "shocks": [
+    "El Niño / drought"
+   ],
+   "type": "Government action",
+   "scope": "Cambodia",
+   "summary": "Following a 20 November Council of Ministers meeting, the water ministry reported about 4.7 billion m³ stored in 1,659 reservoirs and over 400 mobile pumps ready, and told provinces to prioritise household water and dry-season rice.",
+   "url": "https://cambodianess.com/article/cambodia-holds-47-billion-cubic-meters-of-water-as-el-nino-threatens-2027-dry-season",
+   "stream": "government",
+   "category": "Royal Government of Cambodia",
+   "speaker": "",
+   "reported_by": "Cambodianess",
+   "headline": "Reservoirs hold 4.7 billion m³ ahead of El Niño dry season; provinces told to put household water first.",
+   "key_findings": [
+    "About 4.7 billion m³ of water is stored in 1,659 reservoirs; twelve major reservoirs, including Kamping Puoy, Trapeang Thma and Stung Chinit, are 93–100% full.",
+    "More than 400 mobile water pumps are ready: 115 held by the ministry and about 300 distributed to provincial and municipal departments.",
+    "El Niño could persist until February 2027, with temperatures rising 1.5°C to 3°C between February and April; the Ministry of Environment issued seven measures against forest fires."
+   ],
+   "cambodia_messages": [
+    "Full reservoirs give a buffer for dry-season rice, but rationing that prioritises household water means farmers outside irrigation schemes may face reduced second crops and income."
+   ],
+   "statements": [
+    {
+     "text": "About 4.7 billion m³ of water is stored in 1,659 reservoirs; twelve major reservoirs, including Kamping Puoy, Trapeang Thma and Stung Chinit, are 93–100% full.",
+     "kind": "finding",
+     "theme": "Climate & water"
+    },
+    {
+     "text": "More than 400 mobile water pumps are ready: 115 held by the ministry and about 300 distributed to provincial and municipal departments.",
+     "kind": "finding",
+     "theme": "Policy & response"
+    },
+    {
+     "text": "El Niño could persist until February 2027, with temperatures rising 1.5°C to 3°C between February and April; the Ministry of Environment issued seven measures against forest fires.",
+     "kind": "finding",
+     "theme": "Climate & water"
+    },
+    {
+     "text": "Full reservoirs give a buffer for dry-season rice, but rationing that prioritises household water means farmers outside irrigation schemes may face reduced second crops and income.",
+     "kind": "message",
+     "theme": "Agriculture & fisheries"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-05"
+  },
+  {
    "id": "kt-ministry-prepares-six-point-plan-to-tackle-el-nino-drought",
    "title": "Ministry prepares six-point plan to tackle El Niño drought",
    "org": "Khmer Times",
@@ -1033,6 +1910,34 @@
      "text": "Many returned border households remain only partly back in farming, leaving agriculture-dependent families with weakened incomes going into an El Niño dry season.",
      "kind": "message",
      "theme": "Households & livelihoods"
+    }
+   ]
+  },
+  {
+   "id": "kt-regional-cooperation-pledged-to-protect-mekong-river-and-tonle-sap-lake",
+   "title": "Regional cooperation pledged to protect Mekong River and Tonle Sap Lake",
+   "org": "Khmer Times",
+   "org_type": "Media",
+   "date": "2026-11-22",
+   "shocks": [
+    "El Niño / drought"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date approximate, estimated from the outlet's article sequence.",
+   "url": "https://www.khmertimeskh.com/502061539/regional-cooperation-pledged-to-protect-mekong-river-and-tonle-sap-lake",
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-07",
+   "stream": "media-local",
+   "category": "Media reports",
+   "headline": "Regional cooperation pledged to protect Mekong River and Tonle Sap Lake",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: Regional cooperation pledged to protect Mekong River and Tonle Sap Lake",
+     "kind": "finding",
+     "theme": "Climate & water"
     }
    ]
   },
@@ -1745,6 +2650,89 @@
      "text": "Continued displacement without regional recognition leaves border households dependent on domestic assistance for longer.",
      "kind": "message",
      "theme": "Households & livelihoods"
+    }
+   ]
+  },
+  {
+   "id": "vnplus-mrc-council-el-nino-dry-season-2026-11-20",
+   "title": "Mekong River cooperation strengthened to safeguard regional water security",
+   "org": "VietnamPlus (VNA)",
+   "org_type": "Media",
+   "date": "2026-11-20",
+   "shocks": [
+    "El Niño / drought"
+   ],
+   "type": "News",
+   "scope": "Regional",
+   "summary": "VNA reports the MRC Council session in Hanoi flagged risks of drought, reduced flows and salinity from a strong El Niño in the 2026–27 dry season; Cambodia's Thor Chetha will chair the Council in 2027.",
+   "url": "https://en.vietnamplus.vn/mekong-river-cooperation-strengthened-to-safeguard-regional-water-security-post355847.vnp",
+   "origin": "Web scan",
+   "added_at": "2026-12-02",
+   "stream": "media-global",
+   "category": "Media reports",
+   "headline": "MRC Council warns strong El Niño may cut Mekong flows this dry season; Cambodia to chair Council in 2027.",
+   "key_findings": [
+    "The 33rd MRC Council met in Hanoi on 20 November with Cambodia, Laos, Thailand and Viet Nam attending.",
+    "Studies cited at the meeting warn a strong or very strong El Niño could bring drought, lower river flows and salinity in the 2026–27 dry season.",
+    "Cambodia's Water Resources Minister Thor Chetha takes over the MRC Council chair for 2027.",
+    "Viet Nam called for better sharing of reservoir operation data and emergency notification among member states."
+   ],
+   "cambodia_messages": [
+    "Reduced Mekong flows in the coming dry season threaten Tonle Sap fish catches and dry-season rice irrigation, making early basin-wide reservoir data sharing important for Cambodian farmers and fishers."
+   ],
+   "statements": [
+    {
+     "text": "The 33rd MRC Council met in Hanoi on 20 November with Cambodia, Laos, Thailand and Viet Nam attending.",
+     "kind": "finding",
+     "theme": "Policy & response"
+    },
+    {
+     "text": "Studies cited at the meeting warn a strong or very strong El Niño could bring drought, lower river flows and salinity in the 2026–27 dry season.",
+     "kind": "finding",
+     "theme": "Climate & water"
+    },
+    {
+     "text": "Cambodia's Water Resources Minister Thor Chetha takes over the MRC Council chair for 2027.",
+     "kind": "finding",
+     "theme": "Policy & response"
+    },
+    {
+     "text": "Viet Nam called for better sharing of reservoir operation data and emergency notification among member states.",
+     "kind": "finding",
+     "theme": "Climate & water"
+    },
+    {
+     "text": "Reduced Mekong flows in the coming dry season threaten Tonle Sap fish catches and dry-season rice irrigation, making early basin-wide reservoir data sharing important for Cambodian farmers and fishers.",
+     "kind": "message",
+     "theme": "Agriculture & fisheries"
+    }
+   ]
+  },
+  {
+   "id": "kt-cambodia-urges-protection-of-mekong-flow-to-safeguard-tonle-sap-and-livelihoods",
+   "title": "Cambodia urges protection of Mekong flow to safeguard Tonle Sap and livelihoods",
+   "org": "Khmer Times",
+   "org_type": "Media",
+   "date": "2026-11-20",
+   "shocks": [
+    "El Niño / drought"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date approximate, estimated from the outlet's article sequence.",
+   "url": "https://www.khmertimeskh.com/502060778/cambodia-urges-protection-of-mekong-flow-to-safeguard-tonle-sap-and-livelihoods",
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-07",
+   "stream": "media-local",
+   "category": "Media reports",
+   "headline": "Cambodia urges protection of Mekong flow to safeguard Tonle Sap and livelihoods",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: Cambodia urges protection of Mekong flow to safeguard Tonle Sap and livelihoods",
+     "kind": "finding",
+     "theme": "Climate & water"
     }
    ]
   },
@@ -6153,6 +7141,66 @@
    ],
    "origin": "Web scan",
    "added_at": "2026-11-02"
+  },
+  {
+   "id": "unicef-cambodia-el-nino-sitrep-1-2026-10-30",
+   "title": "El Niño 2026–2027, Cambodia Country Office Preparedness Situation Report No. 1",
+   "org": "UNICEF Cambodia",
+   "org_type": "UN agency",
+   "date": "2026-10-30",
+   "shocks": [
+    "El Niño / drought"
+   ],
+   "type": "Situation update",
+   "scope": "Cambodia",
+   "summary": "UNICEF's first El Niño preparedness sitrep sets out child exposure in drought-prone areas, a sector-by-sector funding requirement, and plans for shock-responsive cash with NSAF and WFP and nutrition support in five provinces.",
+   "url": "https://www.unicef.org/media/185446/file/UNICEF-Cambodia-Humanitarian-Situation-Report-No-1-El-Nino-30-October-2026.pdf.pdf",
+   "stream": "analysis",
+   "category": "UN & humanitarian",
+   "headline": "UNICEF counts 1.3 million children in drought-prone areas and plans cash support for up to 100,000 vulnerable households.",
+   "key_findings": [
+    "About 1.3 million children (around 640,000 girls) live in historically drought-prone areas covering 17 provinces, 77 districts and 360 communes; these are exposure figures, not observed impacts.",
+    "Exposed services include 3,872 schools (about 1.07 million students), 401 health facilities and 132 private water operators serving about 554,700 households.",
+    "The short- and medium-term requirement totals 2,474,936 (currency not stated in the extracted text), led by Education (663,000), WASH (550,836) and Health (407,500).",
+    "UNICEF plans social protection support for up to 100,000 climate-affected vulnerable households with NSAF and WFP, and nutrition support for about 71,500 children in five provinces."
+   ],
+   "cambodia_messages": [
+    "Children in drought-prone provinces face heightened risks to water, schooling and nutrition through mid-2027; shock-responsive cash via the national system is the main planned buffer for poor households."
+   ],
+   "statements": [
+    {
+     "text": "About 1.3 million children (around 640,000 girls) live in historically drought-prone areas covering 17 provinces, 77 districts and 360 communes; these are exposure figures, not observed impacts.",
+     "kind": "finding",
+     "theme": "Households & livelihoods",
+     "short": "1.3 million children live in drought-prone areas."
+    },
+    {
+     "text": "Exposed services include 3,872 schools (about 1.07 million students), 401 health facilities and 132 private water operators serving about 554,700 households.",
+     "kind": "finding",
+     "theme": "Climate & water",
+     "short": "3,872 schools and 401 health facilities exposed to drought."
+    },
+    {
+     "text": "The short- and medium-term requirement totals 2,474,936 (currency not stated in the extracted text), led by Education (663,000), WASH (550,836) and Health (407,500).",
+     "kind": "finding",
+     "theme": "Policy & response",
+     "short": "Requirement totals about 2.47 million across sectors."
+    },
+    {
+     "text": "UNICEF plans social protection support for up to 100,000 climate-affected vulnerable households with NSAF and WFP, and nutrition support for about 71,500 children in five provinces.",
+     "kind": "finding",
+     "theme": "Policy & response",
+     "short": "Cash planned for up to 100,000 households; nutrition for 71,500 children."
+    },
+    {
+     "text": "Children in drought-prone provinces face heightened risks to water, schooling and nutrition through mid-2027; shock-responsive cash via the national system is the main planned buffer for poor households.",
+     "kind": "message",
+     "theme": "Households & livelihoods",
+     "short": "Child water, schooling and nutrition at risk through mid-2027."
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-05"
   },
   {
    "id": "kt-cambodia-s-international-tourist-arrivals-plunge-43-7-in-jan",
@@ -10938,6 +11986,34 @@
    ]
   },
   {
+   "id": "kt-cambodia-backs-un-call-for-safe-return-of-civilians-displaced-by-border-dispute",
+   "title": "Cambodia backs UN call for safe return of civilians displaced by border dispute",
+   "org": "Khmer Times",
+   "org_type": "Media",
+   "date": "2026-10-03",
+   "shocks": [
+    "Thai border closure"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date approximate, estimated from the outlet's article sequence.",
+   "url": "https://www.khmertimeskh.com/502035501/cambodia-backs-un-call-for-safe-return-of-civilians-displaced-by-border-dispute",
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-07",
+   "stream": "media-local",
+   "category": "Media reports",
+   "headline": "Cambodia backs UN call for safe return of civilians displaced by border dispute",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: Cambodia backs UN call for safe return of civilians displaced by border dispute",
+     "kind": "finding",
+     "theme": "Policy & response"
+    }
+   ]
+  },
+  {
    "id": "fao-ffpi-2026-09",
    "title": "FAO Food Price Index – September 2026 (highest since Nov 2022)",
    "org": "FAO",
@@ -11836,6 +12912,34 @@
    ]
   },
   {
+   "id": "kt-displaced-families-wait-to-go-home-amid-uncertainty",
+   "title": "Displaced families wait to go home amid uncertainty",
+   "org": "Khmer Times",
+   "org_type": "Media",
+   "date": "2026-09-29",
+   "shocks": [
+    "Thai border closure"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date approximate, estimated from the outlet's article sequence.",
+   "url": "https://www.khmertimeskh.com/502029383/displaced-families-wait-to-go-home-amid-uncertainty",
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-05",
+   "stream": "media-local",
+   "category": "Media reports",
+   "headline": "Displaced families wait to go home amid uncertainty",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: Displaced families wait to go home amid uncertainty",
+     "kind": "finding",
+     "theme": "Households & livelihoods"
+    }
+   ]
+  },
+  {
    "id": "imf-art4-2026-cambodia",
    "title": "Cambodia: IMF Executive Board Concludes 2026 Article IV Consultation (PR 26/307)",
    "org": "International Monetary Fund",
@@ -12230,6 +13334,35 @@
    ],
    "origin": "Headline monitoring",
    "added_at": "2026-10-31"
+  },
+  {
+   "id": "kt-govt-launches-1-22-billion-programme-to-cushion-crises-impact",
+   "title": "Govt launches $1.22 billion programme to cushion crises impact",
+   "org": "Khmer Times",
+   "org_type": "Media",
+   "date": "2026-09-18",
+   "shocks": [
+    "Macro / fiscal",
+    "ME crisis / fuel & fertilizer"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date approximate, estimated from the outlet's article sequence.",
+   "url": "https://www.khmertimeskh.com/502019082/govt-launches-1-22-billion-programme-to-cushion-crises-impact",
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-07",
+   "stream": "media-local",
+   "category": "Media reports",
+   "headline": "Govt launches $1.22 billion programme to cushion crises impact",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: Govt launches $1.22 billion programme to cushion crises impact",
+     "kind": "finding",
+     "theme": "Policy & response"
+    }
+   ]
   },
   {
    "id": "capred-el-nino-policy-brief-2026",
@@ -15366,6 +16499,34 @@
    ]
   },
   {
+   "id": "kt-cambodia-in-search-of-energy-security",
+   "title": "Cambodia in search of energy security",
+   "org": "Khmer Times",
+   "org_type": "Media",
+   "date": "2026-05-09",
+   "shocks": [
+    "ME crisis / fuel & fertilizer"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date approximate, estimated from the outlet's article sequence.",
+   "url": "https://www.khmertimeskh.com/501910396/cambodia-in-search-of-energy-security",
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-02",
+   "stream": "media-local",
+   "category": "Media reports",
+   "headline": "Cambodia in search of energy security",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: Cambodia in search of energy security",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    }
+   ]
+  },
+  {
    "id": "wfp-seasonal-monitoring-apr-2026",
    "title": "Seasonal Monitoring in Cambodia - April 2026",
    "org": "WFP",
@@ -16875,6 +18036,35 @@
    ]
   },
   {
+   "id": "kt-fuel-price-hike-hits-households-and-businesses-what-should-the-govt-do",
+   "title": "Fuel price hike hits households and businesses, what should the govt do?",
+   "org": "Khmer Times",
+   "org_type": "Media",
+   "date": "2026-03-14",
+   "shocks": [
+    "ME crisis / fuel & fertilizer",
+    "Prices & markets"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date approximate, estimated from the outlet's article sequence.",
+   "url": "https://www.khmertimeskh.com/501861959/fuel-price-hike-hits-households-and-businesses-what-should-the-govt-do/",
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-02",
+   "stream": "media-local",
+   "category": "Media reports",
+   "headline": "Fuel price hike hits households and businesses, what should the govt do?",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: Fuel price hike hits households and businesses, what should the govt do?",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    }
+   ]
+  },
+  {
    "id": "kt-labour-ministry-shrugs-off-thailand-ban-on-cambodian-migrant",
    "title": "Labour Ministry shrugs off Thailand ban on Cambodian migrant workers",
    "org": "Khmer Times",
@@ -17293,6 +18483,35 @@
    "statements": [
     {
      "text": "Headline only, full article not reviewed: Kampong Speu opens 20,000 jobs to welcome returning migrant workers",
+     "kind": "finding",
+     "theme": "Households & livelihoods"
+    }
+   ]
+  },
+  {
+   "id": "kt-labour-ministry-assures-workers-of-ample-job-opportunities-at-home",
+   "title": "Labour Ministry Assures Workers of Ample Job Opportunities at Home",
+   "org": "Khmer Times",
+   "org_type": "Media",
+   "date": "2026-02-24",
+   "shocks": [
+    "Thai border closure",
+    "Remittances & migration"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date approximate, estimated from the outlet's article sequence.",
+   "url": "https://www.khmertimeskh.com/501847768/labour-ministry-assures-workers-of-ample-job-opportunities-at-home/",
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-02",
+   "stream": "media-local",
+   "category": "Media reports",
+   "headline": "Labour Ministry Assures Workers of Ample Job Opportunities at Home",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: Labour Ministry Assures Workers of Ample Job Opportunities at Home",
      "kind": "finding",
      "theme": "Households & livelihoods"
     }
@@ -18618,6 +19837,34 @@
    "statements": [
     {
      "text": "Headline only, full article not reviewed: Cambodia eases tariffs on green energy products amid oil and gas crisis",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    }
+   ]
+  },
+  {
+   "id": "ppp-opportunities-and-risks-from-latest-us-tariffs-thailand-vietnam-face-higher-rate",
+   "title": "'Opportunities and risks' from latest US tariffs; Thailand, Vietnam face higher rate",
+   "org": "Phnom Penh Post",
+   "org_type": "Media",
+   "date": "",
+   "shocks": [
+    "US tariffs / trade"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Publication date not confirmed.",
+   "url": "https://phnompenhpost.com/business/opportunities-and-risks-from-latest-us-tariffs-thailand-vietnam-face-higher-rate/",
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-02",
+   "stream": "media-local",
+   "category": "Media reports",
+   "headline": "'Opportunities and risks' from latest US tariffs; Thailand, Vietnam face higher rate",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: 'Opportunities and risks' from latest US tariffs; Thailand, Vietnam face higher rate",
      "kind": "finding",
      "theme": "Energy, inputs & economy"
     }

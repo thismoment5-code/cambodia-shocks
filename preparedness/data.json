@@ -1,16 +1,16 @@
 {
  "meta": {
-  "as_of": "2026-11-30",
-  "last_update": "2026-11-30T10:10:47Z",
-  "update_note": "1 action added (Save the Children / EU early warning programme); regional outlook refreshed",
-  "next_update": "every 5 days"
+  "as_of": "2026-12-07",
+  "last_update": "2026-12-07T08:20:18Z",
+  "update_note": "2 new actions added (MOWRAM water reserves and pumps; China emergency rice aid); global and national outlook refreshed",
+  "next_update": "weekly (Mondays)"
  },
  "outlook": [
   {
    "label": "Global outlook",
-   "text": "NOAA CPC (12 Nov): strong-to-very strong El Niño likely through Jan–Mar 2027, about a 60% chance of a historic event.",
-   "source": "NOAA CPC",
-   "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
+   "text": "WMO (3 Dec): the 2026–27 El Niño is record-breaking and near its peak; near-100% chance it persists through March 2027, 90% for Feb–Apr and 80% for Mar–May 2027.",
+   "source": "WMO",
+   "url": "https://wmo.int/media/news/record-breaking-el-nino-set-continue-until-least-march-2027"
   },
   {
    "label": "Regional outlook",
@@ -20,15 +20,15 @@
   },
   {
    "label": "National",
-   "text": "MOWRAM expects El Niño to persist through February 2027. NCDM: drought affected 302,121 ha of rice between January and September 2026.",
-   "source": "Cambodianess",
-   "url": "https://cambodianess.com/article/natural-disasters-79-people-dead-18000-rice-field-hectares-destroyed-since-january"
+   "text": "MOWRAM (23 Nov): El Niño may persist to February 2027, with temperatures possibly 1.5–3°C higher in February–April; about 4.7 billion m³ of water is stored in 1,659 reservoirs. NCDM: drought affected 302,121 ha of rice between January and September 2026.",
+   "source": "MOWRAM via Cambodianess",
+   "url": "https://cambodianess.com/article/cambodia-holds-47-billion-cubic-meters-of-water-as-el-nino-threatens-2027-dry-season"
   }
  ],
  "observations": [
   {
    "title": "Water comes first",
-   "text": "Most government actions so far focus on storing and rationing water. MOWRAM, MRD, MISTI and the Prime Minister all put household drinking water ahead of dry-season rice."
+   "text": "Most government actions so far focus on storing and rationing water. MOWRAM, MRD, MISTI and the Prime Minister all put household drinking water ahead of dry-season rice; MOWRAM reports about 4.7 billion m³ in storage and more than 400 mobile pumps positioned."
   },
   {
    "title": "Funding not yet quantified",
@@ -195,6 +195,11 @@
   {
    "key": "eu",
    "name": "European Union (EU)",
+   "group": "dp"
+  },
+  {
+   "key": "china",
+   "name": "Government of China",
    "group": "dp"
   }
  ],
@@ -879,6 +884,43 @@
    "flood_related": false,
    "source": "CamboJA News",
    "url": "https://cambojanews.com/cambodia-braces-for-el-nino-as-heat-drought-threaten-farms-and-water-supply/"
+  },
+  {
+   "id": "a036",
+   "label": "Water reserves, pumps",
+   "actors": [
+    "mowram"
+   ],
+   "date": "2026-11-23",
+   "title": "Water reserves and mobile pumps readied for the dry season",
+   "text": "Following a Council of Ministers meeting on 20 November, MOWRAM reported about 4.7 billion cubic metres stored in 1,659 reservoirs and more than 400 mobile water pumps, about 300 of them distributed to provincial departments. Provinces were told to prioritise household water and dry-season rice, alongside irrigation repairs and protection of water sources.",
+   "themes": [
+    "water",
+    "agri"
+   ],
+   "status": "In effect",
+   "headline_only": false,
+   "flood_related": false,
+   "source": "Cambodianess",
+   "url": "https://cambodianess.com/article/cambodia-holds-47-billion-cubic-meters-of-water-as-el-nino-threatens-2027-dry-season"
+  },
+  {
+   "id": "a037",
+   "label": "Emergency rice aid",
+   "actors": [
+    "china"
+   ],
+   "date": "2026-12-04",
+   "title": "China donates 275 tonnes of emergency rice to flood-hit families",
+   "text": "Khmer Times reports that China has donated 275 tonnes of emergency rice to flood-hit Cambodian families.",
+   "themes": [
+    "sp"
+   ],
+   "status": "Delivered",
+   "headline_only": true,
+   "flood_related": true,
+   "source": "Khmer Times",
+   "url": "https://www.khmertimeskh.com/502067352/china-donates-275-tonnes-of-emergency-rice-to-flood-hit-cambodian-families"
   }
  ],
  "coordination": [

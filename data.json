@@ -1,10 +1,60 @@
 {
  "meta": {
-  "last_scan": "2026-12-06T23:42:32+00:00",
-  "scan_note": "4 new items added; 5 Khmer Times / Phnom Penh Post headlines",
+  "last_scan": "2026-12-07T23:42:07+00:00",
+  "scan_note": "4 new items added; 0 Khmer Times / Phnom Penh Post headlines",
   "schema": "v2"
  },
  "items": [
+  {
+   "id": "xinhua-rice-exports-jan-nov-2026",
+   "title": "Cambodia's milled rice exports reach 1.2 mln tonnes in Jan.-Nov.",
+   "org": "Xinhua",
+   "org_type": "Media",
+   "date": "2026-12-07",
+   "shocks": [
+    "Prices & markets",
+    "El Niño / drought"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "summary": "Cambodia Rice Federation figures show record milled rice exports of 1.2 million tonnes worth nearly US$700 million in January–November 2026, shipped to 122 destinations.",
+   "url": "https://english.news.cn/20261207/c5655c18bc124971ae6d49965de7a1d2/c.html",
+   "stream": "media-global",
+   "category": "Media reports",
+   "headline": "Cambodia's rice exports hit a record 1.2 million tonnes in eleven months, despite drought and flood losses.",
+   "key_findings": [
+    "Milled rice exports reached a record 1.2 million tonnes in January–November 2026, earning nearly US$700 million, according to the Cambodia Rice Federation.",
+    "Cambodian rice went to 122 destinations, with China, the Philippines and the EU the main markets.",
+    "DPM Sok Chenda Sophea credited buyer confidence in quality and fragrant varieties for the export surge."
+   ],
+   "cambodia_messages": [
+    "Strong export demand supports farm-gate paddy prices and rural incomes, but needs watching against El Niño-reduced dry-season output so domestic rice supply and prices for poor net-buying households stay stable."
+   ],
+   "statements": [
+    {
+     "text": "Milled rice exports reached a record 1.2 million tonnes in January–November 2026, earning nearly US$700 million, according to the Cambodia Rice Federation.",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    },
+    {
+     "text": "Cambodian rice went to 122 destinations, with China, the Philippines and the EU the main markets.",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    },
+    {
+     "text": "DPM Sok Chenda Sophea credited buyer confidence in quality and fragrant varieties for the export surge.",
+     "kind": "finding",
+     "theme": "Agriculture & fisheries"
+    },
+    {
+     "text": "Strong export demand supports farm-gate paddy prices and rural incomes, but needs watching against El Niño-reduced dry-season output so domestic rice supply and prices for poor net-buying households stay stable.",
+     "kind": "message",
+     "theme": "Food prices & markets"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-08"
+  },
   {
    "id": "cmb-asia-rice-elevated-2026-12-05",
    "title": "Asian rice stays elevated as India, Thailand and Vietnam pull in competing demand",
@@ -313,6 +363,56 @@
      "theme": "Policy & response"
     }
    ]
+  },
+  {
+   "id": "cmb-asian-rice-india-shortfall-dec4",
+   "title": "Indian Shortfall Keeps Asian Rice Prices Elevated Despite Vietnam's Export Surge",
+   "org": "CMB News (Commodity Board Europe)",
+   "org_type": "Media",
+   "date": "2026-12-04",
+   "shocks": [
+    "Prices & markets",
+    "El Niño / drought"
+   ],
+   "type": "News",
+   "scope": "Regional",
+   "summary": "Asian rice export quotes stayed near 19-month highs in early December as India's El Niño-hit summer crop is projected to fall for the first time in a decade, while Vietnam's exports surged.",
+   "url": "https://commodity-board.com/indian-shortfall-keeps-asian-rice-prices-elevated-despite-vietnam-s-export-surge",
+   "stream": "media-global",
+   "category": "Media reports",
+   "headline": "El Niño cuts India's rice crop for the first time in a decade, keeping Asian rice prices high.",
+   "key_findings": [
+    "Indian 5% broken rice was offered at about US$396–403/t, near 19-month highs; Thai 5% at US$523–530/t and Vietnamese at US$475–485/t.",
+    "India's 2026/27 summer rice output is projected at 121.91 million t, down 2.3% and its first fall in a decade, linked to a weak El Niño monsoon.",
+    "Vietnam shipped about 689,000 t in November, up about 85% year on year, for 7.6 Mt in January–November."
+   ],
+   "cambodia_messages": [
+    "Tight regional supply keeps demand for Cambodian rice strong, but higher regional prices can pass through to domestic retail rice for poor households during the dry season."
+   ],
+   "statements": [
+    {
+     "text": "Indian 5% broken rice was offered at about US$396–403/t, near 19-month highs; Thai 5% at US$523–530/t and Vietnamese at US$475–485/t.",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    },
+    {
+     "text": "India's 2026/27 summer rice output is projected at 121.91 million t, down 2.3% and its first fall in a decade, linked to a weak El Niño monsoon.",
+     "kind": "finding",
+     "theme": "Agriculture & fisheries"
+    },
+    {
+     "text": "Vietnam shipped about 689,000 t in November, up about 85% year on year, for 7.6 Mt in January–November.",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    },
+    {
+     "text": "Tight regional supply keeps demand for Cambodian rice strong, but higher regional prices can pass through to domestic retail rice for poor households during the dry season.",
+     "kind": "message",
+     "theme": "Food prices & markets"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-08"
   },
   {
    "id": "wmo-record-el-nino-to-march-2027-2026-12-03",
@@ -648,6 +748,55 @@
    "added_at": "2026-12-07"
   },
   {
+   "id": "cambodianess-20000-displaced-anniversary",
+   "title": "Around 20,000 Yet to Return Home as Border Conflict Anniversary Nears",
+   "org": "Cambodianess",
+   "org_type": "Media",
+   "date": "2026-12-02",
+   "shocks": [
+    "Thai border closure"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "summary": "Citing the Ministry of Interior, Cambodianess reports that about 20,000 people remain displaced a year after the December 2025 border clashes, some living in nearly 5,000 temporary government houses.",
+   "url": "https://cambodianess.com/article/around-20000-yet-to-return-home-as-border-conflict-anniversary-nears",
+   "stream": "media-local",
+   "category": "Media reports",
+   "headline": "A year on, about 20,000 border-displaced Cambodians still cannot return home; many live in temporary government housing.",
+   "key_findings": [
+    "About 20,000 people remain displaced, some in nearly 5,000 temporary government houses in Banteay Meanchey, Oddar Meanchey, Preah Vihear and Pursat (Ministry of Interior).",
+    "The 2025 clashes (July and 7–27 December) displaced about 650,000 people across seven provinces; the December round killed 32 and injured 94.",
+    "The Ministry reported Thai forces still occupying Cambodian land, including land clearing near O'Smach in late November, and urged faster boundary demarcation."
+   ],
+   "cambodia_messages": [
+    "Protracted displacement keeps about 20,000 people cut off from their land and livelihoods, so they remain reliant on assistance as El Niño dry-season stress builds in the border provinces."
+   ],
+   "statements": [
+    {
+     "text": "About 20,000 people remain displaced, some in nearly 5,000 temporary government houses in Banteay Meanchey, Oddar Meanchey, Preah Vihear and Pursat (Ministry of Interior).",
+     "kind": "finding",
+     "theme": "Households & livelihoods"
+    },
+    {
+     "text": "The 2025 clashes (July and 7–27 December) displaced about 650,000 people across seven provinces; the December round killed 32 and injured 94.",
+     "kind": "finding",
+     "theme": "Households & livelihoods"
+    },
+    {
+     "text": "The Ministry reported Thai forces still occupying Cambodian land, including land clearing near O'Smach in late November, and urged faster boundary demarcation.",
+     "kind": "finding",
+     "theme": "Policy & response"
+    },
+    {
+     "text": "Protracted displacement keeps about 20,000 people cut off from their land and livelihoods, so they remain reliant on assistance as El Niño dry-season stress builds in the border provinces.",
+     "kind": "message",
+     "theme": "Households & livelihoods"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-08"
+  },
+  {
    "id": "reuters-oil-first-monthly-loss-since-june-2026-12-01",
    "title": "Oil gains but heads for first monthly loss since June on ME exports",
    "org": "Reuters (via Business Recorder)",
@@ -851,6 +1000,51 @@
    ],
    "origin": "Web scan",
    "added_at": "2026-12-07"
+  },
+  {
+   "id": "na-2027-budget-passed",
+   "title": "Cambodian Parliament Passes $10.47 bln Draft Budget for 2027, Up 3.9 pct",
+   "org": "National Assembly of Cambodia",
+   "org_type": "Government",
+   "date": "2026-12-01",
+   "shocks": [
+    "Macro / fiscal"
+   ],
+   "type": "Government action",
+   "scope": "Cambodia",
+   "speaker": "",
+   "reported_by": "Cambodianess (Xinhua)",
+   "summary": "The National Assembly unanimously approved a 2027 draft budget of about US$10.47 billion, up 3.9% on 2026, with a deficit to be financed by concessional borrowing and sovereign bonds.",
+   "url": "https://cambodianess.com/index.php/article/cambodian-parliament-passes-1047-bln-draft-budget-for-2027-up-39-pct",
+   "stream": "government",
+   "category": "Royal Government of Cambodia",
+   "headline": "Parliament passes a US$10.47 billion 2027 budget, up 3.9%, with a gap financed by loans and bonds.",
+   "key_findings": [
+    "The National Assembly approved a 2027 draft budget of 42,519 billion riels (about US$10.47 billion), up 3.9% from 2026; all 111 lawmakers present voted in favour.",
+    "Expected 2027 revenue is about US$8.65 billion; the gap will be covered by borrowing from partners and sovereign bonds. The budget equals 17.75% of GDP."
+   ],
+   "cambodia_messages": [
+    "With revenue short of spending and a deficit financed by debt, fiscal room for new El Niño or price-shock relief in 2027 is limited, which puts more weight on targeting existing cash transfers."
+   ],
+   "statements": [
+    {
+     "text": "The National Assembly approved a 2027 draft budget of 42,519 billion riels (about US$10.47 billion), up 3.9% from 2026; all 111 lawmakers present voted in favour.",
+     "kind": "finding",
+     "theme": "Policy & response"
+    },
+    {
+     "text": "Expected 2027 revenue is about US$8.65 billion; the gap will be covered by borrowing from partners and sovereign bonds. The budget equals 17.75% of GDP.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "With revenue short of spending and a deficit financed by debt, fiscal room for new El Niño or price-shock relief in 2027 is limited, which puts more weight on targeting existing cash transfers.",
+     "kind": "message",
+     "theme": "Policy & response"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-08"
   },
   {
    "id": "cambodianess-cop31-failed-cambodia-cannot-wait-2026-11-29",

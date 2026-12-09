@@ -1,10 +1,110 @@
 {
  "meta": {
-  "last_scan": "2026-12-07T23:42:07+00:00",
-  "scan_note": "4 new items added; 0 Khmer Times / Phnom Penh Post headlines",
+  "last_scan": "2026-12-08T23:42:24+00:00",
+  "scan_note": "9 new items added; 5 Khmer Times / Phnom Penh Post headlines",
   "schema": "v2"
  },
  "items": [
+  {
+   "id": "ann-ppp-one-year-border-fighting-2026-12-08",
+   "title": "One year after renewed Cambodia-Thailand fighting, questions remain over ceasefire",
+   "org": "Phnom Penh Post (via Asia News Network)",
+   "org_type": "Media",
+   "date": "2026-12-08",
+   "shocks": [
+    "Thai border closure"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "summary": "A year after the second round of border fighting began on 7 December 2025, about 20,000 Cambodian civilians remain displaced; the O'Chik bridge destroyed in December 2025 airstrikes reopened on 7 December 2026.",
+   "url": "https://asianews.network/one-year-after-renewed-cambodia-thailand-fighting-questions-remain-over-ceasefire/",
+   "stream": "media-local",
+   "category": "Media reports",
+   "headline": "A year after renewed fighting, about 20,000 Cambodians remain displaced; the bombed O'Chik bridge reopened on 7 December.",
+   "key_findings": [
+    "About 20,000 Cambodian civilians remain displaced one year after fighting resumed on 7 December 2025; Cambodia attributes this to continued Thai military presence.",
+    "The O'Chik bridge on the Siem Reap–Oddar Meanchey route, destroyed in airstrikes on 15 and 19 December 2025, reopened on 7 December 2026.",
+    "The December 2025 round lasted about 20 days and displaced hundreds of thousands at its peak; a ceasefire was agreed on 27 December 2025."
+   ],
+   "cambodia_messages": [
+    "Protracted displacement of around 20,000 people means continued reliance on assistance and lost farming seasons in border areas, compounding El Niño and fuel-cost pressures."
+   ],
+   "statements": [
+    {
+     "text": "About 20,000 Cambodian civilians remain displaced one year after fighting resumed on 7 December 2025; Cambodia attributes this to continued Thai military presence.",
+     "kind": "finding",
+     "theme": "Households & livelihoods"
+    },
+    {
+     "text": "The O'Chik bridge on the Siem Reap–Oddar Meanchey route, destroyed in airstrikes on 15 and 19 December 2025, reopened on 7 December 2026.",
+     "kind": "finding",
+     "theme": "Policy & response"
+    },
+    {
+     "text": "The December 2025 round lasted about 20 days and displaced hundreds of thousands at its peak; a ceasefire was agreed on 27 December 2025.",
+     "kind": "finding",
+     "theme": "Households & livelihoods"
+    },
+    {
+     "text": "Protracted displacement of around 20,000 people means continued reliance on assistance and lost farming seasons in border areas, compounding El Niño and fuel-cost pressures.",
+     "kind": "message",
+     "theme": "Households & livelihoods"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-09"
+  },
+  {
+   "id": "cambodianess-rethink-growth-model-ldc-2029",
+   "title": "Cambodia Must Rethink Growth Model Ahead of 2029 LDC Graduation, Experts Say",
+   "org": "Cambodianess",
+   "org_type": "Media",
+   "date": "2026-12-08",
+   "shocks": [
+    "Thai border closure",
+    "US tariffs / trade",
+    "Macro / fiscal"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "summary": "At a Future Forum policy debate, Senior Minister Sok Siphana and CDRI's chief economist argued Cambodia can no longer rely on trade preferences after 2029 LDC graduation, citing the Thai border closure and US tariff threats as wake-up calls.",
+   "url": "https://cambodianess.com/article/cambodia-must-rethink-growth-model-ahead-of-2029-ldc-graduation-experts-say",
+   "stream": "media-local",
+   "category": "Media reports",
+   "headline": "Officials and economists say the Thai border closure and US tariff threats show Cambodia must shift from preference-led growth.",
+   "key_findings": [
+    "Senior Minister Sok Siphana said Thailand's unilateral land border closure finally pushed Cambodia to act on reducing reliance on preferential market access.",
+    "Cambodia graduates from LDC status in 2029 and is seeking to join the CPTPP; the US had earlier proposed a 49% tariff on Cambodian goods.",
+    "CDRI's chief economist said the main constraint is productivity rather than diversification, with SMEs needing better access to credit, land and skills."
+   ],
+   "cambodia_messages": [
+    "Loss of trade preferences on top of border and tariff shocks puts garment and export jobs, a key income source for poor households, at risk over the medium term."
+   ],
+   "statements": [
+    {
+     "text": "Senior Minister Sok Siphana said Thailand's unilateral land border closure finally pushed Cambodia to act on reducing reliance on preferential market access.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "Cambodia graduates from LDC status in 2029 and is seeking to join the CPTPP; the US had earlier proposed a 49% tariff on Cambodian goods.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "CDRI's chief economist said the main constraint is productivity rather than diversification, with SMEs needing better access to credit, land and skills.",
+     "kind": "finding",
+     "theme": "Policy & response"
+    },
+    {
+     "text": "Loss of trade preferences on top of border and tariff shocks puts garment and export jobs, a key income source for poor households, at risk over the medium term.",
+     "kind": "message",
+     "theme": "Households & livelihoods"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-09"
+  },
   {
    "id": "xinhua-rice-exports-jan-nov-2026",
    "title": "Cambodia's milled rice exports reach 1.2 mln tonnes in Jan.-Nov.",
@@ -54,6 +154,62 @@
    ],
    "origin": "Web scan",
    "added_at": "2026-12-08"
+  },
+  {
+   "id": "kt-cambodia-eyes-1-3m-tonne-rice-export-milestone",
+   "title": "Cambodia eyes 1.3M-tonne rice export milestone",
+   "org": "Khmer Times",
+   "org_type": "Media",
+   "date": "2026-12-07",
+   "shocks": [
+    "Prices & markets"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date approximate, estimated from the outlet's article sequence.",
+   "url": "https://www.khmertimeskh.com/502069326/cambodia-eyes-1-3m-tonne-rice-export-milestone",
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-09",
+   "stream": "media-local",
+   "category": "Media reports",
+   "headline": "Cambodia eyes 1.3M-tonne rice export milestone",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: Cambodia eyes 1.3M-tonne rice export milestone",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    }
+   ]
+  },
+  {
+   "id": "kt-misti-pushes-rice-millers-to-upgrade-processing-as-exports-top-one-million-tonnes",
+   "title": "MISTI pushes rice millers to upgrade processing as exports top one million tonnes",
+   "org": "Khmer Times",
+   "org_type": "Media",
+   "date": "2026-12-06",
+   "shocks": [
+    "Prices & markets"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date approximate, estimated from the outlet's article sequence.",
+   "url": "https://www.khmertimeskh.com/502068814/misti-pushes-rice-millers-to-upgrade-processing-as-exports-top-one-million-tonnes",
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-09",
+   "stream": "media-local",
+   "category": "Media reports",
+   "headline": "MISTI pushes rice millers to upgrade processing as exports top one million tonnes",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: MISTI pushes rice millers to upgrade processing as exports top one million tonnes",
+     "kind": "finding",
+     "theme": "Agriculture & fisheries"
+    }
+   ]
   },
   {
    "id": "cmb-asia-rice-elevated-2026-12-05",
@@ -797,6 +953,55 @@
    "added_at": "2026-12-08"
   },
   {
+   "id": "sggp-mekong-delta-drought-salinity-2026-12-02",
+   "title": "Mekong Delta faces rising drought, saltwater intrusion risks",
+   "org": "Saigon Giai Phong (SGGP)",
+   "org_type": "Media",
+   "date": "2026-12-02",
+   "shocks": [
+    "El Niño / drought"
+   ],
+   "type": "News",
+   "scope": "Regional",
+   "summary": "Vietnamese authorities project upper-Mekong inflows to the delta 20–35% below average in the 2026–27 dry season, with salinity reaching 10–20 km further inland and intrusion starting as early as December.",
+   "url": "https://en.sggp.org.vn/mekong-delta-faces-rising-drought-saltwater-intrusion-risks-post131397.html",
+   "stream": "media-global",
+   "category": "Media reports",
+   "headline": "Mekong flows into the delta are projected 20–35% below average this dry season, signalling basin-wide El Niño water stress.",
+   "key_findings": [
+    "Upper Mekong flows into the delta in the 2026–27 dry season are projected 20–35% below the long-term average.",
+    "Salinity could intrude 10–20 km further inland than average, starting as early as December 2026, with the flood season ending about a month early.",
+    "Authorities say the risk could rival the severe 2015–16 and 2019–20 dry seasons."
+   ],
+   "cambodia_messages": [
+    "Low Mekong flows downstream point to reduced water availability along Cambodia's Mekong and Tonle Sap system, raising risks for dry-season rice and fisheries."
+   ],
+   "statements": [
+    {
+     "text": "Upper Mekong flows into the delta in the 2026–27 dry season are projected 20–35% below the long-term average.",
+     "kind": "finding",
+     "theme": "Climate & water"
+    },
+    {
+     "text": "Salinity could intrude 10–20 km further inland than average, starting as early as December 2026, with the flood season ending about a month early.",
+     "kind": "finding",
+     "theme": "Climate & water"
+    },
+    {
+     "text": "Authorities say the risk could rival the severe 2015–16 and 2019–20 dry seasons.",
+     "kind": "finding",
+     "theme": "Climate & water"
+    },
+    {
+     "text": "Low Mekong flows downstream point to reduced water availability along Cambodia's Mekong and Tonle Sap system, raising risks for dry-season rice and fisheries.",
+     "kind": "message",
+     "theme": "Agriculture & fisheries"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-09"
+  },
+  {
    "id": "reuters-oil-first-monthly-loss-since-june-2026-12-01",
    "title": "Oil gains but heads for first monthly loss since June on ME exports",
    "org": "Reuters (via Business Recorder)",
@@ -1045,6 +1250,35 @@
    ],
    "origin": "Web scan",
    "added_at": "2026-12-08"
+  },
+  {
+   "id": "kt-cambodia-working-with-thailand-to-aid-detained-migrant-workers",
+   "title": "Cambodia working with Thailand to aid detained migrant workers",
+   "org": "Khmer Times",
+   "org_type": "Media",
+   "date": "2026-12-01",
+   "shocks": [
+    "Remittances & migration",
+    "Thai border closure"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date approximate, estimated from the outlet's article sequence.",
+   "url": "https://www.khmertimeskh.com/502065765/cambodia-working-with-thailand-to-aid-detained-migrant-workers",
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-09",
+   "stream": "media-local",
+   "category": "Media reports",
+   "headline": "Cambodia working with Thailand to aid detained migrant workers",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: Cambodia working with Thailand to aid detained migrant workers",
+     "kind": "finding",
+     "theme": "Households & livelihoods"
+    }
+   ]
   },
   {
    "id": "cambodianess-cop31-failed-cambodia-cannot-wait-2026-11-29",
@@ -1841,6 +2075,59 @@
      "theme": "Energy, inputs & economy"
     }
    ]
+  },
+  {
+   "id": "bom-climate-driver-update-2026-11-24",
+   "title": "Climate Driver Update – 24 November 2026 (strong to very strong El Niño; positive IOD)",
+   "org": "Australian Bureau of Meteorology",
+   "org_type": "Met / climate agency",
+   "date": "2026-11-24",
+   "shocks": [
+    "El Niño / drought"
+   ],
+   "type": "Outlook / forecast",
+   "scope": "Global",
+   "summary": "The Bureau reports a strong to very strong El Niño, with weekly relative Niño3.4 at +2.67°C, models expecting a December–January peak and El Niño persisting into autumn 2027.",
+   "url": "https://www.bom.gov.au/climate/enso/",
+   "stream": "analysis",
+   "category": "Climate & market outlooks",
+   "headline": "El Niño near peak strength, expected to peak December–January and persist into mid-2027, extending Cambodia's dry-season risk.",
+   "key_findings": [
+    "Weekly relative Niño3.4 index was +2.67°C for the week to 22 November, down from a peak of +2.88°C so far.",
+    "Most models expect warming to peak in December or January and stay above El Niño thresholds into autumn 2027 (March–May).",
+    "A positive Indian Ocean Dipole is underway (+0.53°C) and expected to return to neutral in early summer."
+   ],
+   "cambodia_messages": [
+    "El Niño persisting through March–May 2027 extends drought and heat risk across Cambodia's dry season and the start of the 2027 wet-season planting."
+   ],
+   "statements": [
+    {
+     "text": "Weekly relative Niño3.4 index was +2.67°C for the week to 22 November, down from a peak of +2.88°C so far.",
+     "kind": "finding",
+     "theme": "Climate & water",
+     "short": "Niño3.4 at +2.67°C, a strong to very strong El Niño."
+    },
+    {
+     "text": "Most models expect warming to peak in December or January and stay above El Niño thresholds into autumn 2027 (March–May).",
+     "kind": "finding",
+     "theme": "Climate & water",
+     "short": "El Niño expected to peak December–January and last into autumn 2027."
+    },
+    {
+     "text": "A positive Indian Ocean Dipole is underway (+0.53°C) and expected to return to neutral in early summer.",
+     "kind": "finding",
+     "theme": "Climate & water",
+     "short": "Positive Indian Ocean Dipole at +0.53°C, expected to fade."
+    },
+    {
+     "text": "El Niño persisting through March–May 2027 extends drought and heat risk across Cambodia's dry season and the start of the 2027 wet-season planting.",
+     "kind": "message",
+     "theme": "Climate & water",
+     "short": "El Niño likely lasts through Cambodia's dry season into early 2027 planting."
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-09"
   },
   {
    "id": "mekong-memo-cambodia-weekly-2026-11-23",
@@ -20061,6 +20348,62 @@
      "text": "Headline only, full article not reviewed: 'Opportunities and risks' from latest US tariffs; Thailand, Vietnam face higher rate",
      "kind": "finding",
      "theme": "Energy, inputs & economy"
+    }
+   ]
+  },
+  {
+   "id": "ppp-water-reaches-drought-hit-battambang-rice-fields",
+   "title": "Water reaches drought-hit Battambang rice fields",
+   "org": "Phnom Penh Post",
+   "org_type": "Media",
+   "date": "",
+   "shocks": [
+    "El Niño / drought"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Publication date not confirmed.",
+   "url": "https://phnompenhpost.com/national/water-reaches-drought-hit-battambang-rice-fields/",
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-09",
+   "stream": "media-local",
+   "category": "Media reports",
+   "headline": "Water reaches drought-hit Battambang rice fields",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: Water reaches drought-hit Battambang rice fields",
+     "kind": "finding",
+     "theme": "Agriculture & fisheries"
+    }
+   ]
+  },
+  {
+   "id": "ppp-un-special-rapporteur-releases-report-calls-for-displaced-civilians-to-be-allowed-to-return-home",
+   "title": "UN special rapporteur releases report; calls for displaced civilians to be allowed to return home",
+   "org": "Phnom Penh Post",
+   "org_type": "Media",
+   "date": "",
+   "shocks": [
+    "Thai border closure"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Publication date not confirmed.",
+   "url": "https://phnompenhpost.com/national/un-special-rapporteur-releases-report-calls-for-displaced-civilians-to-be-allowed-to-return-home/",
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-09",
+   "stream": "media-local",
+   "category": "Media reports",
+   "headline": "UN special rapporteur releases report; calls for displaced civilians to be allowed to return home",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: UN special rapporteur releases report; calls for displaced civilians to be allowed to return home",
+     "kind": "finding",
+     "theme": "Households & livelihoods"
     }
    ]
   }

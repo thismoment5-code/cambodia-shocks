@@ -1,10 +1,118 @@
 {
  "meta": {
-  "last_scan": "2026-12-08T23:42:24+00:00",
-  "scan_note": "9 new items added; 5 Khmer Times / Phnom Penh Post headlines",
+  "last_scan": "2026-12-09T23:44:21+00:00",
+  "scan_note": "6 new items added; 3 Khmer Times / Phnom Penh Post headlines",
   "schema": "v2"
  },
  "items": [
+  {
+   "id": "bloomberg-asia-rice-supply-crunch-2026-12-09",
+   "title": "Asia rice supply crunch fuels inflation as El Nino persists",
+   "org": "Bloomberg (via The Straits Times / KhanList)",
+   "org_type": "Media",
+   "date": "2026-12-09",
+   "shocks": [
+    "El Niño / drought",
+    "Floods",
+    "Prices & markets",
+    "ME crisis / fuel & fertilizer"
+   ],
+   "type": "News",
+   "scope": "Regional",
+   "stream": "media-global",
+   "category": "Media reports",
+   "summary": "Bloomberg reports Asian benchmark rice prices at a two-year high as drought, floods and costly fuel and fertilizer cut output across major growers; Cambodia's production is estimated to drop about 20%.",
+   "url": "https://khanlist.com/story/asia-rice-supply-crunch-fuels-inflation-as-el-nino-persists-52017883",
+   "headline": "Cambodia's rice production is estimated to fall about 20% from drought and floods as Asian rice prices hit two-year highs.",
+   "key_findings": [
+    "Cambodia's rice production is estimated to drop about 20% because of drought or inundation.",
+    "Asian benchmark rice prices reached a two-year high and Chicago rice futures rose about 90% in 2026; IRRI forecasts lower 2026 output in India, Thailand and Vietnam.",
+    "Urea and diesel prices remain high in some countries even as global benchmarks ease, limiting fertilizing and diesel-pump irrigation and reducing yields.",
+    "Supply pressure is expected to persist well into 2027, possibly to late 2027; Thailand's main crop is projected about 2% lower at 25.8 million tons."
+   ],
+   "cambodia_messages": [
+    "A one-fifth production loss combined with high regional prices raises rice costs for poor net-buying households and erodes income for farmers who lost crops."
+   ],
+   "statements": [
+    {
+     "text": "Cambodia's rice production is estimated to drop about 20% because of drought or inundation.",
+     "kind": "finding",
+     "theme": "Agriculture & fisheries"
+    },
+    {
+     "text": "Asian benchmark rice prices reached a two-year high and Chicago rice futures rose about 90% in 2026; IRRI forecasts lower 2026 output in India, Thailand and Vietnam.",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    },
+    {
+     "text": "Urea and diesel prices remain high in some countries even as global benchmarks ease, limiting fertilizing and diesel-pump irrigation and reducing yields.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "Supply pressure is expected to persist well into 2027, possibly to late 2027; Thailand's main crop is projected about 2% lower at 25.8 million tons.",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    },
+    {
+     "text": "A one-fifth production loss combined with high regional prices raises rice costs for poor net-buying households and erodes income for farmers who lost crops.",
+     "kind": "message",
+     "theme": "Households & livelihoods"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-10"
+  },
+  {
+   "id": "cmb-rice-prices-rise-weather-2026-12-09",
+   "title": "Rice Prices Rise in Asia as Weather Threatens Key Exporters",
+   "org": "CMB News (Commodity Board)",
+   "org_type": "Media",
+   "date": "2026-12-09",
+   "shocks": [
+    "El Niño / drought",
+    "Prices & markets"
+   ],
+   "type": "News",
+   "scope": "Regional",
+   "stream": "media-global",
+   "category": "Media reports",
+   "summary": "CMB News says Asian rice benchmarks are near two-year highs as India's El Niño-hit crop, Thai drought and flooding and Mekong saltwater intrusion tighten supply; drought and inundation are also cutting output in Cambodia.",
+   "url": "https://commodity-board.com/rice-prices-rise-in-asia-as-weather-threatens-key-exporters",
+   "headline": "Asian rice prices near two-year highs as weather hits exporters; drought and floods also cutting Cambodia's output.",
+   "key_findings": [
+    "Asian benchmark rice prices are at roughly two-year highs despite new crops, with Thai and Vietnamese 5% white rice well above year-ago levels.",
+    "India's rice output is forecast to fall for the first time in over a decade after a weak El Niño monsoon; Vietnam faces falling Mekong flows and saltwater intrusion.",
+    "Drought and inundation together are cutting rice output in Cambodia and parts of Vietnam; farmers have cut fertilizer use and irrigation because of high urea and diesel costs."
+   ],
+   "cambodia_messages": [
+    "Firm regional prices support Cambodian exporters but raise rice costs for poor households already hit by crop losses."
+   ],
+   "statements": [
+    {
+     "text": "Asian benchmark rice prices are at roughly two-year highs despite new crops, with Thai and Vietnamese 5% white rice well above year-ago levels.",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    },
+    {
+     "text": "India's rice output is forecast to fall for the first time in over a decade after a weak El Niño monsoon; Vietnam faces falling Mekong flows and saltwater intrusion.",
+     "kind": "finding",
+     "theme": "Agriculture & fisheries"
+    },
+    {
+     "text": "Drought and inundation together are cutting rice output in Cambodia and parts of Vietnam; farmers have cut fertilizer use and irrigation because of high urea and diesel costs.",
+     "kind": "finding",
+     "theme": "Agriculture & fisheries"
+    },
+    {
+     "text": "Firm regional prices support Cambodian exporters but raise rice costs for poor households already hit by crop losses.",
+     "kind": "message",
+     "theme": "Food prices & markets"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-10"
+  },
   {
    "id": "ann-ppp-one-year-border-fighting-2026-12-08",
    "title": "One year after renewed Cambodia-Thailand fighting, questions remain over ceasefire",
@@ -104,6 +212,88 @@
    ],
    "origin": "Web scan",
    "added_at": "2026-12-09"
+  },
+  {
+   "id": "eia-steo-dec-2026",
+   "title": "EIA Short-Term Energy Outlook – December 2026",
+   "org": "U.S. Energy Information Administration (EIA) (via GSM Global News)",
+   "org_type": "Met / climate agency",
+   "date": "2026-12-08",
+   "shocks": [
+    "ME crisis / fuel & fertilizer",
+    "Prices & markets"
+   ],
+   "type": "Outlook / forecast",
+   "scope": "Global",
+   "stream": "analysis",
+   "category": "Climate & market outlooks",
+   "summary": "EIA's December outlook puts Brent at about $96 a barrel in 2026 and $85 in 2027, falling below $90 in Q2 2027 as Middle East output recovers, while global diesel markets stay tight.",
+   "url": "https://gsmglobalnews.com/article/d20261209-gap0442-eiasteo1.html",
+   "headline": "EIA sees Brent easing from about $96 in 2026 to $85 in 2027, but tight diesel markets slow relief for farm fuel costs.",
+   "key_findings": [
+    "Brent is forecast to average about $96 per barrel in 2026 and $85 in 2027, dropping below $90 in Q2 2027 and to about $77 in Q4 2027.",
+    "Middle East production shut-ins averaged about 3.2 million barrels per day in November, up from 1.8 million in October, and are assumed to ease to about 1.8 million b/d in the first half of 2027.",
+    "Global distillate (diesel) markets remained tight in November with high prices and margins, expected to persist through the 2026–27 winter."
+   ],
+   "cambodia_messages": [
+    "Diesel used for irrigation pumping and transport is likely to stay costly through Cambodia's El Niño dry season, with meaningful relief only from mid-2027."
+   ],
+   "statements": [
+    {
+     "text": "Brent is forecast to average about $96 per barrel in 2026 and $85 in 2027, dropping below $90 in Q2 2027 and to about $77 in Q4 2027.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy",
+     "short": "Brent forecast near $96 in 2026, $85 in 2027."
+    },
+    {
+     "text": "Middle East production shut-ins averaged about 3.2 million barrels per day in November, up from 1.8 million in October, and are assumed to ease to about 1.8 million b/d in the first half of 2027.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy",
+     "short": "Middle East oil shut-ins rose to 3.2 million b/d in November."
+    },
+    {
+     "text": "Global distillate (diesel) markets remained tight in November with high prices and margins, expected to persist through the 2026–27 winter.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy",
+     "short": "Global diesel markets stay tight through the 2026–27 winter."
+    },
+    {
+     "text": "Diesel used for irrigation pumping and transport is likely to stay costly through Cambodia's El Niño dry season, with meaningful relief only from mid-2027.",
+     "kind": "message",
+     "theme": "Energy, inputs & economy",
+     "short": "Costly diesel likely through Cambodia's dry season; relief from mid-2027."
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-10"
+  },
+  {
+   "id": "kt-cambodias-two-speed-economy-raises-growth-concerns-world-bank-says",
+   "title": "Cambodia's two-speed economy raises growth concerns, World Bank says",
+   "org": "Khmer Times",
+   "org_type": "Media",
+   "date": "2026-12-08",
+   "shocks": [
+    "Macro / fiscal"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date approximate, estimated from the outlet's article sequence.",
+   "url": "https://www.khmertimeskh.com/502070129/cambodias-two-speed-economy-raises-growth-concerns-world-bank-says",
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-10",
+   "stream": "media-local",
+   "category": "Media reports",
+   "headline": "Cambodia's two-speed economy raises growth concerns, World Bank says",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: Cambodia's two-speed economy raises growth concerns, World Bank says",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    }
+   ]
   },
   {
    "id": "xinhua-rice-exports-jan-nov-2026",
@@ -571,6 +761,57 @@
    "added_at": "2026-12-08"
   },
   {
+   "id": "camboja-phnom-penh-market-vendors-sales-plunge-2026-12-04",
+   "title": "'Nobody Comes To Buy Anything': Phnom Penh Market Vendors See Sales Plunge",
+   "org": "CamboJA News",
+   "org_type": "Media",
+   "date": "2026-12-04",
+   "shocks": [
+    "Prices & markets",
+    "Thai border closure",
+    "Macro / fiscal"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "media-local",
+   "category": "Media reports",
+   "summary": "Phnom Penh market vendors report 30–80% sales falls over two years, blaming inflation, the Thai trade ban and the economic slowdown; Phnom Penh food prices were 5.7% higher year on year in October.",
+   "url": "https://cambojanews.com/nobody-comes-to-buy-anything-phnom-penh-market-vendors-see-sales-plunge/",
+   "headline": "Phnom Penh vendors report 30–80% sales drops as food prices rise 5.7% and the Thai trade ban pushes up costs.",
+   "key_findings": [
+    "Six vendors at Toul Kork and Doum Kor markets reported sales down 30–80% over two years; one vegetable seller's daily earnings halved from about $49 to $24.",
+    "National Institute of Statistics data show Phnom Penh food and beverage prices in October were 5.7% higher than a year earlier; food makes up about 45% of household spending.",
+    "Cambodia's ban on Thai fruit, vegetable and fuel imports shifted traders to pricier Chinese, Vietnamese or local goods; some resale prices rose 30–40% in two years."
+   ],
+   "cambodia_messages": [
+    "Rising urban food prices and falling informal incomes squeeze poor urban households and small traders, who lack social security cover."
+   ],
+   "statements": [
+    {
+     "text": "Six vendors at Toul Kork and Doum Kor markets reported sales down 30–80% over two years; one vegetable seller's daily earnings halved from about $49 to $24.",
+     "kind": "finding",
+     "theme": "Households & livelihoods"
+    },
+    {
+     "text": "National Institute of Statistics data show Phnom Penh food and beverage prices in October were 5.7% higher than a year earlier; food makes up about 45% of household spending.",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    },
+    {
+     "text": "Cambodia's ban on Thai fruit, vegetable and fuel imports shifted traders to pricier Chinese, Vietnamese or local goods; some resale prices rose 30–40% in two years.",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    },
+    {
+     "text": "Rising urban food prices and falling informal incomes squeeze poor urban households and small traders, who lack social security cover.",
+     "kind": "message",
+     "theme": "Households & livelihoods"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-10"
+  },
+  {
    "id": "wmo-record-el-nino-to-march-2027-2026-12-03",
    "title": "Record-breaking El Nino set to continue until at least March 2027: WMO",
    "org": "World Meteorological Organization (WMO) (via Xinhua)",
@@ -803,6 +1044,102 @@
    ],
    "origin": "Web scan",
    "added_at": "2026-12-06"
+  },
+  {
+   "id": "wmo-gscu-djf-2026-27",
+   "title": "Global Seasonal Climate Update for December 2026 – February 2027",
+   "org": "World Meteorological Organization (WMO)",
+   "org_type": "Met / climate agency",
+   "date": "2026-12-03",
+   "shocks": [
+    "El Niño / drought"
+   ],
+   "type": "Outlook / forecast",
+   "scope": "Global",
+   "stream": "analysis",
+   "category": "Climate & market outlooks",
+   "summary": "WMO's seasonal update expects strong El Niño conditions to continue through December 2026–February 2027 with high forecast confidence, peaking around December–January.",
+   "url": "https://wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-d2026-jf2027",
+   "headline": "WMO expects strong El Niño to peak in December–January and persist through February, keeping Cambodia's dry-season drought risk high.",
+   "key_findings": [
+    "Multi-model forecasts expect strong El Niño conditions to continue through December 2026–February 2027, with warming peaking between December and January.",
+    "The seasonal average Niño 3.4 anomaly is forecast at about +3.7°C, and forecast systems largely agree, indicating high confidence.",
+    "The positive Indian Ocean Dipole is expected to weaken toward normal levels over the season."
+   ],
+   "cambodia_messages": [
+    "A peak El Niño during Cambodia's dry season points to continued heat and rainfall deficits, raising risks for dry-season rice, water supply and fisheries into early 2027."
+   ],
+   "statements": [
+    {
+     "text": "Multi-model forecasts expect strong El Niño conditions to continue through December 2026–February 2027, with warming peaking between December and January.",
+     "kind": "finding",
+     "theme": "Climate & water",
+     "short": "Strong El Niño to persist through February, peaking December–January."
+    },
+    {
+     "text": "The seasonal average Niño 3.4 anomaly is forecast at about +3.7°C, and forecast systems largely agree, indicating high confidence.",
+     "kind": "finding",
+     "theme": "Climate & water",
+     "short": "Niño 3.4 anomaly forecast near +3.7°C for December–February."
+    },
+    {
+     "text": "The positive Indian Ocean Dipole is expected to weaken toward normal levels over the season.",
+     "kind": "finding",
+     "theme": "Climate & water",
+     "short": "Positive Indian Ocean Dipole expected to weaken toward normal."
+    },
+    {
+     "text": "A peak El Niño during Cambodia's dry season points to continued heat and rainfall deficits, raising risks for dry-season rice, water supply and fisheries into early 2027.",
+     "kind": "message",
+     "theme": "Climate & water",
+     "short": "Peak El Niño raises dry-season risks for rice, water and fisheries."
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-10"
+  },
+  {
+   "id": "tuoitre-mekong-salinity-kratie-flow-2026-12-03",
+   "title": "Mekong Delta braces for 45km saltwater intrusion (Vietnam Morning Monitor)",
+   "org": "Tuoi Tre News",
+   "org_type": "Media",
+   "date": "2026-12-03",
+   "shocks": [
+    "El Niño / drought"
+   ],
+   "type": "News",
+   "scope": "Regional",
+   "stream": "media-global",
+   "category": "Media reports",
+   "summary": "Vietnam's Southern Institute of Water Resources Research forecasts December salinity up to 45 km inland in the Mekong Delta, with Mekong flows at Kratie in Cambodia well below normal.",
+   "url": "https://news.tuoitre.vn/vietnam-morning-monitor-conglomerate-chairmans-wealth-hits-367b-mekong-delta-braces-for-45km-saltwater-intrusion-103261202213714705.htm",
+   "headline": "December Mekong flow at Kratie forecast 959 m³/s below average, signalling low water for Cambodia's Mekong and Tonle Sap.",
+   "key_findings": [
+    "December average Mekong flow at Kratie station, Cambodia, is forecast at 4,632 m³/s, 959 m³/s below the multi-year average and about 2,629 m³/s below 2025.",
+    "Saltwater with 4 g/L salinity could reach 35–40 km up Mekong Delta river mouths in late-December high tides, and up to 40–45 km with abnormal upstream hydropower operations and northeast winds."
+   ],
+   "cambodia_messages": [
+    "Below-normal Mekong flows early in the dry season point to lower water for Cambodian irrigation, Tonle Sap fisheries and riverine households in early 2027."
+   ],
+   "statements": [
+    {
+     "text": "December average Mekong flow at Kratie station, Cambodia, is forecast at 4,632 m³/s, 959 m³/s below the multi-year average and about 2,629 m³/s below 2025.",
+     "kind": "finding",
+     "theme": "Climate & water"
+    },
+    {
+     "text": "Saltwater with 4 g/L salinity could reach 35–40 km up Mekong Delta river mouths in late-December high tides, and up to 40–45 km with abnormal upstream hydropower operations and northeast winds.",
+     "kind": "finding",
+     "theme": "Climate & water"
+    },
+    {
+     "text": "Below-normal Mekong flows early in the dry season point to lower water for Cambodian irrigation, Tonle Sap fisheries and riverine households in early 2027.",
+     "kind": "message",
+     "theme": "Agriculture & fisheries"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-10"
   },
   {
    "id": "platts-thai-rice-firm-q1-2027-2026-12-02",
@@ -13733,6 +14070,34 @@
    ]
   },
   {
+   "id": "kt-cambodia-rice-exports-jump-67-5-to-nearly-800k-tonnes",
+   "title": "Cambodia rice exports jump 67.5% to nearly 800K tonnes",
+   "org": "Khmer Times",
+   "org_type": "Media",
+   "date": "2026-09-19",
+   "shocks": [
+    "Prices & markets"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date approximate, estimated from the outlet's article sequence.",
+   "url": "https://www.khmertimeskh.com/502019692/cambodia-rice-exports-jump-67-5-to-nearly-800k-tonnes",
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-10",
+   "stream": "media-local",
+   "category": "Media reports",
+   "headline": "Cambodia rice exports jump 67.5% to nearly 800K tonnes",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: Cambodia rice exports jump 67.5% to nearly 800K tonnes",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    }
+   ]
+  },
+  {
    "id": "crf-rice-exports-el-nino-risk-2026-09",
    "title": "Cambodia nears long-delayed 1-million-tonne rice export goal, but El Niño could hinder it",
    "org": "Cambodianess",
@@ -16840,6 +17205,34 @@
      "text": "Headline only, full article not reviewed: Japan grants $1.3M to support vulnerable migrants at Cambodia-Thailand border",
      "kind": "finding",
      "theme": "Policy & response"
+    }
+   ]
+  },
+  {
+   "id": "kt-cambodia-on-track-to-reach-milled-rice-export-target-by-end-of-year",
+   "title": "Cambodia on track to reach milled rice export target by end of year",
+   "org": "Khmer Times",
+   "org_type": "Media",
+   "date": "2026-05-25",
+   "shocks": [
+    "Prices & markets"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date approximate, estimated from the outlet's article sequence.",
+   "url": "https://www.khmertimeskh.com/501922396/cambodia-on-track-to-reach-milled-rice-export-target-by-end-of-year/",
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-10",
+   "stream": "media-local",
+   "category": "Media reports",
+   "headline": "Cambodia on track to reach milled rice export target by end of year",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: Cambodia on track to reach milled rice export target by end of year",
+     "kind": "finding",
+     "theme": "Food prices & markets"
     }
    ]
   },

@@ -1,10 +1,162 @@
 {
  "meta": {
-  "last_scan": "2026-12-12T23:40:37+00:00",
-  "scan_note": "3 new items added; 1 Khmer Times / Phnom Penh Post headline",
+  "last_scan": "2026-12-13T23:43:17+00:00",
+  "scan_note": "6 new items added; 8 Khmer Times / Phnom Penh Post headlines",
   "schema": "v2"
  },
  "items": [
+  {
+   "id": "gov-mef-growth-4pct-2026-xinhua-2026-12-13",
+   "title": "Economic Watch: Cambodia's economy slows down in 2026 amid global, domestic shocks, set for 2027 rebound",
+   "org": "Ministry of Economy and Finance (MEF)",
+   "org_type": "Government",
+   "date": "2026-12-13",
+   "shocks": [
+    "Macro / fiscal",
+    "ME crisis / fuel & fertilizer",
+    "Thai border closure",
+    "El Niño / drought",
+    "US tariffs / trade"
+   ],
+   "type": "High-level remark",
+   "scope": "Cambodia",
+   "stream": "government",
+   "category": "Royal Government of Cambodia",
+   "speaker": "Aun Pornmoniroth, Deputy Prime Minister and Minister of Economy and Finance",
+   "reported_by": "Xinhua",
+   "summary": "Xinhua reports that DPM and Finance Minister Aun Pornmoniroth told the National Assembly during the 30 November debate on the 2027 budget law that 2026 growth is now expected at 4%, down from 5%, mainly because of soaring fuel prices from the Middle East conflict, online scam issues and the Thai border crisis, with El Niño hurting agriculture; he projects a rebound to 4.8% in 2027.",
+   "url": "https://english.news.cn/asiapacific/20261213/60d2497f128f4d3eacdb0d58d1836836/c.html",
+   "headline": "Finance Minister cuts 2026 growth to 4%, blaming fuel shock, border crisis and scams; El Niño hits farming.",
+   "key_findings": [
+    "The government now expects 2026 growth of 4%, down from an earlier 5% projection, citing larger-than-expected impacts of high fuel prices from the Middle East conflict, online scam issues and the Cambodia–Thailand border crisis.",
+    "The minister said El Niño has hurt agriculture and strained production capacity.",
+    "For 2027 the government projects growth of 4.8%, GDP of $59.1 billion, GDP per capita of $3,277 and inflation easing to about 2.9% as fuel and commodity prices moderate.",
+    "The chair of the National Assembly's economics and finance commission also cited US tariffs and the Russia–Ukraine war as drags on short- and medium-term growth."
+   ],
+   "cambodia_messages": [
+    "The official forecast still exceeds the World Bank's 3.5%, and the 2027 rebound assumes fuel prices ease, while El Niño's dry-season peak in early 2027 could weigh on farm incomes.",
+    "Slower growth alongside fuel, border and drought shocks points to continued need for targeted support to poor and vulnerable households into 2027."
+   ],
+   "statements": [
+    {
+     "text": "The government now expects 2026 growth of 4%, down from an earlier 5% projection, citing larger-than-expected impacts of high fuel prices from the Middle East conflict, online scam issues and the Cambodia–Thailand border crisis.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "The minister said El Niño has hurt agriculture and strained production capacity.",
+     "kind": "finding",
+     "theme": "Agriculture & fisheries"
+    },
+    {
+     "text": "For 2027 the government projects growth of 4.8%, GDP of $59.1 billion, GDP per capita of $3,277 and inflation easing to about 2.9% as fuel and commodity prices moderate.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "The chair of the National Assembly's economics and finance commission also cited US tariffs and the Russia–Ukraine war as drags on short- and medium-term growth.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "The official forecast still exceeds the World Bank's 3.5%, and the 2027 rebound assumes fuel prices ease, while El Niño's dry-season peak in early 2027 could weigh on farm incomes.",
+     "kind": "message",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "Slower growth alongside fuel, border and drought shocks points to continued need for targeted support to poor and vulnerable households into 2027.",
+     "kind": "message",
+     "theme": "Policy & response"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-14"
+  },
+  {
+   "id": "kt-cambodia-s-11-month-trade-surges-20-3-to-nearly-70b",
+   "title": "Cambodia’s 11-month trade surges 20.3% to nearly $70B",
+   "org": "Khmer Times",
+   "org_type": "Media",
+   "date": "2026-12-13",
+   "shocks": [
+    "US tariffs / trade",
+    "Macro / fiscal"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date approximate, estimated from the outlet's article sequence.",
+   "url": "https://www.khmertimeskh.com/502072000/cambodias-11-month-trade-surges-20-3-to-nearly-70b",
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-14",
+   "stream": "media-local",
+   "category": "Media reports",
+   "headline": "Cambodia’s 11-month trade surges 20.3% to nearly $70B",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: Cambodia’s 11-month trade surges 20.3% to nearly $70B",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    }
+   ]
+  },
+  {
+   "id": "kt-pm-hun-manet-cambodia-supports-unclos-talks-rejects-suspending-maritime-conciliation",
+   "title": "PM Hun Manet: Cambodia supports UNCLOS talks, rejects suspending maritime conciliation",
+   "org": "Khmer Times",
+   "org_type": "Media",
+   "date": "2026-12-13",
+   "shocks": [
+    "Thai border closure"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date approximate, estimated from the outlet's article sequence.",
+   "url": "https://www.khmertimeskh.com/502071679/pm-hun-manet-cambodia-supports-unclos-talks-rejects-suspending-maritime-conciliation",
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-14",
+   "stream": "media-local",
+   "category": "Media reports",
+   "headline": "PM Hun Manet: Cambodia supports UNCLOS talks, rejects suspending maritime conciliation",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: PM Hun Manet: Cambodia supports UNCLOS talks, rejects suspending maritime conciliation",
+     "kind": "finding",
+     "theme": "Policy & response"
+    }
+   ]
+  },
+  {
+   "id": "kt-hun-manet-rejects-thai-claim-cambodia-proposed-dropping-un-conciliation-over-overlapping-claim-areas",
+   "title": "Hun Manet rejects Thai claim Cambodia proposed dropping UN conciliation over overlapping claim areas",
+   "org": "Khmer Times",
+   "org_type": "Media",
+   "date": "2026-12-13",
+   "shocks": [
+    "Thai border closure"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date approximate, estimated from the outlet's article sequence.",
+   "url": "https://www.khmertimeskh.com/502072048/hun-manet-rejects-thai-claim-cambodia-proposed-dropping-un-conciliation-over-overlapping-claim-areas",
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-14",
+   "stream": "media-local",
+   "category": "Media reports",
+   "headline": "Hun Manet rejects Thai claim Cambodia proposed dropping UN conciliation over overlapping claim areas",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: Hun Manet rejects Thai claim Cambodia proposed dropping UN conciliation over overlapping claim areas",
+     "kind": "finding",
+     "theme": "Policy & response"
+    }
+   ]
+  },
   {
    "id": "khaosod-anutin-rules-out-border-reopening-2026-12-12",
    "title": "Anutin rules out border reopening as Thailand and Cambodia pursue bilateral talks",
@@ -105,6 +257,85 @@
    ]
   },
   {
+   "id": "gov-hun-sen-hun-manet-border-closure-response-2026-12-12",
+   "title": "'Cambodia will not perish': Hun Sen rebukes Anutin over repeated border closure remarks",
+   "org": "Royal Government of Cambodia",
+   "org_type": "Government",
+   "date": "2026-12-12",
+   "shocks": [
+    "Thai border closure"
+   ],
+   "type": "High-level remark",
+   "scope": "Cambodia",
+   "stream": "government",
+   "category": "Royal Government of Cambodia",
+   "speaker": "Hun Sen, Senate President; Hun Manet, Prime Minister",
+   "reported_by": "The Star (citing The Phnom Penh Post/ANN)",
+   "summary": "After Thai PM Anutin said on 12 December that reopening border checkpoints is not on the negotiating agenda, Senate President Hun Sen said Cambodia would not perish even if the border stayed closed for 100 or 500 years, and PM Hun Manet said reopening was not discussed at their 28 November Hanoi meeting, setting conditions for any direct maritime talks.",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/13/cambodia-will-not-perish-hun-sen-rebukes-anutin-over-repeated-border-closure-remarks",
+   "headline": "Both governments signal Thai border checkpoints will stay shut, with no reopening on the negotiating agenda.",
+   "key_findings": [
+    "Thai PM Anutin said on 12 December that reopening border checkpoints with Cambodia is not on the negotiating agenda.",
+    "Senate President Hun Sen responded that Cambodia would not perish even if the border stayed closed for another 100 or 500 years and told Thailand to stop raising the issue.",
+    "PM Hun Manet said the two leaders did not discuss reopening the border in Hanoi on 28 November, and that direct maritime talks could proceed only alongside UNCLOS conciliation and land-boundary demarcation by the Joint Boundary Commission."
+   ],
+   "cambodia_messages": [
+    "With neither side treating reopening as near-term, border households that relied on cross-border trade and work in Thailand should be planned for as facing a prolonged closure into 2027."
+   ],
+   "statements": [
+    {
+     "text": "Thai PM Anutin said on 12 December that reopening border checkpoints with Cambodia is not on the negotiating agenda.",
+     "kind": "finding",
+     "theme": "Policy & response"
+    },
+    {
+     "text": "Senate President Hun Sen responded that Cambodia would not perish even if the border stayed closed for another 100 or 500 years and told Thailand to stop raising the issue.",
+     "kind": "finding",
+     "theme": "Policy & response"
+    },
+    {
+     "text": "PM Hun Manet said the two leaders did not discuss reopening the border in Hanoi on 28 November, and that direct maritime talks could proceed only alongside UNCLOS conciliation and land-boundary demarcation by the Joint Boundary Commission.",
+     "kind": "finding",
+     "theme": "Policy & response"
+    },
+    {
+     "text": "With neither side treating reopening as near-term, border households that relied on cross-border trade and work in Thailand should be planned for as facing a prolonged closure into 2027.",
+     "kind": "message",
+     "theme": "Households & livelihoods"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-14"
+  },
+  {
+   "id": "ppp-cambodia-will-not-perish-hun-sen-rebukes-anutin-over-repeated-border-closure-remarks",
+   "title": "‘Cambodia will not perish’: Hun Sen rebukes Anutin over repeated border closure remarks",
+   "org": "Phnom Penh Post",
+   "org_type": "Media",
+   "date": "2026-12-12",
+   "shocks": [
+    "Thai border closure"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date matched to parallel coverage of the same event.",
+   "url": "https://phnompenhpost.com/national/cambodia-will-not-perish-hun-sen-rebukes-anutin-over-repeated-border-closure-remarks/",
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-14",
+   "stream": "media-local",
+   "category": "Media reports",
+   "headline": "‘Cambodia will not perish’: Hun Sen rebukes Anutin over repeated border closure remarks",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: ‘Cambodia will not perish’: Hun Sen rebukes Anutin over repeated border closure remarks",
+     "kind": "finding",
+     "theme": "Policy & response"
+    }
+   ]
+  },
+  {
    "id": "intellinews-ft-rice-two-year-high-2026-12-11",
    "title": "Rice hits highest price in nearly two years as India's harvest shrinks",
    "org": "bne IntelliNews (citing Financial Times)",
@@ -187,6 +418,105 @@
      "theme": "Policy & response"
     }
    ]
+  },
+  {
+   "id": "nation-el-nino-persist-2027-thailand-drought-asmc-2026-12-11",
+   "title": "El Niño expected to persist into 2027 as Thailand faces drought risk",
+   "org": "The Nation (Thailand)",
+   "org_type": "Media",
+   "date": "2026-12-11",
+   "shocks": [
+    "El Niño / drought"
+   ],
+   "type": "News",
+   "scope": "Regional",
+   "stream": "media-global",
+   "category": "Media reports",
+   "summary": "Citing the ASEAN Specialised Meteorological Centre's 2 December outlook, NOAA and WMO, the article says above-normal temperatures are likely across ASEAN from December 2026 to February 2027 with strong El Niño persisting into early 2027, raising drought risks for water, farming and food prices in Thailand.",
+   "url": "https://www.nationthailand.com/sustaination/40074519",
+   "headline": "ASEAN met centre sees above-normal heat across region through February 2027 as strong El Niño persists.",
+   "key_findings": [
+    "The ASEAN Specialised Meteorological Centre (2 December) expects above-normal temperatures across ASEAN from December 2026 to February 2027, with El Niño remaining strong into February–March 2027.",
+    "NOAA puts the chance of a strong to very strong El Niño in January–March 2027 above 81%, and WMO expects the event to peak in December 2026–January 2027.",
+    "Farmers relying on rainfall or limited reserves face lower yields and higher production costs, which could affect food prices and farm incomes."
+   ],
+   "cambodia_messages": [
+    "The same regional heat and dryness signal applies to Cambodia's dry season, raising risks for dry-season rice, household water and smoke haze in the north and west."
+   ],
+   "statements": [
+    {
+     "text": "The ASEAN Specialised Meteorological Centre (2 December) expects above-normal temperatures across ASEAN from December 2026 to February 2027, with El Niño remaining strong into February–March 2027.",
+     "kind": "finding",
+     "theme": "Climate & water"
+    },
+    {
+     "text": "NOAA puts the chance of a strong to very strong El Niño in January–March 2027 above 81%, and WMO expects the event to peak in December 2026–January 2027.",
+     "kind": "finding",
+     "theme": "Climate & water"
+    },
+    {
+     "text": "Farmers relying on rainfall or limited reserves face lower yields and higher production costs, which could affect food prices and farm incomes.",
+     "kind": "finding",
+     "theme": "Agriculture & fisheries"
+    },
+    {
+     "text": "The same regional heat and dryness signal applies to Cambodia's dry season, raising risks for dry-season rice, household water and smoke haze in the north and west.",
+     "kind": "message",
+     "theme": "Climate & water"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-14"
+  },
+  {
+   "id": "cmb-rice-prices-ease-cbot-asian-fob-stable-2026-12-11",
+   "title": "Rice Prices Ease on CBOT While Asian FOB Quotes Stay Stable",
+   "org": "CMB News (Commodity Board)",
+   "org_type": "Media",
+   "date": "2026-12-11",
+   "shocks": [
+    "Prices & markets",
+    "El Niño / drought"
+   ],
+   "type": "News",
+   "scope": "Global",
+   "stream": "media-global",
+   "category": "Media reports",
+   "summary": "CBOT rough rice eased to about $18.36/cwt on 11 December from a late-November peak near $18.98, while Indian and Vietnamese FOB quotes held flat; Thai prices stay firm on tight supply and El Niño uncertainty, and a recent pause in Philippine purchases could pressure Vietnamese quotes.",
+   "url": "https://commodity-board.com/rice-prices-ease-on-cbot-while-asian-fob-quotes-stay-stable",
+   "headline": "Regional rice prices plateau near highs; Philippine buying pause adds downside risk for Mekong exporters.",
+   "key_findings": [
+    "January 2027 CBOT rough rice traded around $18.36/cwt on 11 December, below the late-November peak near $18.98/cwt.",
+    "Vietnamese 5% long white rice was flat at EUR 0.34/kg FOB and Indian quotes were unchanged over three weekly updates, while Thai export prices stayed firm on tight supply and El Niño concerns.",
+    "The Philippines has recently paused purchases, which could push Vietnamese quotes down if it persists; continued dryness into early 2027 poses downside yield risk for Thailand and Vietnam."
+   ],
+   "cambodia_messages": [
+    "Firm but plateauing regional prices support Cambodian paddy prices, but the Philippines is a key new market for Cambodian rice, so a prolonged pause could soften export demand and farmgate prices."
+   ],
+   "statements": [
+    {
+     "text": "January 2027 CBOT rough rice traded around $18.36/cwt on 11 December, below the late-November peak near $18.98/cwt.",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    },
+    {
+     "text": "Vietnamese 5% long white rice was flat at EUR 0.34/kg FOB and Indian quotes were unchanged over three weekly updates, while Thai export prices stayed firm on tight supply and El Niño concerns.",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    },
+    {
+     "text": "The Philippines has recently paused purchases, which could push Vietnamese quotes down if it persists; continued dryness into early 2027 poses downside yield risk for Thailand and Vietnam.",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    },
+    {
+     "text": "Firm but plateauing regional prices support Cambodian paddy prices, but the Philippines is a key new market for Cambodian rice, so a prolonged pause could soften export demand and farmgate prices.",
+     "kind": "message",
+     "theme": "Food prices & markets"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-14"
   },
   {
    "id": "noaa-cpc-enso-dec-2026",
@@ -296,6 +626,56 @@
      "theme": "Policy & response"
     }
    ]
+  },
+  {
+   "id": "nation-brent-rises-tanker-attacks-2026-12-10",
+   "title": "Brent crude rises 0.5% on December 10 after tanker attacks",
+   "org": "The Nation (Thailand), citing Reuters",
+   "org_type": "Media",
+   "date": "2026-12-10",
+   "shocks": [
+    "ME crisis / fuel & fertilizer",
+    "Prices & markets"
+   ],
+   "type": "News",
+   "scope": "Global",
+   "stream": "media-global",
+   "category": "Media reports",
+   "summary": "Brent closed at $90.18 a barrel on 10 December, up 0.5% from a two-week low, as tanker attacks near the Gulf tightened Middle East shipping, while the IEA, JPMorgan and HSBC still expect a global oil surplus from Q4 2026.",
+   "url": "https://www.nationthailand.com/news/world/40074501",
+   "headline": "Gulf tanker attacks hold Brent near $90 despite expected oil surplus, keeping Cambodia's fuel import costs elevated.",
+   "key_findings": [
+    "Brent rose 48 cents (0.5%) to $90.18 a barrel on 10 December after its lowest close in over two weeks; WTI slipped to $81.91.",
+    "Some vessels are avoiding the UAE's Fujairah port after nearby attacks, and US officials urged shippers to send more vessels through the Strait of Hormuz without offering extra military support.",
+    "The IEA, JPMorgan and HSBC expect the global oil market to return to surplus in Q4 2026; a Reuters survey put November OPEC output at about 90% of its pre-war level."
+   ],
+   "cambodia_messages": [
+    "Brent near $90 is still well above pre-war levels, so Cambodian diesel, transport and farm-input costs are likely to ease only slowly, with shipping attacks a continuing upside risk."
+   ],
+   "statements": [
+    {
+     "text": "Brent rose 48 cents (0.5%) to $90.18 a barrel on 10 December after its lowest close in over two weeks; WTI slipped to $81.91.",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    },
+    {
+     "text": "Some vessels are avoiding the UAE's Fujairah port after nearby attacks, and US officials urged shippers to send more vessels through the Strait of Hormuz without offering extra military support.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "The IEA, JPMorgan and HSBC expect the global oil market to return to surplus in Q4 2026; a Reuters survey put November OPEC output at about 90% of its pre-war level.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "Brent near $90 is still well above pre-war levels, so Cambodian diesel, transport and farm-input costs are likely to ease only slowly, with shipping attacks a continuing upside risk.",
+     "kind": "message",
+     "theme": "Energy, inputs & economy"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-14"
   },
   {
    "id": "bloomberg-asia-rice-supply-crunch-2026-12-09",
@@ -2002,6 +2382,74 @@
    ],
    "origin": "Web scan",
    "added_at": "2026-12-10"
+  },
+  {
+   "id": "ilo-el-nino-labour-markets-asia-pacific-2026-12",
+   "title": "More than one in three jobs in Asia-Pacific highly exposed to El Niño-related risks (ILO brief: El Niño, labour markets and decent work in Asia and the Pacific)",
+   "org": "International Labour Organization (ILO)",
+   "org_type": "UN agency",
+   "date": "2026-12-03",
+   "shocks": [
+    "El Niño / drought",
+    "Remittances & migration"
+   ],
+   "type": "Policy brief",
+   "scope": "Regional",
+   "stream": "analysis",
+   "category": "UN & humanitarian",
+   "summary": "An ILO brief estimates that about 756 million jobs in Asia and the Pacific, more than one in three, are highly exposed to labour-market risks from the 2026–27 El Niño, with rural and informal workers far more exposed than urban and formal workers; it measures exposure, not forecast job losses.",
+   "url": "https://www.einpresswire.com/article/960507817/more-than-one-in-three-jobs-in-asia-pacific-highly-exposed-to-el-ni-o-related-risks",
+   "headline": "ILO finds over one in three Asia-Pacific jobs highly exposed to El Niño, rural and informal workers most at risk.",
+   "key_findings": [
+    "About 756 million jobs, more than one in three in Asia and the Pacific, are highly exposed to labour-market risks linked to the 2026–27 El Niño; the estimate measures exposure, not predicted job losses.",
+    "Agriculture, fisheries and construction are among the most exposed sectors, with factories, tourism and services also at risk through water shortages, power cuts, supply-chain disruption and wildfires.",
+    "Rural and informal workers face much higher exposure than urban and formal workers; women face added vulnerabilities from unequal access to resources, unpaid care work and precarious jobs.",
+    "The ILO urges governments to build El Niño into employment policy, strengthen occupational safety and health, link early warning to social protection and support exposed workers and small enterprises."
+   ],
+   "cambodia_messages": [
+    "Cambodia's large rural, informal workforce in rice farming, fishing and construction fits the ILO's most-exposed profile, so dry-season heat and water shortages could cut working days and incomes.",
+    "Linking drought early warning to IDPoor-based cash transfers and labour-intensive public works would help protect incomes of exposed rural workers through the 2027 dry season."
+   ],
+   "statements": [
+    {
+     "text": "About 756 million jobs, more than one in three in Asia and the Pacific, are highly exposed to labour-market risks linked to the 2026–27 El Niño; the estimate measures exposure, not predicted job losses.",
+     "kind": "finding",
+     "theme": "Households & livelihoods",
+     "short": "756 million Asia-Pacific jobs, over one in three, highly exposed to El Niño."
+    },
+    {
+     "text": "Agriculture, fisheries and construction are among the most exposed sectors, with factories, tourism and services also at risk through water shortages, power cuts, supply-chain disruption and wildfires.",
+     "kind": "finding",
+     "theme": "Agriculture & fisheries",
+     "short": "Agriculture, fisheries and construction are among the most exposed sectors."
+    },
+    {
+     "text": "Rural and informal workers face much higher exposure than urban and formal workers; women face added vulnerabilities from unequal access to resources, unpaid care work and precarious jobs.",
+     "kind": "finding",
+     "theme": "Households & livelihoods",
+     "short": "Rural and informal workers far more exposed than urban, formal workers."
+    },
+    {
+     "text": "The ILO urges governments to build El Niño into employment policy, strengthen occupational safety and health, link early warning to social protection and support exposed workers and small enterprises.",
+     "kind": "finding",
+     "theme": "Policy & response",
+     "short": "ILO urges early warning linked to social protection for exposed workers."
+    },
+    {
+     "text": "Cambodia's large rural, informal workforce in rice farming, fishing and construction fits the ILO's most-exposed profile, so dry-season heat and water shortages could cut working days and incomes.",
+     "kind": "message",
+     "theme": "Households & livelihoods",
+     "short": "Cambodia's rural informal farm and fishing workers fit the most-exposed profile."
+    },
+    {
+     "text": "Linking drought early warning to IDPoor-based cash transfers and labour-intensive public works would help protect incomes of exposed rural workers through the 2027 dry season.",
+     "kind": "message",
+     "theme": "Policy & response",
+     "short": "Linking drought warnings to cash transfers could protect rural incomes."
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-14"
   },
   {
    "id": "platts-thai-rice-firm-q1-2027-2026-12-02",
@@ -18545,6 +18993,34 @@
    "stream": "analysis"
   },
   {
+   "id": "kt-cambodia-baulks-at-thai-border-shooting-allegations",
+   "title": "Cambodia baulks at Thai border shooting allegations",
+   "org": "Khmer Times",
+   "org_type": "Media",
+   "date": "2026-04-30",
+   "shocks": [
+    "Thai border closure"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date approximate, estimated from the outlet's article sequence.",
+   "url": "https://www.khmertimeskh.com/501898526/cambodia-baulks-at-thai-border-shooting-allegations/",
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-14",
+   "stream": "media-local",
+   "category": "Media reports",
+   "headline": "Cambodia baulks at Thai border shooting allegations",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: Cambodia baulks at Thai border shooting allegations",
+     "kind": "finding",
+     "theme": "Policy & response"
+    }
+   ]
+  },
+  {
    "id": "wb-cmo-2026-04",
    "title": "World Bank Commodity Markets Outlook – April 2026: Middle East war to spark biggest energy price surge in four years",
    "org": "World Bank",
@@ -20341,6 +20817,34 @@
    ]
   },
   {
+   "id": "kt-cambodia-thailand-border-remains-under-international-scrutiny",
+   "title": "Cambodia-Thailand border remains under international scrutiny",
+   "org": "Khmer Times",
+   "org_type": "Media",
+   "date": "2026-02-21",
+   "shocks": [
+    "Thai border closure"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date approximate, estimated from the outlet's article sequence.",
+   "url": "https://www.khmertimeskh.com/501844707/cambodia-thailand-border-remains-under-international-scrutiny/",
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-14",
+   "stream": "media-local",
+   "category": "Media reports",
+   "headline": "Cambodia-Thailand border remains under international scrutiny",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: Cambodia-Thailand border remains under international scrutiny",
+     "kind": "finding",
+     "theme": "Policy & response"
+    }
+   ]
+  },
+  {
    "id": "kt-shell-scarred-sra-em-struggles-to-rebuild-after-border-clashes",
    "title": "Shell-scarred Sra Em struggles to rebuild after border clashes",
    "org": "Khmer Times",
@@ -20417,6 +20921,35 @@
     }
    ],
    "stream": "government"
+  },
+  {
+   "id": "ppp-japanese-support-returned-migrant-workers-with-1m-in-funding",
+   "title": "Japanese support returned migrant workers with $1M in funding",
+   "org": "Phnom Penh Post",
+   "org_type": "Media",
+   "date": "2026-02-18",
+   "shocks": [
+    "Remittances & migration",
+    "Thai border closure"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date matched to parallel coverage of the same event.",
+   "url": "https://www.phnompenhpost.com/national/japanese-support-returned-migrant-workers-with-1m-in-funding",
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-14",
+   "stream": "media-local",
+   "category": "Media reports",
+   "headline": "Japanese support returned migrant workers with $1M in funding",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: Japanese support returned migrant workers with $1M in funding",
+     "kind": "finding",
+     "theme": "Policy & response"
+    }
+   ]
   },
   {
    "id": "kt-cambodia-s-economy-faces-multiple-challenges-amid-border-tar",
@@ -21803,6 +22336,34 @@
      "text": "Headline only, full article not reviewed: Strategic water planning urged for agricultural sector growth",
      "kind": "finding",
      "theme": "Climate & water"
+    }
+   ]
+  },
+  {
+   "id": "ppp-struggles-persist-on-the-borders-insights-from-anlong-veng",
+   "title": "Struggles Persist on the Borders: Insights from Anlong Veng",
+   "org": "Phnom Penh Post",
+   "org_type": "Media",
+   "date": "",
+   "shocks": [
+    "Thai border closure"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Publication date not confirmed.",
+   "url": "https://phnompenhpost.com/opinion/struggles-persist-on-the-borders-insights-from-anlong-veng/",
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-14",
+   "stream": "media-local",
+   "category": "Media reports",
+   "headline": "Struggles Persist on the Borders: Insights from Anlong Veng",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: Struggles Persist on the Borders: Insights from Anlong Veng",
+     "kind": "finding",
+     "theme": "Households & livelihoods"
     }
    ]
   }

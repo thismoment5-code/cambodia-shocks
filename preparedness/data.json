@@ -1,20 +1,20 @@
 {
  "meta": {
-  "as_of": "2026-12-07",
-  "last_update": "2026-12-07T08:20:18Z",
-  "update_note": "2 new actions added (MOWRAM water reserves and pumps; China emergency rice aid); global and national outlook refreshed",
+  "as_of": "2026-12-14",
+  "last_update": "2026-12-14T08:20:21Z",
+  "update_note": "1 new action added (MoE wildfire prevention); MoE seven-measure guidelines entry updated from full article; global and regional outlook refreshed",
   "next_update": "weekly (Mondays)"
  },
  "outlook": [
   {
    "label": "Global outlook",
-   "text": "WMO (3 Dec): the 2026–27 El Niño is record-breaking and near its peak; near-100% chance it persists through March 2027, 90% for Feb–Apr and 80% for Mar–May 2027.",
-   "source": "WMO",
-   "url": "https://wmo.int/media/news/record-breaking-el-nino-set-continue-until-least-march-2027"
+   "text": "NOAA CPC (10 Dec): El Niño Advisory continues; more than 81% chance of a strong-to-very-strong El Niño through January–March 2027, with the chance of a record-strength event lowered to about 1 in 4. WMO (3 Dec) expects the peak in December 2026–January 2027.",
+   "source": "NOAA CPC and WMO via The Nation",
+   "url": "https://www.nationthailand.com/sustaination/40074519"
   },
   {
    "label": "Regional outlook",
-   "text": "ASEAN Specialised Meteorological Centre (5 Nov): high chance of above-normal temperatures over most of Southeast Asia for Nov 2026–Jan 2027, with a slightly higher chance of below-normal rainfall in southeastern parts of the mainland.",
+   "text": "ASEAN Specialised Meteorological Centre (2 Dec): high chance of above-normal temperatures across Southeast Asia for December 2026–February 2027, a slight increase in the chance of below-normal rainfall over southeastern mainland Southeast Asia, and strong El Niño conditions persisting until February–March 2027.",
    "source": "ASMC",
    "url": "https://asmc.asean.org/asmc-seasonal-outlook/"
   },
@@ -28,7 +28,7 @@
  "observations": [
   {
    "title": "Water comes first",
-   "text": "Most government actions so far focus on storing and rationing water. MOWRAM, MRD, MISTI and the Prime Minister all put household drinking water ahead of dry-season rice; MOWRAM reports about 4.7 billion m³ in storage and more than 400 mobile pumps positioned."
+   "text": "Most government actions so far focus on storing and rationing water. MOWRAM, MRD, MISTI and the Prime Minister all put household drinking water ahead of dry-season rice; MOWRAM reports about 4.7 billion m³ in storage and more than 400 mobile pumps positioned. The Ministry of Environment has extended measures to forest-fire prevention and wetland and wildlife protection."
   },
   {
    "title": "Funding not yet quantified",
@@ -445,18 +445,18 @@
    "actors": [
     "moe"
    ],
-   "date": "2026-11-19",
-   "title": "MoE issues measures to mitigate potential El Niño impacts",
-   "text": "Ministry of Environment mitigation measures, followed on 21 November by a call to protect biodiversity from El Niño threats.",
+   "date": "2026-11-20",
+   "title": "Environment ministry sets seven El Niño measures for water, forests and wildlife",
+   "text": "The Ministry of Environment issued guidelines with seven key measures covering public awareness, monitoring of water levels and quality in lakes, rivers and wetlands, mapping drought- and fire-prone areas ahead of emergency plans, more patrols and early warning, protection of coastal ecosystems, and immediate reporting of forest fires, severe water shortages and unusual wildlife deaths.",
    "themes": [
     "water",
     "coord"
    ],
    "status": "Issued",
-   "headline_only": true,
+   "headline_only": false,
    "flood_related": false,
-   "source": "Khmer Times",
-   "url": "https://www.khmertimeskh.com/502060157/moe-issues-measures-to-mitigate-potential-el-nino-impacts"
+   "source": "Cambodianess",
+   "url": "https://cambodianess.com/article/el-nino-preparations-expanded-to-protect-wildlife-and-natural-resources"
   },
   {
    "id": "a014",
@@ -921,6 +921,25 @@
    "flood_related": true,
    "source": "Khmer Times",
    "url": "https://www.khmertimeskh.com/502067352/china-donates-275-tonnes-of-emergency-rice-to-flood-hit-cambodian-families"
+  },
+  {
+   "id": "a038",
+   "label": "Wildfire prevention",
+   "actors": [
+    "moe"
+   ],
+   "date": "2026-11-15",
+   "title": "Firebreaks and patrols to prevent dry-season wildfires",
+   "text": "The Ministry of Environment is increasing ranger and community patrols and clearing firebreaks around protected and community forests in high-risk areas, alongside public awareness on dry-season burning. It also plans to restore natural water sources and strengthen fire monitoring and early warning ahead of the February–April 2027 heat period.",
+   "themes": [
+    "water",
+    "coord"
+   ],
+   "status": "In effect",
+   "headline_only": false,
+   "flood_related": false,
+   "source": "Cambodianess",
+   "url": "https://cambodianess.com/article/cambodia-strengthens-wildfire-prevention-measures-as-el-nino-threatens"
   }
  ],
  "coordination": [

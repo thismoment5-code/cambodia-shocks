@@ -1,10 +1,38 @@
 {
  "meta": {
-  "last_scan": "2026-12-13T23:43:17+00:00",
-  "scan_note": "6 new items added; 8 Khmer Times / Phnom Penh Post headlines",
+  "last_scan": "2026-12-14T23:40:42+00:00",
+  "scan_note": "3 new items added; 2 Khmer Times / Phnom Penh Post headlines",
   "schema": "v2"
  },
  "items": [
+  {
+   "id": "kt-uxo-contamination-prevents-return-of-displaced-families",
+   "title": "UXO contamination prevents return of displaced families",
+   "org": "Khmer Times",
+   "org_type": "Media",
+   "date": "2026-12-14",
+   "shocks": [
+    "Thai border closure"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "media-local",
+   "category": "Media reports",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date approximate, estimated from the outlet's article sequence.",
+   "url": "https://www.khmertimeskh.com/502072703/uxo-contamination-prevents-return-of-displaced-families",
+   "origin": "Headline monitoring",
+   "headline": "UXO contamination prevents return of displaced families",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: UXO contamination prevents return of displaced families",
+     "kind": "finding",
+     "theme": "Households & livelihoods"
+    }
+   ],
+   "added_at": "2026-12-15"
+  },
   {
    "id": "gov-mef-growth-4pct-2026-xinhua-2026-12-13",
    "title": "Economic Watch: Cambodia's economy slows down in 2026 amid global, domestic shocks, set for 2027 rebound",
@@ -156,6 +184,35 @@
      "theme": "Policy & response"
     }
    ]
+  },
+  {
+   "id": "ppp-cambodian-international-trade-up-one-fifth-in-first-eleven-months-of-year",
+   "title": "Cambodian international trade up one-fifth in first eleven months of year",
+   "org": "Phnom Penh Post",
+   "org_type": "Media",
+   "date": "2026-12-13",
+   "shocks": [
+    "US tariffs / trade",
+    "Macro / fiscal"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "media-local",
+   "category": "Media reports",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date matched to parallel coverage of the same event.",
+   "url": "https://phnompenhpost.com/business/cambodian-international-trade-up-one-fifth-in-first-eleven-months-of-year/",
+   "origin": "Headline monitoring",
+   "headline": "Cambodian international trade up one-fifth in first eleven months of year",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: Cambodian international trade up one-fifth in first eleven months of year",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    }
+   ],
+   "added_at": "2026-12-15"
   },
   {
    "id": "khaosod-anutin-rules-out-border-reopening-2026-12-12",
@@ -334,6 +391,56 @@
      "theme": "Policy & response"
     }
    ]
+  },
+  {
+   "id": "cmb-rice-near-two-year-high-weather-2026-12-12",
+   "title": "Rice Prices Rise to Near Two-Year High as Weather Cuts Output in India and Asia",
+   "org": "CMB News (Commodity Board)",
+   "org_type": "Media",
+   "date": "2026-12-12",
+   "shocks": [
+    "Prices & markets",
+    "El Niño / drought"
+   ],
+   "type": "News",
+   "scope": "Global",
+   "stream": "media-global",
+   "category": "Media reports",
+   "summary": "Commodity Board reports Asian rice prices near two-year highs as weather cuts output in India and other exporters, with global 2026-27 production projected to fall 2–3% below consumption, drawing down exporter stocks.",
+   "url": "https://commodity-board.com/rice-prices-rise-to-near-two-year-high-as-weather-cuts-output-in-india-and-asia",
+   "headline": "Global rice output seen falling below consumption in 2026-27, keeping Asian export prices near two-year highs.",
+   "key_findings": [
+    "Asian rice prices are near two-year highs as weather damage cuts output in India and other Asian exporters; Thai and Vietnamese white rice offers are at their highest since late 2024 or early 2025.",
+    "Global 2026-27 rice production is projected to fall 2–3% to about 553 million tonnes while consumption rises to about 559 million tonnes, implying a drawdown of exporter stocks.",
+    "India's crop is expected to fall from about 155 million tonnes to roughly 144 million tonnes in 2026-27, with opening stocks near 60 million tonnes; Chicago rough rice futures have nearly doubled since January."
+   ],
+   "cambodia_messages": [
+    "Firm regional export prices support farm-gate paddy prices for Cambodian surplus producers, but net rice-buying poor and drought-hit households face higher retail rice costs into the 2027 dry season."
+   ],
+   "statements": [
+    {
+     "text": "Asian rice prices are near two-year highs as weather damage cuts output in India and other Asian exporters; Thai and Vietnamese white rice offers are at their highest since late 2024 or early 2025.",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    },
+    {
+     "text": "Global 2026-27 rice production is projected to fall 2–3% to about 553 million tonnes while consumption rises to about 559 million tonnes, implying a drawdown of exporter stocks.",
+     "kind": "finding",
+     "theme": "Agriculture & fisheries"
+    },
+    {
+     "text": "India's crop is expected to fall from about 155 million tonnes to roughly 144 million tonnes in 2026-27, with opening stocks near 60 million tonnes; Chicago rough rice futures have nearly doubled since January.",
+     "kind": "finding",
+     "theme": "Agriculture & fisheries"
+    },
+    {
+     "text": "Firm regional export prices support farm-gate paddy prices for Cambodian surplus producers, but net rice-buying poor and drought-hit households face higher retail rice costs into the 2027 dry season.",
+     "kind": "message",
+     "theme": "Food prices & markets"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-15"
   },
   {
    "id": "intellinews-ft-rice-two-year-high-2026-12-11",
@@ -517,6 +624,111 @@
    ],
    "origin": "Web scan",
    "added_at": "2026-12-14"
+  },
+  {
+   "id": "gulfnews-oil-plunge-gulf-exports-recover-2026-12-11",
+   "title": "Oil prices plunge as Gulf exports recover despite tanker attacks",
+   "org": "Gulf News",
+   "org_type": "Media",
+   "date": "2026-12-11",
+   "shocks": [
+    "ME crisis / fuel & fertilizer",
+    "Prices & markets"
+   ],
+   "type": "News",
+   "scope": "Global",
+   "stream": "media-global",
+   "category": "Media reports",
+   "summary": "Gulf News reports Brent fell about 5% on 11 December to around $85.6 a barrel, the lowest since August, as Persian Gulf oil exports recovered toward pre-war levels despite continuing tanker attacks and analysts weighed a possible 2027 surplus.",
+   "url": "https://gulfnews.com/business/oil-prices-plunge-as-gulf-exports-recover-despite-tanker-attacks-1.500780399",
+   "headline": "Brent slides to about $86, lowest since August, as Gulf exports recover, pointing to further fuel-price relief for Cambodia.",
+   "key_findings": [
+    "Brent fell about 5% on 11 December to roughly $85.6 a barrel, its lowest since August, with WTI near $78; both were heading for a second weekly decline.",
+    "Goldman Sachs estimated Persian Gulf oil exports rose from 20.4 million barrels/day in November (88% of the 2025 average) to 25.2 million barrels/day in the first week of December, although Hormuz tanker traffic remains well below pre-war levels.",
+    "Analysts flagged a possible 2027 supply surplus, but Goldman Sachs cautioned against expecting a sharp, sustained fall because global inventories remain low."
+   ],
+   "cambodia_messages": [
+    "Lower crude should feed into further cuts in Cambodia's ten-day retail fuel prices, easing transport, irrigation-pumping and input costs for farmers and food traders, though diesel has lagged gasoline in falling back."
+   ],
+   "statements": [
+    {
+     "text": "Brent fell about 5% on 11 December to roughly $85.6 a barrel, its lowest since August, with WTI near $78; both were heading for a second weekly decline.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "Goldman Sachs estimated Persian Gulf oil exports rose from 20.4 million barrels/day in November (88% of the 2025 average) to 25.2 million barrels/day in the first week of December, although Hormuz tanker traffic remains well below pre-war levels.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "Analysts flagged a possible 2027 supply surplus, but Goldman Sachs cautioned against expecting a sharp, sustained fall because global inventories remain low.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "Lower crude should feed into further cuts in Cambodia's ten-day retail fuel prices, easing transport, irrigation-pumping and input costs for farmers and food traders, though diesel has lagged gasoline in falling back.",
+     "kind": "message",
+     "theme": "Energy, inputs & economy"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-15"
+  },
+  {
+   "id": "ecobusiness-water-diplomacy-el-nino-mekong-2026-12-11",
+   "title": "Can water diplomacy help Southeast Asia weather a record-breaking El Niño?",
+   "org": "Eco-Business",
+   "org_type": "Media",
+   "date": "2026-12-11",
+   "shocks": [
+    "El Niño / drought"
+   ],
+   "type": "News",
+   "scope": "Regional",
+   "stream": "media-global",
+   "category": "Media reports",
+   "summary": "Eco-Business examines whether transboundary water cooperation, including through the Mekong River Commission, can help Southeast Asia manage a very strong El Niño expected to last through March 2027, citing risks to Mekong Delta rice, hydropower and El Niño-exposed jobs.",
+   "url": "https://www.eco-business.com/zh-hans/news/can-water-diplomacy-help-southeast-asia-weather-a-record-breaking-el-nino/",
+   "headline": "El Niño through March 2027 puts Mekong flows under strain; upstream reservoir coordination matters for downstream Cambodia.",
+   "key_findings": [
+    "The WMO gives a near-100% likelihood that El Niño persists through March 2027; a study cited finds an event of this magnitude is 6.5 times more likely in today's climate than pre-industrial times.",
+    "Reduced Mekong freshwater flows could worsen saltwater intrusion in Vietnam's Mekong Delta, with around 350,000 hectares of rice at risk, and could constrain Mekong hydropower.",
+    "ILO estimates 37% of Southeast Asian jobs are highly exposed to El Niño-related risks and another 61% face medium exposure.",
+    "Mekong River Commission cooperation covers hydrological data sharing and drought forecasting, but upstream China and Myanmar are only dialogue partners."
+   ],
+   "cambodia_messages": [
+    "As a downstream Mekong country, Cambodia's dry-season water supply for rice, fisheries and households depends partly on upstream reservoir operations, making transboundary water coordination part of El Niño preparedness."
+   ],
+   "statements": [
+    {
+     "text": "The WMO gives a near-100% likelihood that El Niño persists through March 2027; a study cited finds an event of this magnitude is 6.5 times more likely in today's climate than pre-industrial times.",
+     "kind": "finding",
+     "theme": "Climate & water"
+    },
+    {
+     "text": "Reduced Mekong freshwater flows could worsen saltwater intrusion in Vietnam's Mekong Delta, with around 350,000 hectares of rice at risk, and could constrain Mekong hydropower.",
+     "kind": "finding",
+     "theme": "Climate & water"
+    },
+    {
+     "text": "ILO estimates 37% of Southeast Asian jobs are highly exposed to El Niño-related risks and another 61% face medium exposure.",
+     "kind": "finding",
+     "theme": "Households & livelihoods"
+    },
+    {
+     "text": "Mekong River Commission cooperation covers hydrological data sharing and drought forecasting, but upstream China and Myanmar are only dialogue partners.",
+     "kind": "finding",
+     "theme": "Policy & response"
+    },
+    {
+     "text": "As a downstream Mekong country, Cambodia's dry-season water supply for rice, fisheries and households depends partly on upstream reservoir operations, making transboundary water coordination part of El Niño preparedness.",
+     "kind": "message",
+     "theme": "Climate & water"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-15"
   },
   {
    "id": "noaa-cpc-enso-dec-2026",

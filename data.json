@@ -1,10 +1,142 @@
 {
  "meta": {
-  "last_scan": "2026-12-14T23:40:42+00:00",
-  "scan_note": "3 new items added; 2 Khmer Times / Phnom Penh Post headlines",
+  "last_scan": "2026-12-15T23:41:16+00:00",
+  "scan_note": "4 new items added; 1 Khmer Times / Phnom Penh Post headline",
   "schema": "v2"
  },
  "items": [
+  {
+   "id": "fao-asmc-el-nino-agricultural-clock-dec-2026",
+   "title": "El Niño is already costing Southeast Asia's farmers millions – but there is still time to protect the next harvest, FAO warns",
+   "org": "FAO (via Global Agriculture)",
+   "org_type": "UN agency",
+   "date": "2026-12-15",
+   "shocks": [
+    "El Niño / drought"
+   ],
+   "type": "Analysis / assessment",
+   "scope": "Regional",
+   "stream": "analysis",
+   "category": "UN & humanitarian",
+   "summary": "FAO, drawing on new joint research with the ASEAN Specialised Meteorological Centre ('Unpacking El Niño impacts on agriculture in ASEAN'), warns that agricultural risks can peak months after El Niño's climatic peak and that mainland Southeast Asia, including Cambodia, faces its largest rainfall deficits as the event weakens.",
+   "url": "https://www.global-agriculture.com/global-agriculture/el-nino-is-already-costing-southeast-asias-farmers-millions-but-there-is-still-time-to-protect-the-next-harvest-fao-warns/",
+   "headline": "FAO: Cambodia's biggest El Niño rainfall deficits come as the event fades, putting the 2027 wet-season planting at risk.",
+   "key_findings": [
+    "FAO–ASMC research using more than 40 years of climate and production data finds that for Cambodia, Thailand, Lao PDR and much of Viet Nam the largest rainfall deficits come as El Niño weakens, threatening rainy-season onset and crop establishment.",
+    "FAO cites evidence from ASEAN that each dollar invested in selected anticipatory actions for agricultural drought can return up to US$18.",
+    "Losses are already mounting in the region: the Philippines reported about US$165 million in farm damage and losses affecting over 344,000 farmers as of 3 December 2026.",
+    "The report recommends agricultural impact forecasting, localized risk assessments, pre-arranged financing and regional food security and trade preparedness."
+   ],
+   "cambodia_messages": [
+    "Because Cambodia's worst rainfall deficits are expected during El Niño's decay, the main risk falls on the 2027 wet-season planting, so anticipatory action and financing need to be in place before mid-2027 rather than only for the current dry season."
+   ],
+   "statements": [
+    {
+     "text": "FAO–ASMC research using more than 40 years of climate and production data finds that for Cambodia, Thailand, Lao PDR and much of Viet Nam the largest rainfall deficits come as El Niño weakens, threatening rainy-season onset and crop establishment.",
+     "kind": "finding",
+     "theme": "Climate & water",
+     "short": "Cambodia's worst rainfall deficits expected as El Niño weakens, hitting 2027 planting."
+    },
+    {
+     "text": "FAO cites evidence from ASEAN that each dollar invested in selected anticipatory actions for agricultural drought can return up to US$18.",
+     "kind": "finding",
+     "theme": "Policy & response",
+     "short": "Each US$1 in anticipatory drought action can return up to US$18."
+    },
+    {
+     "text": "Losses are already mounting in the region: the Philippines reported about US$165 million in farm damage and losses affecting over 344,000 farmers as of 3 December 2026.",
+     "kind": "finding",
+     "theme": "Agriculture & fisheries",
+     "short": "Philippines farm losses about US$165 million, over 344,000 farmers affected."
+    },
+    {
+     "text": "The report recommends agricultural impact forecasting, localized risk assessments, pre-arranged financing and regional food security and trade preparedness.",
+     "kind": "finding",
+     "theme": "Policy & response",
+     "short": "FAO urges impact forecasting, pre-arranged financing and trade preparedness."
+    },
+    {
+     "text": "Because Cambodia's worst rainfall deficits are expected during El Niño's decay, the main risk falls on the 2027 wet-season planting, so anticipatory action and financing need to be in place before mid-2027 rather than only for the current dry season.",
+     "kind": "message",
+     "theme": "Policy & response",
+     "short": "Cambodia's main risk is the 2027 wet-season planting; act before mid-2027."
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-16"
+  },
+  {
+   "id": "cmb-rice-prices-ease-el-nino-risks-2027-dec15",
+   "title": "Rice Prices Ease While El Niño Risks Build for 2027 Trade",
+   "org": "CMB News (Commodity Board)",
+   "org_type": "Media",
+   "date": "2026-12-15",
+   "shocks": [
+    "Prices & markets",
+    "El Niño / drought"
+   ],
+   "type": "News",
+   "scope": "Regional",
+   "stream": "media-global",
+   "category": "Media reports",
+   "summary": "Trade press reports Asian rice export quotes from Viet Nam and India edging lower in mid-December on comfortable near-term supply, while warning that a strong El Niño through early 2027 could bring renewed volatility.",
+   "url": "https://commodity-board.com/rice-prices-ease-while-el-nino-risks-build-for-2027-trade",
+   "headline": "Asian rice export prices edge lower in mid-December, but El Niño threatens renewed volatility in 2027.",
+   "key_findings": [
+    "Vietnamese 5% long white rice eased to EUR 0.33/kg FOB from EUR 0.34, with jasmine at EUR 0.35 from 0.36, as Asian export offers softened alongside CBOT futures.",
+    "The outlet flags a very strong El Niño likely to persist through at least Q1 2027, raising drought and irregular-rainfall risks in Thailand, Viet Nam and wider Southeast Asia and the prospect of renewed price volatility in 2027."
+   ],
+   "cambodia_messages": [
+    "Near-term regional rice prices are easing, but expected 2027 volatility could raise prices for net rice-buying poor households in Cambodia while supporting farmgate prices for surplus producers."
+   ],
+   "statements": [
+    {
+     "text": "Vietnamese 5% long white rice eased to EUR 0.33/kg FOB from EUR 0.34, with jasmine at EUR 0.35 from 0.36, as Asian export offers softened alongside CBOT futures.",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    },
+    {
+     "text": "The outlet flags a very strong El Niño likely to persist through at least Q1 2027, raising drought and irregular-rainfall risks in Thailand, Viet Nam and wider Southeast Asia and the prospect of renewed price volatility in 2027.",
+     "kind": "finding",
+     "theme": "Climate & water"
+    },
+    {
+     "text": "Near-term regional rice prices are easing, but expected 2027 volatility could raise prices for net rice-buying poor households in Cambodia while supporting farmgate prices for surplus producers.",
+     "kind": "message",
+     "theme": "Food prices & markets"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-16"
+  },
+  {
+   "id": "kt-wb-forecasts-cambodia-gdp-to-hit-55-7b-amid-slower-growth",
+   "title": "WB forecasts Cambodia GDP to hit $55.7B amid slower growth",
+   "org": "Khmer Times",
+   "org_type": "Media",
+   "date": "2026-12-15",
+   "shocks": [
+    "Macro / fiscal"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "media-local",
+   "category": "Media reports",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date approximate, estimated from the outlet's article sequence.",
+   "url": "https://www.khmertimeskh.com/502073423/wb-forecasts-cambodia-gdp-to-hit-55-7b-amid-slower-growth",
+   "headline": "WB forecasts Cambodia GDP to hit $55.7B amid slower growth",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: WB forecasts Cambodia GDP to hit $55.7B amid slower growth",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    }
+   ],
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-16"
+  },
   {
    "id": "kt-uxo-contamination-prevents-return-of-displaced-families",
    "title": "UXO contamination prevents return of displaced families",
@@ -1151,6 +1283,70 @@
      "theme": "Households & livelihoods"
     }
    ]
+  },
+  {
+   "id": "wb-ceu-dec-2026-full-report",
+   "title": "Cambodia Economic Update, December 2026: Growth Under Strain (full report)",
+   "org": "World Bank",
+   "org_type": "Development partner",
+   "date": "2026-12-09",
+   "shocks": [
+    "El Niño / drought",
+    "ME crisis / fuel & fertilizer",
+    "Thai border closure",
+    "Remittances & migration",
+    "Macro / fiscal"
+   ],
+   "type": "Analysis / assessment",
+   "scope": "Cambodia",
+   "stream": "analysis",
+   "category": "Development partners & IFIs",
+   "summary": "The full World Bank report behind the 9 December press release quantifies Cambodia's El Niño exposure (irrigation gap, March–May 2027 peak impact window), details the US$1.24 billion Comprehensive Intervention Program, and profiles returnee debts and the remittance collapse.",
+   "url": "https://documents1.worldbank.org/curated/en/099120826110522633/pdf/P519920-18947224-9c0e-48fb-8521-8c3265a3f9c6.pdf",
+   "headline": "World Bank: only two-thirds of dry-season rice is irrigated, and El Niño's economic hit should peak in March–May 2027.",
+   "key_findings": [
+    "Dry-season irrigation covers about 600,000 ha against more than 900,000 ha of dry-season rice, and dry spells had hit over 250,000 ha (about 11%) of wet-season paddy by mid-2026.",
+    "Cambodia's El Niño risk window runs from late 2026 to mid-2027, with the strongest effects expected in March–May 2027; a typical El Niño cuts GDP growth by about 0.4 points and agricultural growth by about 1.4 points.",
+    "The government's Comprehensive Intervention Program totals US$1,244.2 million (about 2.2% of GDP), of which US$1,067 million supports social protection and livelihoods, including cash transfers, fuel tax relief and about 220,000 public-works jobs.",
+    "Nearly 1 million returnees from Thailand equal 10.7% of the labour supply and carry average debts of about US$7,800 formal and US$2,400 informal; remittances are projected to fall to 1.5% of GDP in 2026."
+   ],
+   "cambodia_messages": [
+    "With irrigation covering only two-thirds of dry-season rice and the El Niño peak impact falling in March–May 2027, indebted rice farmers and returnee households face a second income shock just as fuel-related cash support winds down."
+   ],
+   "statements": [
+    {
+     "text": "Dry-season irrigation covers about 600,000 ha against more than 900,000 ha of dry-season rice, and dry spells had hit over 250,000 ha (about 11%) of wet-season paddy by mid-2026.",
+     "kind": "finding",
+     "theme": "Agriculture & fisheries",
+     "short": "Dry-season irrigation covers 600,000 ha versus over 900,000 ha of rice."
+    },
+    {
+     "text": "Cambodia's El Niño risk window runs from late 2026 to mid-2027, with the strongest effects expected in March–May 2027; a typical El Niño cuts GDP growth by about 0.4 points and agricultural growth by about 1.4 points.",
+     "kind": "finding",
+     "theme": "Climate & water",
+     "short": "Strongest El Niño effects expected March–May 2027; GDP growth hit about 0.4 points."
+    },
+    {
+     "text": "The government's Comprehensive Intervention Program totals US$1,244.2 million (about 2.2% of GDP), of which US$1,067 million supports social protection and livelihoods, including cash transfers, fuel tax relief and about 220,000 public-works jobs.",
+     "kind": "finding",
+     "theme": "Policy & response",
+     "short": "Comprehensive Intervention Program totals US$1,244.2 million, about 2.2% of GDP."
+    },
+    {
+     "text": "Nearly 1 million returnees from Thailand equal 10.7% of the labour supply and carry average debts of about US$7,800 formal and US$2,400 informal; remittances are projected to fall to 1.5% of GDP in 2026.",
+     "kind": "finding",
+     "theme": "Households & livelihoods",
+     "short": "Nearly 1 million returnees equal 10.7% of the labour supply."
+    },
+    {
+     "text": "With irrigation covering only two-thirds of dry-season rice and the El Niño peak impact falling in March–May 2027, indebted rice farmers and returnee households face a second income shock just as fuel-related cash support winds down.",
+     "kind": "message",
+     "theme": "Households & livelihoods",
+     "short": "Indebted farmers and returnees face an El Niño income shock in early 2027."
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-16"
   },
   {
    "id": "ann-ppp-one-year-border-fighting-2026-12-08",

@@ -1,10 +1,214 @@
 {
  "meta": {
-  "last_scan": "2026-12-15T23:41:16+00:00",
-  "scan_note": "4 new items added; 1 Khmer Times / Phnom Penh Post headline",
+  "last_scan": "2026-12-16T23:41:07+00:00",
+  "scan_note": "5 new items added; 5 Khmer Times / Phnom Penh Post headlines",
   "schema": "v2"
  },
  "items": [
+  {
+   "id": "gov-pm-cambodia-outlook-conference-growth-4pct-2026-12-16",
+   "title": "PM: Cambodia's Economy Grows 4% in 2026, with 4.8% Growth Forecast for 2027",
+   "org": "Royal Government of Cambodia",
+   "org_type": "Government",
+   "date": "2026-12-16",
+   "shocks": [
+    "Macro / fiscal"
+   ],
+   "type": "High-level remark",
+   "scope": "Cambodia",
+   "stream": "government",
+   "category": "Royal Government of Cambodia",
+   "speaker": "Hun Manet, Prime Minister",
+   "reported_by": "Agence Kampuchea Presse (AKP)",
+   "summary": "Opening the Cambodia Outlook Conference 2026 ('Managing Shocks, Building Resilience'), PM Hun Manet said the economy grew an estimated 4% in 2026 despite overlapping crises and is projected to grow 4.8% in 2027, with export manufacturing strong while tourism, construction, real estate and MSMEs lag.",
+   "url": "https://www.akp.gov.kh/post/detail/389733",
+   "headline": "PM puts 2026 growth at 4% amid overlapping crises, with tourism, construction and small firms lagging behind exporters.",
+   "key_findings": [
+    "The Prime Minister estimated 2026 growth at 4% despite successive and overlapping crises, and projected 4.8% growth in 2027.",
+    "He said inflation had risen but remained manageable, the riel was stable and international reserves adequate.",
+    "He described K-shaped growth: export industries and manufacturing performed strongly while tourism, construction, real estate and MSMEs recovered more slowly; the government will pursue a two-pronged strategy to support strong sectors and revive slower ones."
+   ],
+   "cambodia_messages": [
+    "The official 4% estimate sits above the World Bank's 3.5%, and the uneven recovery means informal workers and small traders in lagging sectors remain exposed as El Niño's dry-season peak arrives."
+   ],
+   "statements": [
+    {
+     "text": "The Prime Minister estimated 2026 growth at 4% despite successive and overlapping crises, and projected 4.8% growth in 2027.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "He said inflation had risen but remained manageable, the riel was stable and international reserves adequate.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "He described K-shaped growth: export industries and manufacturing performed strongly while tourism, construction, real estate and MSMEs recovered more slowly; the government will pursue a two-pronged strategy to support strong sectors and revive slower ones.",
+     "kind": "finding",
+     "theme": "Policy & response"
+    },
+    {
+     "text": "The official 4% estimate sits above the World Bank's 3.5%, and the uneven recovery means informal workers and small traders in lagging sectors remain exposed as El Niño's dry-season peak arrives.",
+     "kind": "message",
+     "theme": "Households & livelihoods"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-17"
+  },
+  {
+   "id": "gov-pm-social-safety-net-coverage-dap-2026-12-16",
+   "title": "Samdech Thipadei: Government focusing on strengthening the social safety net (Khmer)",
+   "org": "Royal Government of Cambodia",
+   "org_type": "Government",
+   "date": "2026-12-16",
+   "shocks": [
+    "Macro / fiscal",
+    "Prices & markets"
+   ],
+   "type": "High-level remark",
+   "scope": "Cambodia",
+   "stream": "government",
+   "category": "Royal Government of Cambodia",
+   "speaker": "Hun Manet, Prime Minister",
+   "reported_by": "DAP News",
+   "summary": "At the Cambodia Outlook Conference 2026, PM Hun Manet said the government is prioritising the social safety net and people's resilience, citing national social assistance coverage of 4.81 million people and NSSF coverage of over 3.7 million at end-September 2026, plus US$151.5 million in special ARDB credit to stabilise paddy prices.",
+   "url": "https://dap-news.com/national/2026/12/16/654818/",
+   "headline": "Social assistance now covers 4.81 million people; government adds $151.5M ARDB credit to steady paddy prices.",
+   "key_findings": [
+    "As of end-September 2026 the national social assistance programme covered 4.81 million people, and the NSSF social security scheme covered more than 3.7 million.",
+    "The government released US$151.5 million in special credit through the Agricultural and Rural Development Bank to stabilise paddy prices, and is deploying agricultural officers to all 1,552 communes and sangkats.",
+    "The PM said the burden of the slow-recovering sectors falls mainly on vulnerable groups, notably tourism-dependent vendors, MSMEs and informal-economy workers."
+   ],
+   "cambodia_messages": [
+    "With the fuel-price cash top-up scheduled to end after its 16 December round, the existing 4.81 million-person social assistance caseload is the main channel for any further support as El Niño impacts peak in early 2027."
+   ],
+   "statements": [
+    {
+     "text": "As of end-September 2026 the national social assistance programme covered 4.81 million people, and the NSSF social security scheme covered more than 3.7 million.",
+     "kind": "finding",
+     "theme": "Policy & response"
+    },
+    {
+     "text": "The government released US$151.5 million in special credit through the Agricultural and Rural Development Bank to stabilise paddy prices, and is deploying agricultural officers to all 1,552 communes and sangkats.",
+     "kind": "finding",
+     "theme": "Policy & response"
+    },
+    {
+     "text": "The PM said the burden of the slow-recovering sectors falls mainly on vulnerable groups, notably tourism-dependent vendors, MSMEs and informal-economy workers.",
+     "kind": "finding",
+     "theme": "Households & livelihoods"
+    },
+    {
+     "text": "With the fuel-price cash top-up scheduled to end after its 16 December round, the existing 4.81 million-person social assistance caseload is the main channel for any further support as El Niño impacts peak in early 2027.",
+     "kind": "message",
+     "theme": "Policy & response"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-17"
+  },
+  {
+   "id": "gov-ardb-215m-rice-value-chain-2026-12-16",
+   "title": "ARDB Disburses Roughly $215 Million to Support Cambodia's Rice Value Chain",
+   "org": "Agricultural and Rural Development Bank (ARDB)",
+   "org_type": "Government",
+   "date": "2026-12-16",
+   "shocks": [
+    "Prices & markets"
+   ],
+   "type": "Government action",
+   "scope": "Cambodia",
+   "stream": "government",
+   "category": "Royal Government of Cambodia",
+   "speaker": "Kao Thach, Royal Government Delegate in charge of ARDB CEO",
+   "reported_by": "Construction & Property News",
+   "summary": "State-owned ARDB has disbursed about US$215 million through November 2026 in working and investment credit to rice millers so they can buy, store and dry paddy at harvest and prevent farm-gate price drops, as Cambodia passed 1 million tonnes of milled rice exports for the first time.",
+   "url": "https://construction-property.com/ardb-disburses-roughly-215-million-to-support-cambodias-rice-value-chain/",
+   "headline": "State bank has lent about $215M to rice millers in 2026 to buy paddy at harvest and shore up farm-gate prices.",
+   "key_findings": [
+    "ARDB disbursed about US$215 million through November 2026 to support the rice value chain and stabilise paddy prices.",
+    "The credit lets millers buy, store and dry paddy during peak harvest, which ARDB says helps prevent price drops that hurt farmers.",
+    "Cambodia exported 1 million tonnes of milled rice in a year for the first time, marked at an event on 7 December 2026."
+   ],
+   "cambodia_messages": [
+    "Credit to millers supports paddy prices at harvest, but it does not offset higher fuel and fertilizer costs for smallholders facing El Niño risks to the 2026/27 dry-season crop."
+   ],
+   "statements": [
+    {
+     "text": "ARDB disbursed about US$215 million through November 2026 to support the rice value chain and stabilise paddy prices.",
+     "kind": "finding",
+     "theme": "Policy & response"
+    },
+    {
+     "text": "The credit lets millers buy, store and dry paddy during peak harvest, which ARDB says helps prevent price drops that hurt farmers.",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    },
+    {
+     "text": "Cambodia exported 1 million tonnes of milled rice in a year for the first time, marked at an event on 7 December 2026.",
+     "kind": "finding",
+     "theme": "Agriculture & fisheries"
+    },
+    {
+     "text": "Credit to millers supports paddy prices at harvest, but it does not offset higher fuel and fertilizer costs for smallholders facing El Niño risks to the 2026/27 dry-season crop.",
+     "kind": "message",
+     "theme": "Households & livelihoods"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-17"
+  },
+  {
+   "id": "cmb-cambodia-record-milled-exports-2026-12-16",
+   "title": "Rice Prices Ease as Cambodia Shifts From Paddy to Record Milled Exports",
+   "org": "CMB News (Commodity Board)",
+   "org_type": "Media",
+   "date": "2026-12-16",
+   "shocks": [
+    "Prices & markets",
+    "US tariffs / trade"
+   ],
+   "type": "News",
+   "scope": "Regional",
+   "stream": "media-global",
+   "category": "Media reports",
+   "summary": "Commodity trade outlet reports that Cambodia's milled rice exports reached about 1.08 million tonnes in January–October 2026, above the 2025 full-year record, while paddy exports to Viet Nam more than halved; the Philippines became the top buyer.",
+   "url": "https://commodity-board.com/rice-prices-ease-as-cambodia-shifts-from-paddy-to-record-milled-exports",
+   "headline": "Cambodia's milled rice exports hit a record 1.08M tonnes in ten months as paddy sales to Viet Nam halve.",
+   "key_findings": [
+    "Milled rice exports reached about 1.08 million tonnes in January–October 2026, already above the 2025 record of 940,300 tonnes.",
+    "Paddy exports fell by more than half in January–September as flows to Viet Nam dropped; USDA cut its 2026/27 Cambodian rice export forecast to 3.2 million tonnes from 3.6 million.",
+    "The Philippines bought about 219,900 tonnes (against 3,500 a year earlier), ahead of Viet Nam (181,600) and China (173,300)."
+   ],
+   "cambodia_messages": [
+    "Strong regional demand for milled rice supports prices for Cambodian producers, but lower paddy sales to Viet Nam leave farmers more dependent on domestic millers and their credit lines."
+   ],
+   "statements": [
+    {
+     "text": "Milled rice exports reached about 1.08 million tonnes in January–October 2026, already above the 2025 record of 940,300 tonnes.",
+     "kind": "finding",
+     "theme": "Agriculture & fisheries"
+    },
+    {
+     "text": "Paddy exports fell by more than half in January–September as flows to Viet Nam dropped; USDA cut its 2026/27 Cambodian rice export forecast to 3.2 million tonnes from 3.6 million.",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    },
+    {
+     "text": "The Philippines bought about 219,900 tonnes (against 3,500 a year earlier), ahead of Viet Nam (181,600) and China (173,300).",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    },
+    {
+     "text": "Strong regional demand for milled rice supports prices for Cambodian producers, but lower paddy sales to Viet Nam leave farmers more dependent on domestic millers and their credit lines.",
+     "kind": "message",
+     "theme": "Households & livelihoods"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-17"
+  },
   {
    "id": "fao-asmc-el-nino-agricultural-clock-dec-2026",
    "title": "El Niño is already costing Southeast Asia's farmers millions – but there is still time to protect the next harvest, FAO warns",
@@ -164,6 +368,55 @@
     }
    ],
    "added_at": "2026-12-15"
+  },
+  {
+   "id": "khaleej-reuters-oil-rebounds-4-month-lows-2026-12-14",
+   "title": "Oil rebounds from 4-month lows on continued attacks in Middle East",
+   "org": "Khaleej Times (Reuters)",
+   "org_type": "Media",
+   "date": "2026-12-14",
+   "shocks": [
+    "ME crisis / fuel & fertilizer"
+   ],
+   "type": "News",
+   "scope": "Global",
+   "stream": "media-global",
+   "category": "Media reports",
+   "summary": "Brent rose 0.8% to about US$85.5 a barrel on 14 December after falling more than 7% the previous week to its lowest since August, as a tanker was struck in the Strait of Hormuz; the IEA now sees a smaller 2027 oil surplus than previously expected.",
+   "url": "https://www.khaleejtimes.com/business/oil-rebounds-from-4-month-lows-on-continued-attacks-in-middle-east",
+   "headline": "Brent near $85 after a 7% weekly fall, but continued Hormuz attacks keep a risk premium on fuel.",
+   "key_findings": [
+    "Brent traded at US$85.48 and WTI at US$78.03 a barrel on 14 December, up 0.8% and 1.1%, after both hit their lowest levels since August the previous Friday.",
+    "The rebound followed a projectile strike that set a tanker on fire in the Strait of Hormuz and reported attacks in Kuwait and Saudi Arabia.",
+    "The IEA said the world oil market is likely to see a smaller surplus in 2027 than previously thought."
+   ],
+   "cambodia_messages": [
+    "Brent in the mid-$80s should feed through to lower Cambodian pump prices in the coming fortnightly adjustments, easing transport and irrigation pumping costs, though renewed Hormuz attacks keep the outlook volatile."
+   ],
+   "statements": [
+    {
+     "text": "Brent traded at US$85.48 and WTI at US$78.03 a barrel on 14 December, up 0.8% and 1.1%, after both hit their lowest levels since August the previous Friday.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "The rebound followed a projectile strike that set a tanker on fire in the Strait of Hormuz and reported attacks in Kuwait and Saudi Arabia.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "The IEA said the world oil market is likely to see a smaller surplus in 2027 than previously thought.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "Brent in the mid-$80s should feed through to lower Cambodian pump prices in the coming fortnightly adjustments, easing transport and irrigation pumping costs, though renewed Hormuz attacks keep the outlook volatile.",
+     "kind": "message",
+     "theme": "Food prices & markets"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-17"
   },
   {
    "id": "gov-mef-growth-4pct-2026-xinhua-2026-12-13",
@@ -6490,6 +6743,35 @@
      "theme": "Households & livelihoods"
     }
    ]
+  },
+  {
+   "id": "kt-cambodia-pushes-deeper-asean-rcep-trade-ties-ahead-of-2029-ldc-exit",
+   "title": "Cambodia pushes deeper ASEAN, RCEP trade ties ahead of 2029 LDC exit",
+   "org": "Khmer Times",
+   "org_type": "Media",
+   "date": "2026-11-12",
+   "shocks": [
+    "US tariffs / trade",
+    "Macro / fiscal"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "media-local",
+   "category": "Media reports",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date approximate, estimated from the outlet's article sequence.",
+   "url": "https://www.khmertimeskh.com/502056061/cambodia-pushes-deeper-asean-rcep-trade-ties-ahead-of-2029-ldc-exit",
+   "headline": "Cambodia pushes deeper ASEAN, RCEP trade ties ahead of 2029 LDC exit",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: Cambodia pushes deeper ASEAN, RCEP trade ties ahead of 2029 LDC exit",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    }
+   ],
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-17"
   },
   {
    "id": "moc-fuel-price-cut-2026-11-11",
@@ -15733,6 +16015,35 @@
    "stream": "government"
   },
   {
+   "id": "ppp-cash-support-for-impoverished-families-begins-today",
+   "title": "Cash support for impoverished families begins today",
+   "org": "Phnom Penh Post",
+   "org_type": "Media",
+   "date": "2026-09-25",
+   "shocks": [
+    "ME crisis / fuel & fertilizer",
+    "Macro / fiscal"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "media-local",
+   "category": "Media reports",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date matched to parallel coverage of the same event.",
+   "url": "https://phnompenhpost.com/national/cash-support-for-impoverished-families-begins-today/",
+   "headline": "Cash support for impoverished families begins today",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: Cash support for impoverished families begins today",
+     "kind": "finding",
+     "theme": "Policy & response"
+    }
+   ],
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-17"
+  },
+  {
    "id": "adb-ado-sep-2026-cambodia",
    "title": "Asian Development Outlook September 2026: Cambodia forecasts (Navigating Prolonged Energy Shocks and El Niño)",
    "org": "Asian Development Bank",
@@ -19492,6 +19803,34 @@
    "reported_via": "https://www.hellenicshippingnews.com/middle-east-war-to-spark-biggest-energy-price-surge-in-four-years/"
   },
   {
+   "id": "kt-cambodia-revises-growth-forecast-to-4-2-unveils-mtff-2027-29",
+   "title": "Cambodia revises growth forecast to 4.2%, unveils MTFF 2027-29",
+   "org": "Khmer Times",
+   "org_type": "Media",
+   "date": "2026-04-21",
+   "shocks": [
+    "Macro / fiscal"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "media-local",
+   "category": "Media reports",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date approximate, estimated from the outlet's article sequence.",
+   "url": "https://www.khmertimeskh.com/501893150/cambodia-revises-growth-forecast-to-4-2-unveils-mtff-2027-29",
+   "headline": "Cambodia revises growth forecast to 4.2%, unveils MTFF 2027-29",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: Cambodia revises growth forecast to 4.2%, unveils MTFF 2027-29",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    }
+   ],
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-17"
+  },
+  {
    "id": "kt-new-fuel-prices-set-for-cambodia-501892835",
    "title": "New fuel prices set for Cambodia",
    "org": "Khmer Times",
@@ -19519,6 +19858,36 @@
    ],
    "origin": "Headline monitoring",
    "added_at": "2026-10-31"
+  },
+  {
+   "id": "kt-cambodia-lowers-growth-forecast-to-4-2-amid-regional-instability",
+   "title": "Cambodia lowers growth forecast to 4.2% amid regional instability",
+   "org": "Khmer Times",
+   "org_type": "Media",
+   "date": "2026-04-18",
+   "shocks": [
+    "Macro / fiscal",
+    "ME crisis / fuel & fertilizer",
+    "Thai border closure"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "media-local",
+   "category": "Media reports",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date approximate, estimated from the outlet's article sequence.",
+   "url": "https://www.khmertimeskh.com/501891961/cambodia-lowers-growth-forecast-to-4-2-amid-regional-instability/",
+   "headline": "Cambodia lowers growth forecast to 4.2% amid regional instability",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: Cambodia lowers growth forecast to 4.2% amid regional instability",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    }
+   ],
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-17"
   },
   {
    "id": "wfp-iran-crisis-market-apr-2026",
@@ -22774,6 +23143,34 @@
      "theme": "Households & livelihoods"
     }
    ]
+  },
+  {
+   "id": "ppp-q1-rice-exports-earnings-climb-almost-30",
+   "title": "Q1 rice exports earnings climb almost 30%",
+   "org": "Phnom Penh Post",
+   "org_type": "Media",
+   "date": "",
+   "shocks": [
+    "Prices & markets"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "media-local",
+   "category": "Media reports",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Publication date not confirmed.",
+   "url": "https://phnompenhpost.com/business/q1-rice-exports-earnings-climb-almost-30/",
+   "headline": "Q1 rice exports earnings climb almost 30%",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: Q1 rice exports earnings climb almost 30%",
+     "kind": "finding",
+     "theme": "Agriculture & fisheries"
+    }
+   ],
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-17"
   }
  ],
  "sources": [

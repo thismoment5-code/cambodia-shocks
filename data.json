@@ -1,10 +1,112 @@
 {
  "meta": {
-  "last_scan": "2026-12-16T23:41:07+00:00",
-  "scan_note": "5 new items added; 5 Khmer Times / Phnom Penh Post headlines",
+  "last_scan": "2026-12-17T23:41:31+00:00",
+  "scan_note": "6 new items added; 7 Khmer Times / Phnom Penh Post headlines",
   "schema": "v2"
  },
  "items": [
+  {
+   "id": "kt-fao-warns-of-2027-rainfall-deficit-as-el-nino-weakens",
+   "title": "FAO warns of 2027 rainfall deficit as El Nino weakens",
+   "org": "Khmer Times",
+   "org_type": "Media",
+   "date": "2026-12-18",
+   "shocks": [
+    "El Niño / drought"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "media-local",
+   "category": "Media reports",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date approximate, estimated from the outlet's article sequence.",
+   "url": "https://www.khmertimeskh.com/502074905/fao-warns-of-2027-rainfall-deficit-as-el-nino-weakens",
+   "headline": "FAO warns of 2027 rainfall deficit as El Nino weakens",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: FAO warns of 2027 rainfall deficit as El Nino weakens",
+     "kind": "finding",
+     "theme": "Climate & water"
+    }
+   ],
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-18"
+  },
+  {
+   "id": "gov-dpm-sun-chanthol-trade-71bn-11-months-2026-12-17",
+   "title": "Cambodia's trade posts strong growth despite global headwinds: deputy PM",
+   "org": "Royal Government of Cambodia",
+   "org_type": "Government",
+   "date": "2026-12-17",
+   "shocks": [
+    "US tariffs / trade",
+    "Macro / fiscal"
+   ],
+   "type": "High-level remark",
+   "scope": "Cambodia",
+   "stream": "government",
+   "category": "Royal Government of Cambodia",
+   "speaker": "Sun Chanthol, Deputy Prime Minister and First Vice Chairman of the Council for the Development of Cambodia",
+   "reported_by": "Xinhua",
+   "summary": "Opening an annual trade expo, DPM Sun Chanthol said Cambodia's international trade reached US$71 billion in the first 11 months of 2026, up 20.7%, despite overlapping crises; Commerce Minister Cham Nimul cited protectionism and climate change among the challenges.",
+   "url": "https://english.news.cn/20261217/0e7f4d45d2d24f3d8dbba32cdbe84af4/c.html",
+   "headline": "Trade hit US$71 billion in eleven months, up 20.7%, as exports offset domestic weakness.",
+   "key_findings": [
+    "International trade reached US$71 billion in January–November 2026, up 20.7% year on year, according to the Deputy Prime Minister.",
+    "Demand held for garments, footwear, travel goods, auto parts, tyres, electronics and agricultural products; the Commerce Minister listed rising protectionism, regional conflicts and climate change as risks."
+   ],
+   "cambodia_messages": [
+    "Strong export trade supports factory jobs, but gains are concentrated in export manufacturing rather than the tourism, construction and farm sectors where poorer households are more exposed."
+   ],
+   "statements": [
+    {
+     "text": "International trade reached US$71 billion in January–November 2026, up 20.7% year on year, according to the Deputy Prime Minister.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "Demand held for garments, footwear, travel goods, auto parts, tyres, electronics and agricultural products; the Commerce Minister listed rising protectionism, regional conflicts and climate change as risks.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "Strong export trade supports factory jobs, but gains are concentrated in export manufacturing rather than the tourism, construction and farm sectors where poorer households are more exposed.",
+     "kind": "message",
+     "theme": "Households & livelihoods"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-18"
+  },
+  {
+   "id": "kt-garment-and-textile-exports-rise-7-3-in-first-11-months",
+   "title": "Garment and textile exports rise 7.3% in first 11 months",
+   "org": "Khmer Times",
+   "org_type": "Media",
+   "date": "2026-12-17",
+   "shocks": [
+    "US tariffs / trade"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "media-local",
+   "category": "Media reports",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date approximate, estimated from the outlet's article sequence.",
+   "url": "https://www.khmertimeskh.com/502074367/garment-and-textile-exports-rise-7-3-in-first-11-months",
+   "headline": "Garment and textile exports rise 7.3% in first 11 months",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: Garment and textile exports rise 7.3% in first 11 months",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    }
+   ],
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-18"
+  },
   {
    "id": "gov-pm-cambodia-outlook-conference-growth-4pct-2026-12-16",
    "title": "PM: Cambodia's Economy Grows 4% in 2026, with 4.8% Growth Forecast for 2027",
@@ -210,6 +312,203 @@
    "added_at": "2026-12-17"
   },
   {
+   "id": "gov-banteay-meanchey-emergency-pumping-dry-season-rice-2026-12-16",
+   "title": "Emergency Water Pumping Underway to Rescue Parched Cambodian Rice Paddies",
+   "org": "Banteay Meanchey Provincial Department of Agriculture, Forestry and Fisheries",
+   "org_type": "Government",
+   "date": "2026-12-16",
+   "shocks": [
+    "El Niño / drought"
+   ],
+   "type": "Government action",
+   "scope": "Cambodia",
+   "stream": "government",
+   "category": "Royal Government of Cambodia",
+   "speaker": "",
+   "reported_by": "Agence Kampuchea Presse (AKP)",
+   "summary": "Banteay Meanchey's agriculture and water resources departments launched emergency pumping at three sites in Mongkol Borei district to save about 4,000 hectares of dry-season rice threatened by severe water shortages, and urged residents to conserve water for household and livestock needs.",
+   "url": "https://www.akp.gov.kh/post/detail/389760",
+   "headline": "Dry-season water stress has started: Banteay Meanchey pumps water to save 4,000 hectares of rice in mid-December.",
+   "key_findings": [
+    "About 4,000 hectares of dry-season rice in Banteay Neang, Ta Lom and Srah Reang communes of Mongkol Borei district were threatened by severe water shortages.",
+    "Provincial agriculture and water departments deployed large and medium pumps at three sites to divert canal water into paddies; technical teams are collecting field data province-wide to monitor drought."
+   ],
+   "cambodia_messages": [
+    "Water shortages are already hitting dry-season rice in the northwest before El Niño's expected February–April impact peak, putting farm incomes and household water at risk in border provinces that also absorbed returnees."
+   ],
+   "statements": [
+    {
+     "text": "About 4,000 hectares of dry-season rice in Banteay Neang, Ta Lom and Srah Reang communes of Mongkol Borei district were threatened by severe water shortages.",
+     "kind": "finding",
+     "theme": "Agriculture & fisheries"
+    },
+    {
+     "text": "Provincial agriculture and water departments deployed large and medium pumps at three sites to divert canal water into paddies; technical teams are collecting field data province-wide to monitor drought.",
+     "kind": "finding",
+     "theme": "Policy & response"
+    },
+    {
+     "text": "Water shortages are already hitting dry-season rice in the northwest before El Niño's expected February–April impact peak, putting farm incomes and household water at risk in border provinces that also absorbed returnees.",
+     "kind": "message",
+     "theme": "Households & livelihoods"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-18"
+  },
+  {
+   "id": "gov-phnom-penh-heatwave-warning-37-39c-2026-12-15",
+   "title": "Phnom Penh: up to 39°C in December, out-of-season heat",
+   "org": "Phnom Penh Department of Water Resources and Meteorology",
+   "org_type": "Government",
+   "date": "2026-12-16",
+   "shocks": [
+    "El Niño / drought"
+   ],
+   "type": "Government action",
+   "scope": "Cambodia",
+   "stream": "government",
+   "category": "Royal Government of Cambodia",
+   "speaker": "",
+   "reported_by": "Cambodge Mag",
+   "summary": "On 15 December the Phnom Penh Department of Water Resources and Meteorology warned of highs of 37–39°C from 16 to 24 December, seven to nine degrees above the December norm, advising people to avoid strenuous outdoor work and urging farmers to irrigate in the coolest hours.",
+   "url": "https://www.cambodgemag.com/en/post/phnom-penh-up-to-39-c-in-december-out-of-season-heat",
+   "headline": "Out-of-season heatwave: Phnom Penh forecasts 37–39°C until 24 December, 7–9°C above normal, as El Niño peaks.",
+   "key_findings": [
+    "Maximum temperatures of 37–39°C were forecast in Phnom Penh from 16 to 24 December, against a December normal maximum of about 30°C at Pochentong.",
+    "The notice warned of effects on crops, livestock and water use, urged farmers to irrigate during the coolest hours and asked local authorities to take preventive measures."
+   ],
+   "cambodia_messages": [
+    "Unusual heat at the start of the dry season raises water demand and heat-stress risk for outdoor workers, older people and children just as irrigated dry-season crops are being established."
+   ],
+   "statements": [
+    {
+     "text": "Maximum temperatures of 37–39°C were forecast in Phnom Penh from 16 to 24 December, against a December normal maximum of about 30°C at Pochentong.",
+     "kind": "finding",
+     "theme": "Climate & water"
+    },
+    {
+     "text": "The notice warned of effects on crops, livestock and water use, urged farmers to irrigate during the coolest hours and asked local authorities to take preventive measures.",
+     "kind": "finding",
+     "theme": "Policy & response"
+    },
+    {
+     "text": "Unusual heat at the start of the dry season raises water demand and heat-stress risk for outdoor workers, older people and children just as irrigated dry-season crops are being established.",
+     "kind": "message",
+     "theme": "Households & livelihoods"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-18"
+  },
+  {
+   "id": "cambodgemag-growth-forecasts-govt-vs-lenders-2026-12-16",
+   "title": "Cambodia: Hun Manet claims 4% growth, lenders remain more cautious",
+   "org": "Cambodge Mag",
+   "org_type": "Media",
+   "date": "2026-12-16",
+   "shocks": [
+    "Macro / fiscal",
+    "Thai border closure",
+    "Remittances & migration"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "media-local",
+   "category": "Media reports",
+   "summary": "Cambodge Mag compares the Prime Minister's 4% growth estimate for 2026 with lower projections from the ADB (3.9%), World Bank (3.5%) and IMF (3%), noting the World Bank links the slowdown to border disruption and falling tourism and remittances.",
+   "url": "https://www.cambodgemag.com/en/post/cambodia-hun-manet-claims-4-growth-lenders-remain-more-cautious",
+   "headline": "Government puts 2026 growth at 4%, above ADB (3.9%), World Bank (3.5%) and IMF (3%) estimates.",
+   "key_findings": [
+    "2026 growth estimates: government 4%, ADB 3.9%, World Bank 3.5%, IMF 3%; 2025 growth was about 5.3%.",
+    "For 2027 the government projects 4.8%, against 4.5% from the ADB (cut from 4.7%) and 4% from the World Bank and IMF.",
+    "The World Bank attributes part of the slowdown to Thai border disruption, falling tourism and remittances, with nearly one million migrant workers back from Thailand."
+   ],
+   "cambodia_messages": [
+    "The gap between official and lender forecasts signals downside risk for incomes in 2027, when El Niño crop losses may compound weak remittances for returnee households."
+   ],
+   "statements": [
+    {
+     "text": "2026 growth estimates: government 4%, ADB 3.9%, World Bank 3.5%, IMF 3%; 2025 growth was about 5.3%.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "For 2027 the government projects 4.8%, against 4.5% from the ADB (cut from 4.7%) and 4% from the World Bank and IMF.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "The World Bank attributes part of the slowdown to Thai border disruption, falling tourism and remittances, with nearly one million migrant workers back from Thailand.",
+     "kind": "finding",
+     "theme": "Households & livelihoods"
+    },
+    {
+     "text": "The gap between official and lender forecasts signals downside risk for incomes in 2027, when El Niño crop losses may compound weak remittances for returnee households.",
+     "kind": "message",
+     "theme": "Households & livelihoods"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-18"
+  },
+  {
+   "id": "kt-emergency-water-pumping-underway-to-rescue-parched-cambodian-rice-paddies",
+   "title": "Emergency water pumping underway to rescue parched Cambodian rice paddies",
+   "org": "Khmer Times",
+   "org_type": "Media",
+   "date": "2026-12-16",
+   "shocks": [
+    "El Niño / drought"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "media-local",
+   "category": "Media reports",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date approximate, estimated from the outlet's article sequence.",
+   "url": "https://www.khmertimeskh.com/502074032/emergency-water-pumping-underway-to-rescue-parched-cambodian-rice-paddies",
+   "headline": "Emergency water pumping underway to rescue parched Cambodian rice paddies",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: Emergency water pumping underway to rescue parched Cambodian rice paddies",
+     "kind": "finding",
+     "theme": "Agriculture & fisheries"
+    }
+   ],
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-18"
+  },
+  {
+   "id": "kt-phnom-penh-faces-heatwave-with-temperatures-up-to-39-c",
+   "title": "Phnom Penh faces heatwave with temperatures up to 39°C",
+   "org": "Khmer Times",
+   "org_type": "Media",
+   "date": "2026-12-16",
+   "shocks": [
+    "El Niño / drought"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "media-local",
+   "category": "Media reports",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date approximate, estimated from the outlet's article sequence.",
+   "url": "https://www.khmertimeskh.com/502074195/phnom-penh-faces-heatwave-with-temperatures-up-to-39c",
+   "headline": "Phnom Penh faces heatwave with temperatures up to 39°C",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: Phnom Penh faces heatwave with temperatures up to 39°C",
+     "kind": "finding",
+     "theme": "Climate & water"
+    }
+   ],
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-18"
+  },
+  {
    "id": "fao-asmc-el-nino-agricultural-clock-dec-2026",
    "title": "El Niño is already costing Southeast Asia's farmers millions – but there is still time to protect the next harvest, FAO warns",
    "org": "FAO (via Global Agriculture)",
@@ -340,6 +639,134 @@
    ],
    "origin": "Headline monitoring",
    "added_at": "2026-12-16"
+  },
+  {
+   "id": "xinhua-fuel-imports-jan-nov-3-59bn-2026-12-15",
+   "title": "Cambodia spends 3.59 bln USD on fuel imports in Jan.-Nov., up 61 pct",
+   "org": "Xinhua (via Nepal National)",
+   "org_type": "Media",
+   "date": "2026-12-15",
+   "shocks": [
+    "ME crisis / fuel & fertilizer",
+    "Prices & markets"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "media-global",
+   "category": "Media reports",
+   "summary": "Citing a Ministry of Commerce report, Xinhua says Cambodia's fuel import bill reached US$3.59 billion in January–November 2026, up 61% year on year, while retail petrol and diesel prices on 15 December were 4,000 and 4,550 riel per litre.",
+   "url": "http://www.nepalnational.com/news/279504818/cambodia-spends-359-bln-usd-on-fuel-imports-in-jan-nov-up-61-pct",
+   "headline": "Fuel import bill up 61% to US$3.59 billion in eleven months, even as pump prices fall back near pre-crisis levels.",
+   "key_findings": [
+    "Fuel imports cost US$3.59 billion in January–November 2026, up 61% from US$2.23 billion a year earlier.",
+    "Diesel imports were US$1.88 billion (+60%), gasoline nearly US$1.32 billion (+75%) and combustion gas US$393 million (+27%).",
+    "On 15 December regular gasoline retailed at 4,000 riel (US$0.98) and diesel at 4,550 riel (US$1.12) per litre."
+   ],
+   "cambodia_messages": [
+    "Lower pump prices ease transport and irrigation pumping costs for farmers entering the dry season, but the larger import bill strains the external balance and fiscal room for relief."
+   ],
+   "statements": [
+    {
+     "text": "Fuel imports cost US$3.59 billion in January–November 2026, up 61% from US$2.23 billion a year earlier.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "Diesel imports were US$1.88 billion (+60%), gasoline nearly US$1.32 billion (+75%) and combustion gas US$393 million (+27%).",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "On 15 December regular gasoline retailed at 4,000 riel (US$0.98) and diesel at 4,550 riel (US$1.12) per litre.",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    },
+    {
+     "text": "Lower pump prices ease transport and irrigation pumping costs for farmers entering the dry season, but the larger import bill strains the external balance and fiscal room for relief.",
+     "kind": "message",
+     "theme": "Energy, inputs & economy"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-18"
+  },
+  {
+   "id": "ukragroconsult-fertilizer-market-urea-dec15-2026",
+   "title": "Global fertilizer market faces weak demand and limited supply",
+   "org": "UkrAgroConsult",
+   "org_type": "Media",
+   "date": "2026-12-15",
+   "shocks": [
+    "ME crisis / fuel & fertilizer",
+    "Prices & markets"
+   ],
+   "type": "News",
+   "scope": "Global",
+   "stream": "media-global",
+   "category": "Media reports",
+   "summary": "Trade press reports that urea markets were subdued in mid-December, with Middle East urea at US$375–395/t FOB and Southeast Asian granular and prilled urea offered at US$395–400/t FOB, amid uncertainty over China's export quotas and Middle East logistics risks.",
+   "url": "https://ukragroconsult.com/en/news/global-fertilizer-market-faces-weak-demand-and-limited-supply/",
+   "headline": "Urea prices steady near US$375–400/t FOB in Asia, far below spring peaks, ahead of dry-season fertilizer buying.",
+   "key_findings": [
+    "Middle East urea was quoted at US$375–395/t FOB for December, with January offers at US$370–395/t.",
+    "Southeast Asian suppliers offered granular and prilled urea at US$395–400/t FOB; Chinese prilled urea was US$330–340/t but exports remain limited by quotas.",
+    "Sellers are cutting output and limiting spot sales while buyers delay purchases; Middle East logistics risks persist."
+   ],
+   "cambodia_messages": [
+    "Import urea prices well below spring highs should lower input costs for Cambodian dry-season farmers, although retail prices lag world prices and Hormuz risks remain."
+   ],
+   "statements": [
+    {
+     "text": "Middle East urea was quoted at US$375–395/t FOB for December, with January offers at US$370–395/t.",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    },
+    {
+     "text": "Southeast Asian suppliers offered granular and prilled urea at US$395–400/t FOB; Chinese prilled urea was US$330–340/t but exports remain limited by quotas.",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    },
+    {
+     "text": "Sellers are cutting output and limiting spot sales while buyers delay purchases; Middle East logistics risks persist.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "Import urea prices well below spring highs should lower input costs for Cambodian dry-season farmers, although retail prices lag world prices and Hormuz risks remain.",
+     "kind": "message",
+     "theme": "Agriculture & fisheries"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-18"
+  },
+  {
+   "id": "kt-unseasonably-warm-weather-continues-for-cambodia",
+   "title": "Unseasonably warm weather continues for Cambodia",
+   "org": "Khmer Times",
+   "org_type": "Media",
+   "date": "2026-12-15",
+   "shocks": [
+    "El Niño / drought"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "media-local",
+   "category": "Media reports",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date approximate, estimated from the outlet's article sequence.",
+   "url": "https://www.khmertimeskh.com/502073020/unseasonably-warm-weather-continues-for-cambodia/",
+   "headline": "Unseasonably warm weather continues for Cambodia",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: Unseasonably warm weather continues for Cambodia",
+     "kind": "finding",
+     "theme": "Climate & water"
+    }
+   ],
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-18"
   },
   {
    "id": "kt-uxo-contamination-prevents-return-of-displaced-families",
@@ -4624,6 +5051,34 @@
    ],
    "origin": "Web scan",
    "added_at": "2026-12-05"
+  },
+  {
+   "id": "ppp-reservoirs-nearly-full-as-authorities-prepare-to-counter-el-ni-o",
+   "title": "Reservoirs nearly full as authorities prepare to counter El Niño",
+   "org": "Phnom Penh Post",
+   "org_type": "Media",
+   "date": "2026-11-23",
+   "shocks": [
+    "El Niño / drought"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "media-local",
+   "category": "Media reports",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date matched to parallel coverage of the same event.",
+   "url": "https://phnompenhpost.com/national/reservoirs-nearly-full-as-authorities-prepare-to-counter-el-nino/",
+   "headline": "Reservoirs nearly full as authorities prepare to counter El Niño",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: Reservoirs nearly full as authorities prepare to counter El Niño",
+     "kind": "finding",
+     "theme": "Climate & water"
+    }
+   ],
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-18"
   },
   {
    "id": "kt-ministry-prepares-six-point-plan-to-tackle-el-nino-drought",
@@ -23171,6 +23626,35 @@
    ],
    "origin": "Headline monitoring",
    "added_at": "2026-12-17"
+  },
+  {
+   "id": "ppp-philippines-plan-economic-roadshow-in-phnom-penh-to-accelerate-bilateral-trade",
+   "title": "Philippines plan economic roadshow in Phnom Penh to accelerate bilateral trade",
+   "org": "Phnom Penh Post",
+   "org_type": "Media",
+   "date": "",
+   "shocks": [
+    "Prices & markets",
+    "US tariffs / trade"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "media-local",
+   "category": "Media reports",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Publication date not confirmed.",
+   "url": "https://phnompenhpost.com/business/philippines-plan-economic-roadshow-in-phnom-penh-to-accelerate-bilateral-trade/",
+   "headline": "Philippines plan economic roadshow in Phnom Penh to accelerate bilateral trade",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: Philippines plan economic roadshow in Phnom Penh to accelerate bilateral trade",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    }
+   ],
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-18"
   }
  ],
  "sources": [

@@ -1,7 +1,7 @@
 {
  "meta": {
-  "last_scan": "2026-12-17T23:41:31+00:00",
-  "scan_note": "6 new items added; 7 Khmer Times / Phnom Penh Post headlines",
+  "last_scan": "2026-12-18T23:41:29+00:00",
+  "scan_note": "4 new items added; 5 Khmer Times / Phnom Penh Post headlines",
   "schema": "v2"
  },
  "items": [
@@ -32,6 +32,62 @@
    ],
    "origin": "Headline monitoring",
    "added_at": "2026-12-18"
+  },
+  {
+   "id": "kt-cassava-prices-rebound-as-quality-issues-weigh-on-farmers",
+   "title": "Cassava prices rebound as quality issues weigh on farmers",
+   "org": "Khmer Times",
+   "org_type": "Media",
+   "date": "2026-12-18",
+   "shocks": [
+    "Prices & markets"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "media-local",
+   "category": "Media reports",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date approximate, estimated from the outlet's article sequence.",
+   "url": "https://www.khmertimeskh.com/502074876/cassava-prices-rebound-as-quality-issues-weigh-on-farmers",
+   "headline": "Cassava prices rebound as quality issues weigh on farmers",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: Cassava prices rebound as quality issues weigh on farmers",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    }
+   ],
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-19"
+  },
+  {
+   "id": "kt-northeast-monsoon-brings-cool-nights-and-foggy-mornings",
+   "title": "Northeast monsoon brings cool nights and foggy mornings",
+   "org": "Khmer Times",
+   "org_type": "Media",
+   "date": "2026-12-18",
+   "shocks": [
+    "El Niño / drought"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "media-local",
+   "category": "Media reports",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date approximate, estimated from the outlet's article sequence.",
+   "url": "https://www.khmertimeskh.com/502075084/northeast-monsoon-brings-cool-nights-and-foggy-mornings",
+   "headline": "Northeast monsoon brings cool nights and foggy mornings",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: Northeast monsoon brings cool nights and foggy mornings",
+     "kind": "finding",
+     "theme": "Climate & water"
+    }
+   ],
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-19"
   },
   {
    "id": "gov-dpm-sun-chanthol-trade-71bn-11-months-2026-12-17",
@@ -106,6 +162,51 @@
    ],
    "origin": "Headline monitoring",
    "added_at": "2026-12-18"
+  },
+  {
+   "id": "mowram-cool-fog-notice-dec21-feb5-2027",
+   "title": "Cambodia to Experience Cool Weather and Morning Fog from December 21 to February 5",
+   "org": "Ministry of Water Resources and Meteorology (MOWRAM)",
+   "org_type": "Government",
+   "date": "2026-12-17",
+   "shocks": [
+    "El Niño / drought"
+   ],
+   "type": "Outlook / forecast",
+   "scope": "Cambodia",
+   "stream": "government",
+   "category": "Royal Government of Cambodia",
+   "speaker": "",
+   "reported_by": "AKP",
+   "summary": "MOWRAM's seasonal weather notice expects a strong northeast monsoon to bring cooler nights and morning fog from 21 December 2026 to 5 February 2027, while average lowland and highland temperatures remain above multi-year averages.",
+   "url": "https://www.akp.gov.kh/post/detail/389947",
+   "headline": "Northeast monsoon brings cooler nights to early February, but average temperatures stay above multi-year norms.",
+   "key_findings": [
+    "Lowland provinces are forecast to average 22°C minimum and 34°C maximum from 21 December to 5 February, above multi-year averages.",
+    "Highland provinces such as Mondulkiri and Ratanakiri are forecast to average 20–31°C, also above multi-year averages; the notice does not mention rainfall."
+   ],
+   "cambodia_messages": [
+    "The cooler spell is only a short relief: above-normal temperatures and no rain in the forecast keep evaporation and water demand high ahead of the hottest months."
+   ],
+   "statements": [
+    {
+     "text": "Lowland provinces are forecast to average 22°C minimum and 34°C maximum from 21 December to 5 February, above multi-year averages.",
+     "kind": "finding",
+     "theme": "Climate & water"
+    },
+    {
+     "text": "Highland provinces such as Mondulkiri and Ratanakiri are forecast to average 20–31°C, also above multi-year averages; the notice does not mention rainfall.",
+     "kind": "finding",
+     "theme": "Climate & water"
+    },
+    {
+     "text": "The cooler spell is only a short relief: above-normal temperatures and no rain in the forecast keep evaporation and water demand high ahead of the hottest months.",
+     "kind": "message",
+     "theme": "Climate & water"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-19"
   },
   {
    "id": "gov-pm-cambodia-outlook-conference-growth-4pct-2026-12-16",
@@ -509,6 +610,101 @@
    "added_at": "2026-12-18"
   },
   {
+   "id": "mowram-heatwave-warning-dec-2026",
+   "title": "Cambodia Warns of More Frequent Heatwaves Through May 2027",
+   "org": "Ministry of Water Resources and Meteorology (MOWRAM)",
+   "org_type": "Government",
+   "date": "2026-12-16",
+   "shocks": [
+    "El Niño / drought"
+   ],
+   "type": "High-level remark",
+   "scope": "Cambodia",
+   "stream": "government",
+   "category": "Royal Government of Cambodia",
+   "speaker": "Chan Yutha, Secretary of State and spokesman, Ministry of Water Resources and Meteorology",
+   "reported_by": "Cambodianess",
+   "summary": "MOWRAM spokesman Chan Yutha warned that heatwaves will become more frequent from January to April–May 2027 and that this El Niño could bring heat more intense than 2015–16; provincial departments issued heat alerts running to 24 December.",
+   "url": "https://cambodianess.com/article/cambodia-warns-of-more-frequent-heatwaves-through-may-2027",
+   "headline": "MOWRAM expects more frequent, more intense heatwaves through the 2027 dry season, possibly exceeding 2015–16 extremes.",
+   "key_findings": [
+    "Heat alerts issued on 15 December cover rising temperatures through 24 December, with Phnom Penh forecast to reach 37–39°C around midday.",
+    "MOWRAM expects heatwaves to become more frequent from January through April or May 2027, and said the current El Niño could bring hotter conditions than 2015–16, when temperatures exceeded 41°C.",
+    "The ministry advised farmers to water crops early morning or evening and mulch soil, and livestock keepers to provide shade and clean water and avoid transport in extreme heat."
+   ],
+   "cambodia_messages": [
+    "An early and prolonged heat season adds water stress to dry-season rice, vegetables and livestock, and raises health risks for outdoor workers, children and older people in poor households."
+   ],
+   "statements": [
+    {
+     "text": "Heat alerts issued on 15 December cover rising temperatures through 24 December, with Phnom Penh forecast to reach 37–39°C around midday.",
+     "kind": "finding",
+     "theme": "Climate & water"
+    },
+    {
+     "text": "MOWRAM expects heatwaves to become more frequent from January through April or May 2027, and said the current El Niño could bring hotter conditions than 2015–16, when temperatures exceeded 41°C.",
+     "kind": "finding",
+     "theme": "Climate & water"
+    },
+    {
+     "text": "The ministry advised farmers to water crops early morning or evening and mulch soil, and livestock keepers to provide shade and clean water and avoid transport in extreme heat.",
+     "kind": "finding",
+     "theme": "Policy & response"
+    },
+    {
+     "text": "An early and prolonged heat season adds water stress to dry-season rice, vegetables and livestock, and raises health risks for outdoor workers, children and older people in poor households.",
+     "kind": "message",
+     "theme": "Households & livelihoods"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-19"
+  },
+  {
+   "id": "nation-brent-four-month-low-dec15-2026",
+   "title": "Brent and US crude fall 1.9% to four-month lows on Dec 15",
+   "org": "The Nation (Thailand), citing Reuters",
+   "org_type": "Media",
+   "date": "2026-12-16",
+   "shocks": [
+    "ME crisis / fuel & fertilizer",
+    "Prices & markets"
+   ],
+   "type": "News",
+   "scope": "Global",
+   "stream": "media-global",
+   "category": "Media reports",
+   "summary": "Oil prices fell to their lowest close since early August as growth and demand worries and an expected 2027 supply surplus outweighed continued attacks on tankers in the Gulf.",
+   "url": "https://www.nationthailand.com/news/world/40074689",
+   "headline": "Brent fell to $83 a barrel, a four-month low, despite continuing tanker attacks in the Gulf.",
+   "key_findings": [
+    "Brent settled at US$83.17 a barrel on 15 December, down 1.9% and the lowest close since 6 August; WTI closed at US$76.08.",
+    "Analysts cited slowing growth, weaker demand and 2027 production growth outpacing consumption, even as a drone struck a tanker near Iraq's Basra port and a projectile hit an LNG tanker leaving Hormuz."
+   ],
+   "cambodia_messages": [
+    "Lower crude prices should feed into Cambodia's next retail fuel price announcements, easing transport and pumping costs, but Gulf shipping attacks keep the risk of renewed spikes alive."
+   ],
+   "statements": [
+    {
+     "text": "Brent settled at US$83.17 a barrel on 15 December, down 1.9% and the lowest close since 6 August; WTI closed at US$76.08.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "Analysts cited slowing growth, weaker demand and 2027 production growth outpacing consumption, even as a drone struck a tanker near Iraq's Basra port and a projectile hit an LNG tanker leaving Hormuz.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "Lower crude prices should feed into Cambodia's next retail fuel price announcements, easing transport and pumping costs, but Gulf shipping attacks keep the risk of renewed spikes alive.",
+     "kind": "message",
+     "theme": "Energy, inputs & economy"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-19"
+  },
+  {
    "id": "fao-asmc-el-nino-agricultural-clock-dec-2026",
    "title": "El Niño is already costing Southeast Asia's farmers millions – but there is still time to protect the next harvest, FAO warns",
    "org": "FAO (via Global Agriculture)",
@@ -767,6 +963,55 @@
    ],
    "origin": "Headline monitoring",
    "added_at": "2026-12-18"
+  },
+  {
+   "id": "platts-cambodia-milled-rice-exports-jan-oct-2026",
+   "title": "Cambodia's January-October milled rice exports surpass 1 million mt on strong Philippine demand",
+   "org": "S&P Global (Platts)",
+   "org_type": "Media",
+   "date": "2026-12-15",
+   "shocks": [
+    "Prices & markets"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "media-global",
+   "category": "Media reports",
+   "summary": "Platts reports record Cambodian milled rice exports of 1.08 million mt in January–October 2026, led by the Philippines, while USDA cut its forecast of total 2026/27 Cambodian rice exports on weaker paddy trade with Viet Nam.",
+   "url": "https://www.spglobal.com/energy/en/news-research/latest-news/agriculture/121526-cambodias-january-october-milled-rice-exports-surpass-1-million-mt-on-strong-philippine-demand",
+   "headline": "Record milled rice exports, but USDA cuts Cambodia's total rice export outlook to 3.2 million mt and sees output falling.",
+   "key_findings": [
+    "Milled rice exports reached 1.08 million mt in January–October 2026, above the 2025 full-year record of 940,321 mt; the Philippines took 219,881 mt, up from 3,510 mt in 2025.",
+    "USDA lowered its forecast of Cambodia's total rice exports for 2026/27 to 3.2 million mt from 3.6 million mt, reflecting weaker paddy trade with Viet Nam, and sees milled production down 1.2% to 8 million mt.",
+    "Platts assessed Thai 5% white rice at $529/mt FOB on 15 December, against $450 for Viet Nam and $410 for India."
+   ],
+   "cambodia_messages": [
+    "Strong regional demand keeps farm-gate paddy prices supported, but a smaller harvest and firm export pull could tighten domestic rice supply if El Niño cuts the 2027 crops."
+   ],
+   "statements": [
+    {
+     "text": "Milled rice exports reached 1.08 million mt in January–October 2026, above the 2025 full-year record of 940,321 mt; the Philippines took 219,881 mt, up from 3,510 mt in 2025.",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    },
+    {
+     "text": "USDA lowered its forecast of Cambodia's total rice exports for 2026/27 to 3.2 million mt from 3.6 million mt, reflecting weaker paddy trade with Viet Nam, and sees milled production down 1.2% to 8 million mt.",
+     "kind": "finding",
+     "theme": "Agriculture & fisheries"
+    },
+    {
+     "text": "Platts assessed Thai 5% white rice at $529/mt FOB on 15 December, against $450 for Viet Nam and $410 for India.",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    },
+    {
+     "text": "Strong regional demand keeps farm-gate paddy prices supported, but a smaller harvest and firm export pull could tighten domestic rice supply if El Niño cuts the 2027 crops.",
+     "kind": "message",
+     "theme": "Food prices & markets"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-19"
   },
   {
    "id": "kt-uxo-contamination-prevents-return-of-displaced-families",
@@ -20591,6 +20836,34 @@
    ]
   },
   {
+   "id": "kt-oil-shock-not-temporary-eria-study-warns-cambodia-others",
+   "title": "Oil shock not temporary, ERIA study warns Cambodia, others",
+   "org": "Khmer Times",
+   "org_type": "Media",
+   "date": "2026-04-10",
+   "shocks": [
+    "ME crisis / fuel & fertilizer"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "media-local",
+   "category": "Media reports",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date approximate, estimated from the outlet's article sequence.",
+   "url": "https://www.khmertimeskh.com/501885212/oil-shock-not-temporary-eria-study-warns-cambodia-others/",
+   "headline": "Oil shock not temporary, ERIA study warns Cambodia, others",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: Oil shock not temporary, ERIA study warns Cambodia, others",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    }
+   ],
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-19"
+  },
+  {
    "id": "unrc-undp-oped-crisis-to-resilient-growth-apr-2026",
    "title": "From Crisis Response to Resilient Growth (joint op-ed, UN Resident Coordinator and UNDP Resident Representative)",
    "org": "UN Resident Coordinator Office / UNDP Cambodia",
@@ -22184,6 +22457,34 @@
    ]
   },
   {
+   "id": "kt-nbc-projects-5-growth-2-3-inflation-in-2026",
+   "title": "NBC projects 5% growth, 2.3% inflation in 2026 despite mounting pressures (VIDEO)",
+   "org": "Khmer Times",
+   "org_type": "Media",
+   "date": "2026-02-09",
+   "shocks": [
+    "Macro / fiscal"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "media-local",
+   "category": "Media reports",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date approximate, estimated from the outlet's article sequence.",
+   "url": "https://www.khmertimeskh.com/501833460/nbc-projects-5-growth-2-3-inflation-in-2026-despite-mounting-pressures/",
+   "headline": "NBC projects 5% growth, 2.3% inflation in 2026 despite mounting pressures (VIDEO)",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: NBC projects 5% growth, 2.3% inflation in 2026 despite mounting pressures (VIDEO)",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    }
+   ],
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-19"
+  },
+  {
    "id": "kt-cambodia-s-economy-faces-multiple-challenges-amid-border-tar",
    "title": "Cambodia’s economy faces multiple challenges amid border, tariff woes",
    "org": "Khmer Times",
@@ -22472,6 +22773,34 @@
     }
    ],
    "stream": "analysis"
+  },
+  {
+   "id": "kt-washington-pledges-35m-for-humanitarian-aid-uxo-clearance",
+   "title": "Washington pledges $35m for humanitarian aid, UXO clearance and fighting transnational crime",
+   "org": "Khmer Times",
+   "org_type": "Media",
+   "date": "2026-01-30",
+   "shocks": [
+    "Thai border closure"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "media-local",
+   "category": "Media reports",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date approximate, estimated from the outlet's article sequence.",
+   "url": "https://www.khmertimeskh.com/501824850/washington-pledges-35m-for-humanitarian-aid-uxo-clearance-and-fighting-transnational-crime/",
+   "headline": "Washington pledges $35m for humanitarian aid, UXO clearance and fighting transnational crime",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: Washington pledges $35m for humanitarian aid, UXO clearance and fighting transnational crime",
+     "kind": "finding",
+     "theme": "Policy & response"
+    }
+   ],
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-19"
   },
   {
    "id": "kt-cambodia-faces-slow-growth-but-core-economic-strength-persists",

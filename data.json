@@ -1,10 +1,38 @@
 {
  "meta": {
-  "last_scan": "2026-12-18T23:41:29+00:00",
-  "scan_note": "4 new items added; 5 Khmer Times / Phnom Penh Post headlines",
+  "last_scan": "2026-12-19T23:41:45+00:00",
+  "scan_note": "4 new items added; 2 Khmer Times / Phnom Penh Post headlines",
   "schema": "v2"
  },
  "items": [
+  {
+   "id": "kt-dry-warm-weekend-forecast-for-cambodia",
+   "title": "Dry, warm weekend forecast for Cambodia",
+   "org": "Khmer Times",
+   "org_type": "Media",
+   "date": "2026-12-19",
+   "shocks": [
+    "El Niño / drought"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "media-local",
+   "category": "Media reports",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date approximate, estimated from the outlet's article sequence.",
+   "url": "https://www.khmertimeskh.com/502075594/dry-warm-weekend-forecast-for-cambodia",
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-20",
+   "headline": "Dry, warm weekend forecast for Cambodia",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: Dry, warm weekend forecast for Cambodia",
+     "kind": "finding",
+     "theme": "Climate & water"
+    }
+   ]
+  },
   {
    "id": "kt-fao-warns-of-2027-rainfall-deficit-as-el-nino-weakens",
    "title": "FAO warns of 2027 rainfall deficit as El Nino weakens",
@@ -88,6 +116,93 @@
    ],
    "origin": "Headline monitoring",
    "added_at": "2026-12-19"
+  },
+  {
+   "id": "akp-year-of-made-in-cambodia-2026-12-18",
+   "title": "A Year of “Made in Cambodia”",
+   "org": "Royal Government of Cambodia",
+   "org_type": "Government",
+   "date": "2026-12-18",
+   "shocks": [
+    "Thai border closure",
+    "Prices & markets",
+    "Macro / fiscal"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "government",
+   "category": "Royal Government of Cambodia",
+   "summary": "The state news agency AKP reviews 2026 as a year of import substitution after the Thai border conflict: Thai consumer-goods imports fell sharply, rice exports hit a record and the PM set an 80% local-product target.",
+   "url": "https://www.akp.gov.kh/post/detail/390016",
+   "origin": "Web scan",
+   "added_at": "2026-12-20",
+   "speaker": "",
+   "reported_by": "Agence Kampuchea Presse (AKP)",
+   "headline": "Government touts import substitution after Thai closure: Thai goods imports down ~60%, record 1.2 million tonnes rice exported.",
+   "key_findings": [
+    "Cambodia exported about 1.2 million tonnes of milled rice worth nearly $700 million in January–November 2026, a record.",
+    "A customs official said imports of Thai consumer goods had fallen about 60% by February 2026 after the border conflict, with imports of fuel, fruit and vegetables from Thailand falling to zero.",
+    "Total trade reached $69.54 billion in January–November, up 20.3%, with exports up 20.6% to $32.94 billion.",
+    "PM Hun Manet wants Cambodian-made products to make up 80% of supermarket goods within a decade and called for more agro-processing."
+   ],
+   "cambodia_messages": [
+    "The government is using the border closure to push domestic production and new export routes, but replacing Thai food and fuel supplies adds pressure on local supply chains and prices for consumers."
+   ],
+   "statements": [
+    {
+     "text": "Cambodia exported about 1.2 million tonnes of milled rice worth nearly $700 million in January–November 2026, a record.",
+     "kind": "finding",
+     "theme": "Agriculture & fisheries"
+    },
+    {
+     "text": "A customs official said imports of Thai consumer goods had fallen about 60% by February 2026 after the border conflict, with imports of fuel, fruit and vegetables from Thailand falling to zero.",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    },
+    {
+     "text": "Total trade reached $69.54 billion in January–November, up 20.3%, with exports up 20.6% to $32.94 billion.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "PM Hun Manet wants Cambodian-made products to make up 80% of supermarket goods within a decade and called for more agro-processing.",
+     "kind": "finding",
+     "theme": "Policy & response"
+    },
+    {
+     "text": "The government is using the border closure to push domestic production and new export routes, but replacing Thai food and fuel supplies adds pressure on local supply chains and prices for consumers.",
+     "kind": "message",
+     "theme": "Food prices & markets"
+    }
+   ]
+  },
+  {
+   "id": "kt-key-agricultural-exports-post-strong-growth-in-jan-nov",
+   "title": "Key agricultural exports post strong growth in Jan-Nov",
+   "org": "Khmer Times",
+   "org_type": "Media",
+   "date": "2026-12-18",
+   "shocks": [
+    "Prices & markets"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "media-local",
+   "category": "Media reports",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date approximate, estimated from the outlet's article sequence.",
+   "url": "https://www.khmertimeskh.com/502074884/key-agricultural-exports-post-strong-growth-in-jan-nov",
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-20",
+   "headline": "Key agricultural exports post strong growth in Jan-Nov",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: Key agricultural exports post strong growth in Jan-Nov",
+     "kind": "finding",
+     "theme": "Agriculture & fisheries"
+    }
+   ]
   },
   {
    "id": "gov-dpm-sun-chanthol-trade-71bn-11-months-2026-12-17",
@@ -207,6 +322,107 @@
    ],
    "origin": "Web scan",
    "added_at": "2026-12-19"
+  },
+  {
+   "id": "nation-brent-rises-362-tanker-attacks-2026-12-17",
+   "title": "Brent crude rises 3.62% on Dec 16 after Gulf tanker attacks",
+   "org": "The Nation (Thailand)",
+   "org_type": "Media",
+   "date": "2026-12-17",
+   "shocks": [
+    "ME crisis / fuel & fertilizer",
+    "Prices & markets"
+   ],
+   "type": "News",
+   "scope": "Global",
+   "stream": "media-global",
+   "category": "Media reports",
+   "summary": "The Nation reports oil rebounded from four-month lows on 16 December as fresh attacks on tankers in the Gulf and an unexpected US stock draw lifted Brent to $86.18, though a 2027 surplus outlook limited gains.",
+   "url": "https://www.nationthailand.com/news/world/40074723",
+   "origin": "Web scan",
+   "added_at": "2026-12-20",
+   "headline": "Gulf tanker attacks lift Brent 3.6% to $86; oil-price relief for Cambodian fuel users remains fragile.",
+   "key_findings": [
+    "Brent crude rose 3.62% to $86.18 a barrel on 16 December, its strongest daily gain since 5 November, after tanker attacks near Basra, off Saudi Arabia and in the Strait of Hormuz.",
+    "US commercial crude stocks unexpectedly fell 2.1 million barrels, ending five weeks of builds; WTI rose 2.97% to $78.34.",
+    "The IEA still sees global supply exceeding demand by 2.5 million barrels a day in 2027, down from a 3.8 million surplus forecast earlier, which capped gains."
+   ],
+   "cambodia_messages": [
+    "Renewed Gulf tanker attacks show oil prices remain volatile despite four-month lows, so Cambodia's fuel-price relief for transport, irrigation pumping and farm inputs is not yet secure."
+   ],
+   "statements": [
+    {
+     "text": "Brent crude rose 3.62% to $86.18 a barrel on 16 December, its strongest daily gain since 5 November, after tanker attacks near Basra, off Saudi Arabia and in the Strait of Hormuz.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "US commercial crude stocks unexpectedly fell 2.1 million barrels, ending five weeks of builds; WTI rose 2.97% to $78.34.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "The IEA still sees global supply exceeding demand by 2.5 million barrels a day in 2027, down from a 3.8 million surplus forecast earlier, which capped gains.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "Renewed Gulf tanker attacks show oil prices remain volatile despite four-month lows, so Cambodia's fuel-price relief for transport, irrigation pumping and farm inputs is not yet secure.",
+     "kind": "message",
+     "theme": "Energy, inputs & economy"
+    }
+   ]
+  },
+  {
+   "id": "cmb-rice-prices-ease-weather-cost-pressures-2026-12-17",
+   "title": "Rice Prices Ease Slightly as Weather and Cost Pressures Build",
+   "org": "CMB News (Commodity Board)",
+   "org_type": "Media",
+   "date": "2026-12-17",
+   "shocks": [
+    "Prices & markets",
+    "El Niño / drought",
+    "ME crisis / fuel & fertilizer"
+   ],
+   "type": "News",
+   "scope": "Regional",
+   "stream": "media-global",
+   "category": "Media reports",
+   "summary": "CMB News reports Vietnamese and Indian rice export quotes edged lower in mid-December, but rising input costs and El Niño-linked weather risks keep the outlook finely balanced, with Cambodia's export prospects trimmed.",
+   "url": "https://commodity-board.com/rice-prices-ease-slightly-as-weather-and-cost-pressures-build",
+   "origin": "Web scan",
+   "added_at": "2026-12-20",
+   "headline": "Asian rice quotes ease slightly, but input costs and El Niño keep risks high; Cambodia's 2026/27 export outlook trimmed.",
+   "key_findings": [
+    "Vietnam 5% long white rice eased to EUR 0.33/kg FOB from EUR 0.34/kg, with Jasmine at EUR 0.35/kg, as Asian export quotes softened in mid-December.",
+    "Higher seed and fertilizer costs are squeezing farm margins while a strong El Niño brings above-normal temperatures and drought risks across Asian producers.",
+    "Recent assessments trimmed 2026/27 export prospects for Vietnam and Cambodia; output in Vietnam, Bangladesh and Indonesia is forecast slightly lower year on year."
+   ],
+   "cambodia_messages": [
+    "Regional rice prices are softening only slightly from near two-year highs, while rising input costs and El Niño risks keep the medium-term outlook for Cambodian producers and consumers uncertain."
+   ],
+   "statements": [
+    {
+     "text": "Vietnam 5% long white rice eased to EUR 0.33/kg FOB from EUR 0.34/kg, with Jasmine at EUR 0.35/kg, as Asian export quotes softened in mid-December.",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    },
+    {
+     "text": "Higher seed and fertilizer costs are squeezing farm margins while a strong El Niño brings above-normal temperatures and drought risks across Asian producers.",
+     "kind": "finding",
+     "theme": "Agriculture & fisheries"
+    },
+    {
+     "text": "Recent assessments trimmed 2026/27 export prospects for Vietnam and Cambodia; output in Vietnam, Bangladesh and Indonesia is forecast slightly lower year on year.",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    },
+    {
+     "text": "Regional rice prices are softening only slightly from near two-year highs, while rising input costs and El Niño risks keep the medium-term outlook for Cambodian producers and consumers uncertain.",
+     "kind": "message",
+     "theme": "Food prices & markets"
+    }
+   ]
   },
   {
    "id": "gov-pm-cambodia-outlook-conference-growth-4pct-2026-12-16",
@@ -703,6 +919,62 @@
    ],
    "origin": "Web scan",
    "added_at": "2026-12-19"
+  },
+  {
+   "id": "cambodianess-mistrust-border-limbo-2026-12-16",
+   "title": "Mistrust and Tensions Keep Cambodia-Thailand Ties in Limbo",
+   "org": "Cambodianess",
+   "org_type": "Media",
+   "date": "2026-12-16",
+   "shocks": [
+    "Thai border closure",
+    "Remittances & migration"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "media-local",
+   "category": "Media reports",
+   "summary": "Cambodianess reports that nearly a year after the second ceasefire the Thai border remains shut with no reopening on the agenda, bilateral trade down by a quarter, and more than 20,000 Cambodians still unable to return home.",
+   "url": "https://cambodianess.com/article/mistrust-and-tensions-keep-cambodia-thailand-ties-in-limbo",
+   "origin": "Web scan",
+   "added_at": "2026-12-20",
+   "headline": "Thai border stays shut with no reopening planned; bilateral trade down 26% and 20,000+ Cambodians still displaced.",
+   "key_findings": [
+    "Cambodia–Thailand two-way trade fell 26.1% year on year to $2.52 billion in January–November 2026, per the General Department of Customs and Excise.",
+    "Imports from Thailand dropped 31.4% to $1.87 billion and exports to Thailand fell 4.6% to $648 million, narrowing Cambodia's deficit with Thailand to $1.2 billion from $2.05 billion.",
+    "Thai PM Anutin said on 12 December that reopening border checkpoints was not on the agenda; analysts describe a 'cold peace' and see normal ties in 2027 as very unlikely.",
+    "More than 20,000 Cambodian civilians still cannot safely return home in border areas."
+   ],
+   "cambodia_messages": [
+    "With no reopening in sight, border households, farmers and traders who relied on cross-border commerce and Thai jobs face a prolonged income shock into 2027 and need targeted economic support."
+   ],
+   "statements": [
+    {
+     "text": "Cambodia–Thailand two-way trade fell 26.1% year on year to $2.52 billion in January–November 2026, per the General Department of Customs and Excise.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "Imports from Thailand dropped 31.4% to $1.87 billion and exports to Thailand fell 4.6% to $648 million, narrowing Cambodia's deficit with Thailand to $1.2 billion from $2.05 billion.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "Thai PM Anutin said on 12 December that reopening border checkpoints was not on the agenda; analysts describe a 'cold peace' and see normal ties in 2027 as very unlikely.",
+     "kind": "finding",
+     "theme": "Policy & response"
+    },
+    {
+     "text": "More than 20,000 Cambodian civilians still cannot safely return home in border areas.",
+     "kind": "finding",
+     "theme": "Households & livelihoods"
+    },
+    {
+     "text": "With no reopening in sight, border households, farmers and traders who relied on cross-border commerce and Thai jobs face a prolonged income shock into 2027 and need targeted economic support.",
+     "kind": "message",
+     "theme": "Households & livelihoods"
+    }
+   ]
   },
   {
    "id": "fao-asmc-el-nino-agricultural-clock-dec-2026",

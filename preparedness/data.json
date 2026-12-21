@@ -1,8 +1,8 @@
 {
  "meta": {
-  "as_of": "2026-12-14",
-  "last_update": "2026-12-14T08:20:21Z",
-  "update_note": "1 new action added (MoE wildfire prevention); MoE seven-measure guidelines entry updated from full article; global and regional outlook refreshed",
+  "as_of": "2026-12-21",
+  "last_update": "2026-12-21T08:20:10Z",
+  "update_note": "3 new actions added (MOWRAM heat alerts, FAO–ASMC study, Banteay Meanchey emergency pumping); ARDB credit entry updated; national outlook refreshed",
   "next_update": "weekly (Mondays)"
  },
  "outlook": [
@@ -14,21 +14,21 @@
   },
   {
    "label": "Regional outlook",
-   "text": "ASEAN Specialised Meteorological Centre (2 Dec): high chance of above-normal temperatures across Southeast Asia for December 2026–February 2027, a slight increase in the chance of below-normal rainfall over southeastern mainland Southeast Asia, and strong El Niño conditions persisting until February–March 2027.",
+   "text": "ASEAN Specialised Meteorological Centre (2 Dec): high chance of above-normal temperatures across Southeast Asia for December 2026–February 2027, a slight increase in the chance of below-normal rainfall over southeastern mainland Southeast Asia, and strong El Niño conditions persisting until February–March 2027. A joint FAO–ASMC study (December) finds mainland Southeast Asia's largest rainfall deficits tend to come as El Niño weakens.",
    "source": "ASMC",
    "url": "https://asmc.asean.org/asmc-seasonal-outlook/"
   },
   {
    "label": "National",
-   "text": "MOWRAM (23 Nov): El Niño may persist to February 2027, with temperatures possibly 1.5–3°C higher in February–April; about 4.7 billion m³ of water is stored in 1,659 reservoirs. NCDM: drought affected 302,121 ha of rice between January and September 2026.",
+   "text": "MOWRAM (16 Dec): heatwaves expected to become more frequent from January to April–May 2027 and possibly hotter than 2015–16; heat warnings issued for 15–24 December with Phnom Penh at 37–39°C. MOWRAM (23 Nov): about 4.7 billion m³ stored in 1,659 reservoirs. NCDM: drought affected 302,121 ha of rice between January and September 2026.",
    "source": "MOWRAM via Cambodianess",
-   "url": "https://cambodianess.com/article/cambodia-holds-47-billion-cubic-meters-of-water-as-el-nino-threatens-2027-dry-season"
+   "url": "https://cambodianess.com/article/cambodia-warns-of-more-frequent-heatwaves-through-may-2027"
   }
  ],
  "observations": [
   {
    "title": "Water comes first",
-   "text": "Most government actions so far focus on storing and rationing water. MOWRAM, MRD, MISTI and the Prime Minister all put household drinking water ahead of dry-season rice; MOWRAM reports about 4.7 billion m³ in storage and more than 400 mobile pumps positioned. The Ministry of Environment has extended measures to forest-fire prevention and wetland and wildlife protection."
+   "text": "Most government actions so far focus on storing and rationing water. MOWRAM, MRD, MISTI and the Prime Minister all put household drinking water ahead of dry-season rice; MOWRAM reports about 4.7 billion m³ in storage and more than 400 mobile pumps positioned, and provinces such as Banteay Meanchey have started emergency pumping. The Ministry of Environment has extended measures to forest-fire prevention and wetland and wildlife protection."
   },
   {
    "title": "Funding not yet quantified",
@@ -41,6 +41,10 @@
   {
    "title": "Irrigation coverage",
    "text": "Dry-season irrigation covers about 600,000 ha, roughly 20% of the rice crop (CAPRED, Sept 2026). This limits how many farmers water-storage measures can protect."
+  },
+  {
+   "title": "Heat and the 2027 wet season",
+   "text": "MOWRAM has started issuing heat warnings and expects more frequent heatwaves until April–May 2027. FAO–ASMC research suggests the largest rainfall deficits may come as El Niño fades, which puts the 2027 wet-season planting at risk as well as the current dry season; most announced measures so far target the dry season."
   }
  ],
  "themes": [
@@ -201,6 +205,11 @@
    "key": "china",
    "name": "Government of China",
    "group": "dp"
+  },
+  {
+   "key": "bmc",
+   "name": "Banteay Meanchey Provincial Administration",
+   "group": "sub"
   }
  ],
  "actions": [
@@ -602,16 +611,16 @@
    ],
    "date": "2026-09-12",
    "title": "US$200 million credit for rice mills to buy paddy",
-   "text": "Up to US$200 million in working-capital loans for millers in Battambang, Pursat and Banteay Meanchey, to stabilise farm-gate paddy prices at harvest.",
+   "text": "Up to US$200 million in working-capital loans for millers in Battambang, Pursat and Banteay Meanchey, to stabilise farm-gate paddy prices at harvest. By the end of November 2026, ARDB reported disbursing about US$215 million in working and investment credit to rice millers to buy, store and dry paddy.",
    "themes": [
     "sp",
     "agri"
    ],
-   "status": "Available",
+   "status": "Disbursing",
    "headline_only": false,
    "flood_related": false,
-   "source": "Cambodianess",
-   "url": "https://cambodianess.com/article/cambodia-sets-200-million-credit-package-to-help-rice-mills-buy-and-store-paddy"
+   "source": "Construction & Property",
+   "url": "https://construction-property.com/ardb-disburses-roughly-215-million-to-support-cambodias-rice-value-chain/"
   },
   {
    "id": "a022",
@@ -940,6 +949,64 @@
    "flood_related": false,
    "source": "Cambodianess",
    "url": "https://cambodianess.com/article/cambodia-strengthens-wildfire-prevention-measures-as-el-nino-threatens"
+  },
+  {
+   "id": "a039",
+   "label": "Heat alerts",
+   "actors": [
+    "mowram"
+   ],
+   "date": "2026-12-16",
+   "title": "Heat warnings and farm advice as heatwaves expected through May 2027",
+   "text": "MOWRAM warned that heatwaves will become more frequent from January to April–May 2027, possibly hotter than in 2015–16. Phnom Penh and provincial water resources departments issued heat warnings on 15 December running to 24 December, advising people to avoid outdoor work from 11:00 to 15:00, farmers to water crops early or late and mulch soil, and livestock keepers to provide water and shade.",
+   "themes": [
+    "health",
+    "agri",
+    "water"
+   ],
+   "status": "In effect",
+   "headline_only": false,
+   "flood_related": false,
+   "source": "Cambodianess",
+   "url": "https://cambodianess.com/article/cambodia-warns-of-more-frequent-heatwaves-through-may-2027"
+  },
+  {
+   "id": "a040",
+   "label": "Impact analysis",
+   "actors": [
+    "fao"
+   ],
+   "date": "2026-12-18",
+   "title": "FAO–ASMC study: rainfall deficits may deepen as El Niño weakens",
+   "text": "FAO and the ASEAN Specialised Meteorological Centre published research based on more than four decades of data finding that rainfall shortages in Cambodia, Thailand, Laos and much of Viet Nam can worsen during El Niño's weakening phase. It calls on governments to improve drought forecasting, assess local agricultural risks and arrange financing in advance, citing returns of up to US$18 per dollar for early action.",
+   "themes": [
+    "analysis",
+    "agri"
+   ],
+   "status": "Published",
+   "headline_only": false,
+   "flood_related": false,
+   "source": "Cambodianess",
+   "url": "https://cambodianess.com/article/farmers-face-drought-risks-as-el-nino-weakens"
+  },
+  {
+   "id": "a041",
+   "label": "Emergency pumping",
+   "actors": [
+    "bmc"
+   ],
+   "date": "2026-12-16",
+   "title": "Emergency pumping to save dry-season rice in Banteay Meanchey",
+   "text": "Provincial agriculture and water resources departments in Banteay Meanchey began emergency pumping at three sites in Mongkol Borei district to protect about 4,000 hectares of dry-season rice threatened by water shortages, and urged residents to save water for household and livestock use.",
+   "themes": [
+    "water",
+    "agri"
+   ],
+   "status": "Ongoing",
+   "headline_only": true,
+   "flood_related": false,
+   "source": "AKP (via WFP repository summary)",
+   "url": "https://www.akp.gov.kh/post/detail/389760"
   }
  ],
  "coordination": [

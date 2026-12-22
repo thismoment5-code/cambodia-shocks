@@ -1,10 +1,212 @@
 {
  "meta": {
-  "last_scan": "2026-12-20T23:41:02+00:00",
-  "scan_note": "7 new items added; 2 Khmer Times / Phnom Penh Post headlines",
+  "last_scan": "2026-12-21T23:42:14+00:00",
+  "scan_note": "8 new items added; 2 Khmer Times / Phnom Penh Post headlines",
   "schema": "v2"
  },
  "items": [
+  {
+   "id": "mekongmemo-cambodia-20261221",
+   "title": "Cambodia 20261221 (Mekong Memo Cambodia Weekly)",
+   "org": "The Mekong Memo",
+   "org_type": "Media",
+   "date": "2026-12-21",
+   "shocks": [
+    "Thai border closure",
+    "US tariffs / trade",
+    "Macro / fiscal"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "media-local",
+   "category": "Media reports",
+   "summary": "The weekly business digest reports that Cambodia–Thailand trade is down 26.1% so far in 2026 with all land crossings still closed, that the USTR has proposed tariffs of up to 18% on Cambodian goods, and that banks want stability prioritised as bad loans rise.",
+   "url": "https://www.mekongmemo.com/p/cambodia-20261221",
+   "headline": "Cambodia–Thailand trade down 26.1% this year with all land crossings closed; US proposes tariffs up to 18%.",
+   "key_findings": [
+    "Cambodia–Thailand trade is down 26.1% year to date with all land crossings still closed: imports fell 31.4% to US$1.87 billion and exports 4.6% to US$648 million; the decline has eased from 43.5% in January.",
+    "The US Trade Representative has proposed additional tariffs of up to 18% on Cambodian imports, open to public consultation and not yet final; bilateral trade with the US rose 27.9% to US$15.15 billion through November.",
+    "Alternative sea and Laos routes for Thai trade cost more than the closed land crossings.",
+    "The Association of Banks in Cambodia wants stability prioritised over growth in 2027 as bad loans rise and credit growth slows with the property downturn."
+   ],
+   "cambodia_messages": [
+    "Higher-cost rerouting of Thai imports and tighter credit add to pressure on border-province traders and indebted rural households, while a possible new US tariff is a risk for garment-sector jobs that many poor households rely on."
+   ],
+   "statements": [
+    {
+     "text": "Cambodia–Thailand trade is down 26.1% year to date with all land crossings still closed: imports fell 31.4% to US$1.87 billion and exports 4.6% to US$648 million; the decline has eased from 43.5% in January.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "The US Trade Representative has proposed additional tariffs of up to 18% on Cambodian imports, open to public consultation and not yet final; bilateral trade with the US rose 27.9% to US$15.15 billion through November.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "Alternative sea and Laos routes for Thai trade cost more than the closed land crossings.",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    },
+    {
+     "text": "The Association of Banks in Cambodia wants stability prioritised over growth in 2027 as bad loans rise and credit growth slows with the property downturn.",
+     "kind": "finding",
+     "theme": "Households & livelihoods"
+    },
+    {
+     "text": "Higher-cost rerouting of Thai imports and tighter credit add to pressure on border-province traders and indebted rural households, while a possible new US tariff is a risk for garment-sector jobs that many poor households rely on.",
+     "kind": "message",
+     "theme": "Households & livelihoods"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-22"
+  },
+  {
+   "id": "riotimes-brent-near-90-dec21-2026",
+   "title": "Brent Hovers Near US$90 as Tanker Risk Grows",
+   "org": "The Rio Times",
+   "org_type": "Media",
+   "date": "2026-12-21",
+   "shocks": [
+    "ME crisis / fuel & fertilizer",
+    "Prices & markets"
+   ],
+   "type": "News",
+   "scope": "Global",
+   "stream": "media-global",
+   "category": "Media reports",
+   "summary": "Brent traded between US$89.87 and US$90.64 a barrel on 21 December after weekend tanker attacks widened and the Houthis hit a Saudi port.",
+   "url": "https://www.riotimesonline.com/brent-hovers-near-us90-tanker-risk-grows/",
+   "headline": "Brent holds near US$90 on 21 December as weekend tanker attacks and a Houthi strike on a Saudi port add supply risk.",
+   "key_findings": [
+    "Brent traded between US$89.87 and US$90.64 a barrel on Monday 21 December, after the 18 December settlement of US$90.02 for February delivery.",
+    "Attacks on tankers widened over the weekend of 19–20 December and the Houthis struck a Saudi port."
+   ],
+   "cambodia_messages": [
+    "Crude holding near US$90 keeps upward pressure on diesel, which in Cambodia remained well above its pre-war level in December."
+   ],
+   "statements": [
+    {
+     "text": "Brent traded between US$89.87 and US$90.64 a barrel on Monday 21 December, after the 18 December settlement of US$90.02 for February delivery.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "Attacks on tankers widened over the weekend of 19–20 December and the Houthis struck a Saudi port.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "Crude holding near US$90 keeps upward pressure on diesel, which in Cambodia remained well above its pre-war level in December.",
+     "kind": "message",
+     "theme": "Food prices & markets"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-22"
+  },
+  {
+   "id": "akp-mowram-dry-weather-dec21-23-2026",
+   "title": "Cambodia to Experience Dry Weather with Temperatures Falling to 20 Degrees Celsius from Dec. 21-23",
+   "org": "Ministry of Water Resources and Meteorology (MOWRAM)",
+   "org_type": "Government",
+   "date": "2026-12-21",
+   "shocks": [
+    "El Niño / drought"
+   ],
+   "type": "Government action",
+   "scope": "Cambodia",
+   "stream": "government",
+   "category": "Royal Government of Cambodia",
+   "speaker": "",
+   "reported_by": "Agence Kampuchea Presse (AKP)",
+   "summary": "MOWRAM forecasts dry weather nationwide from 21 to 23 December with no rainfall, plains temperatures of 21–33°C and highland lows of 20°C under the northeast monsoon.",
+   "url": "https://www.akp.gov.kh/post/detail/390164",
+   "headline": "MOWRAM forecasts no rain anywhere in Cambodia for 21–23 December, extending the dry spell on dry-season crops.",
+   "key_findings": [
+    "No rainfall is forecast nationwide from 21 to 23 December 2026.",
+    "Plains are expected to see minimum temperatures averaging 21°C and maximums of 33°C, with highland lows of 20°C and northeasterly winds of about 3 m/s."
+   ],
+   "cambodia_messages": [
+    "A continued rainless spell keeps dry-season rice fully dependent on stored and pumped water, adding to the irrigation stress already reported in Banteay Meanchey."
+   ],
+   "statements": [
+    {
+     "text": "No rainfall is forecast nationwide from 21 to 23 December 2026.",
+     "kind": "finding",
+     "theme": "Climate & water"
+    },
+    {
+     "text": "Plains are expected to see minimum temperatures averaging 21°C and maximums of 33°C, with highland lows of 20°C and northeasterly winds of about 3 m/s.",
+     "kind": "finding",
+     "theme": "Climate & water"
+    },
+    {
+     "text": "A continued rainless spell keeps dry-season rice fully dependent on stored and pumped water, adding to the irrigation stress already reported in Banteay Meanchey.",
+     "kind": "message",
+     "theme": "Agriculture & fisheries"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-22"
+  },
+  {
+   "id": "kt-how-long-can-communities-cope-with-the-economic-impact-of-cambodia-thailand-border-closure",
+   "title": "How long can communities cope with the economic impact of Cambodia-Thailand border closure?",
+   "org": "Khmer Times",
+   "org_type": "Media",
+   "date": "2026-12-21",
+   "shocks": [
+    "Thai border closure"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "media-local",
+   "category": "Media reports",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date approximate, estimated from the outlet's article sequence.",
+   "url": "https://www.khmertimeskh.com/502076133/how-long-can-communities-cope-with-the-economic-impact-of-cambodia-thailand-border-closure",
+   "headline": "How long can communities cope with the economic impact of Cambodia-Thailand border closure?",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: How long can communities cope with the economic impact of Cambodia-Thailand border closure?",
+     "kind": "finding",
+     "theme": "Households & livelihoods"
+    }
+   ],
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-22"
+  },
+  {
+   "id": "kt-rcep-boosts-cambodias-farm-exports",
+   "title": "RCEP boosts Cambodia's farm exports",
+   "org": "Khmer Times",
+   "org_type": "Media",
+   "date": "2026-12-21",
+   "shocks": [
+    "US tariffs / trade"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "media-local",
+   "category": "Media reports",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date approximate, estimated from the outlet's article sequence.",
+   "url": "https://khmertimeskh.com/502076358/rcep-boosts-cambodias-farm-exports",
+   "headline": "RCEP boosts Cambodia's farm exports",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: RCEP boosts Cambodia's farm exports",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    }
+   ],
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-22"
+  },
   {
    "id": "kt-dry-warm-weekend-forecast-for-cambodia",
    "title": "Dry, warm weekend forecast for Cambodia",
@@ -404,6 +606,106 @@
    ]
   },
   {
+   "id": "kiripost-displaced-families-year-after-border-clashes",
+   "title": "A Year After Cambodia-Thailand Border Clashes, Displaced Families Struggle to Rebuild Their Lives",
+   "org": "Kiripost",
+   "org_type": "Media",
+   "date": "2026-12-18",
+   "shocks": [
+    "Thai border closure",
+    "Remittances & migration"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "media-local",
+   "category": "Media reports",
+   "summary": "Kiripost reports from Banteay Meanchey that a year after the December 2025 clashes, commercial activity at the Boeung Trakuon border trading community has largely disappeared and thousands of displaced families face limited jobs and fears of renewed fighting.",
+   "url": "https://kiripost.com/stories/a-year-after-cambodia-thailand-border-clashes-displaced-families-struggle-to-rebuild-their-lives",
+   "headline": "Border trading communities have fallen silent; displaced families resettled with housing still lack stable incomes.",
+   "key_findings": [
+    "Commercial activity at Boeung Trakuon, once a trading hub linking Cambodian farmers, traders and workers with Thailand's Sa Kaeo province, has largely disappeared, with military personnel still stationed in the area.",
+    "A border official had told CamboJA News in June 2025 that 200–300 Cambodians normally crossed at Boeung Trakuon daily, many working in agriculture, construction and services in Thailand.",
+    "A new settlement provides housing and basic services, but residents used to earning from cross-border commerce struggle to find stable employment."
+   ],
+   "cambodia_messages": [
+    "Resettlement without livelihood support leaves displaced border households dependent on thin incomes going into an El Niño dry season; cash and income-generation support remains needed."
+   ],
+   "statements": [
+    {
+     "text": "Commercial activity at Boeung Trakuon, once a trading hub linking Cambodian farmers, traders and workers with Thailand's Sa Kaeo province, has largely disappeared, with military personnel still stationed in the area.",
+     "kind": "finding",
+     "theme": "Households & livelihoods"
+    },
+    {
+     "text": "A border official had told CamboJA News in June 2025 that 200–300 Cambodians normally crossed at Boeung Trakuon daily, many working in agriculture, construction and services in Thailand.",
+     "kind": "finding",
+     "theme": "Households & livelihoods"
+    },
+    {
+     "text": "A new settlement provides housing and basic services, but residents used to earning from cross-border commerce struggle to find stable employment.",
+     "kind": "finding",
+     "theme": "Policy & response"
+    },
+    {
+     "text": "Resettlement without livelihood support leaves displaced border households dependent on thin incomes going into an El Niño dry season; cash and income-generation support remains needed.",
+     "kind": "message",
+     "theme": "Policy & response"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-22"
+  },
+  {
+   "id": "nation-brent-week-to-dec18-2026",
+   "title": "Brent rises 6.2% in week to Dec 18 after tanker attacks",
+   "org": "The Nation (Thailand)",
+   "org_type": "Media",
+   "date": "2026-12-18",
+   "shocks": [
+    "ME crisis / fuel & fertilizer",
+    "Prices & markets"
+   ],
+   "type": "News",
+   "scope": "Global",
+   "stream": "media-global",
+   "category": "Media reports",
+   "summary": "Brent crude gained 6.2% over the week to settle at US$90.02 a barrel on 18 December, recovering from a four-month low of US$82.61 as Iranian attacks on Gulf tankers raised supply fears.",
+   "url": "https://www.nationthailand.com/news/world/40074805",
+   "headline": "Brent back at US$90 after a 6.2% weekly jump on Gulf tanker attacks, reversing mid-December lows.",
+   "key_findings": [
+    "Brent settled at US$90.02 a barrel on 18 December, up 6.2% for the week after a four-month low of US$82.61 on 15 December; WTI settled at US$81.25.",
+    "Maritime sources reported Iran struck at least eight tankers, six carrying crude, in a single 24-hour period, the highest daily tally since the war began in February.",
+    "JPMorgan said Middle East crude exports are running at 110% of pre-war levels, and traders still anticipate a 2027 surplus, capping gains."
+   ],
+   "cambodia_messages": [
+    "The rebound makes further cuts to Cambodia's 10-day retail fuel prices less likely in late December, delaying relief in transport and pumping costs for dry-season farmers."
+   ],
+   "statements": [
+    {
+     "text": "Brent settled at US$90.02 a barrel on 18 December, up 6.2% for the week after a four-month low of US$82.61 on 15 December; WTI settled at US$81.25.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "Maritime sources reported Iran struck at least eight tankers, six carrying crude, in a single 24-hour period, the highest daily tally since the war began in February.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "JPMorgan said Middle East crude exports are running at 110% of pre-war levels, and traders still anticipate a 2027 surplus, capping gains.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "The rebound makes further cuts to Cambodia's 10-day retail fuel prices less likely in late December, delaying relief in transport and pumping costs for dry-season farmers.",
+     "kind": "message",
+     "theme": "Food prices & markets"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-22"
+  },
+  {
    "id": "gov-dpm-sun-chanthol-trade-71bn-11-months-2026-12-17",
    "title": "Cambodia's trade posts strong growth despite global headwinds: deputy PM",
    "org": "Royal Government of Cambodia",
@@ -672,6 +974,113 @@
      "theme": "Food prices & markets"
     }
    ]
+  },
+  {
+   "id": "invezz-review-2026-el-nino-food-prices",
+   "title": "Review 2026: El Niño, food prices and the World Bank's commodity shock",
+   "org": "Invezz",
+   "org_type": "Media",
+   "date": "2026-12-17",
+   "shocks": [
+    "El Niño / drought",
+    "Prices & markets",
+    "ME crisis / fuel & fertilizer"
+   ],
+   "type": "News",
+   "scope": "Global",
+   "stream": "media-global",
+   "category": "Media reports",
+   "summary": "A year-end review drawing on FAO, World Bank and NOAA data finds Thai 5% broken rice averaged US$512/t in November, up 20.8% since December 2025, and notes World Bank forecasts of food prices up about 10% in 2026 and 7% in 2027.",
+   "url": "https://invezz.com/en-ae/news/2026/12/17/review-2026-el-nino-food-prices-and-the-world-banks-commodity-shock/",
+   "headline": "Thai rice up about 21% over 2026; World Bank expects food prices to rise another 7% in 2027.",
+   "key_findings": [
+    "Thai 5% broken rice averaged US$512 a tonne in November 2026, up 20.8% from US$424 in December 2025 and the highest monthly average of 2026; FAO's All Rice Price Index rose 4.8% in November.",
+    "The FAO Food Price Index averaged 132.0 in November, down 1.3% from October but 5.4% above a year earlier, after peaking at 135.3 in September.",
+    "The World Bank expects food prices to rise about 10% in 2026 and about 7% in 2027, with fertilizer prices up 14% in 2026 before returning to 2025 levels in 2027.",
+    "FAO forecasts 2026/27 world rice output at 552.7 million tonnes, 2.3% below the 2025/26 record."
+   ],
+   "cambodia_messages": [
+    "Firm regional rice prices support Cambodian exporters and paddy farmers, but continued food inflation into 2027 would erode purchasing power of poor net food buyers, including returnee and displaced households."
+   ],
+   "statements": [
+    {
+     "text": "Thai 5% broken rice averaged US$512 a tonne in November 2026, up 20.8% from US$424 in December 2025 and the highest monthly average of 2026; FAO's All Rice Price Index rose 4.8% in November.",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    },
+    {
+     "text": "The FAO Food Price Index averaged 132.0 in November, down 1.3% from October but 5.4% above a year earlier, after peaking at 135.3 in September.",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    },
+    {
+     "text": "The World Bank expects food prices to rise about 10% in 2026 and about 7% in 2027, with fertilizer prices up 14% in 2026 before returning to 2025 levels in 2027.",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    },
+    {
+     "text": "FAO forecasts 2026/27 world rice output at 552.7 million tonnes, 2.3% below the 2025/26 record.",
+     "kind": "finding",
+     "theme": "Agriculture & fisheries"
+    },
+    {
+     "text": "Firm regional rice prices support Cambodian exporters and paddy farmers, but continued food inflation into 2027 would erode purchasing power of poor net food buyers, including returnee and displaced households.",
+     "kind": "message",
+     "theme": "Households & livelihoods"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-22"
+  },
+  {
+   "id": "pna-philippines-record-rice-imports-el-nino",
+   "title": "PH eyes record 6.1-M MT rice imports amid threats of 'very strong' El Niño",
+   "org": "Philippine News Agency",
+   "org_type": "Media",
+   "date": "2026-12-17",
+   "shocks": [
+    "El Niño / drought",
+    "Prices & markets"
+   ],
+   "type": "News",
+   "scope": "Regional",
+   "stream": "media-global",
+   "category": "Media reports",
+   "summary": "The Philippine Department of Agriculture is considering a record 6.1 million tonnes of rice imports, above the 2024 record of 4.8 million tonnes, to cushion El Niño impacts into the first half of 2027.",
+   "url": "https://www.pna.gov.ph/article/ph-eyes-record-61-m-mt-rice-imports-amid-threats-of-very-strong-el-nino",
+   "headline": "Philippines, now Cambodia's top milled-rice buyer, eyes record 6.1 million tonnes of imports to cushion El Niño.",
+   "key_findings": [
+    "The Philippines is considering record rice imports of 6.1 million tonnes, above the 4.8 million tonne record of 2024, to cushion El Niño impacts until the first half of 2027.",
+    "Local palay output is expected to fall by 700,000 tonnes due to extreme heat; farmgate dry palay reached PHP21.90/kg in November, up 29.4% year on year.",
+    "Philippine rice inventory stands at 91 days, up from 60 days in December 2025."
+   ],
+   "cambodia_messages": [
+    "Sustained Philippine import demand underpins Cambodia's record milled-rice exports and paddy prices, but strong export pull during an El Niño dry season warrants monitoring of domestic rice availability and prices for poor consumers."
+   ],
+   "statements": [
+    {
+     "text": "The Philippines is considering record rice imports of 6.1 million tonnes, above the 4.8 million tonne record of 2024, to cushion El Niño impacts until the first half of 2027.",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    },
+    {
+     "text": "Local palay output is expected to fall by 700,000 tonnes due to extreme heat; farmgate dry palay reached PHP21.90/kg in November, up 29.4% year on year.",
+     "kind": "finding",
+     "theme": "Agriculture & fisheries"
+    },
+    {
+     "text": "Philippine rice inventory stands at 91 days, up from 60 days in December 2025.",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    },
+    {
+     "text": "Sustained Philippine import demand underpins Cambodia's record milled-rice exports and paddy prices, but strong export pull during an El Niño dry season warrants monitoring of domestic rice availability and prices for poor consumers.",
+     "kind": "message",
+     "theme": "Food prices & markets"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-22"
   },
   {
    "id": "gov-pm-cambodia-outlook-conference-growth-4pct-2026-12-16",
@@ -1224,6 +1633,49 @@
      "theme": "Households & livelihoods"
     }
    ]
+  },
+  {
+   "id": "laodong-mekong-delta-salinity-end-december-2026",
+   "title": "Saline intrusion in the Mekong Delta forecast to increase by the end of December",
+   "org": "Lao Dong",
+   "org_type": "Media",
+   "date": "2026-12-16",
+   "shocks": [
+    "El Niño / drought"
+   ],
+   "type": "News",
+   "scope": "Regional",
+   "stream": "media-global",
+   "category": "Media reports",
+   "summary": "Vietnamese forecasters advise Mekong Delta coastal localities to store fresh water ahead of rising saltwater intrusion from late December 2026, citing strong El Niño and above-average temperatures.",
+   "url": "https://news.laodong.vn/moi-truong/xam-nhap-man-o-dong-bang-song-cuu-long-du-bao-tang-vao-cuoi-thang-12-1817037.ldo",
+   "headline": "Downstream Mekong Delta braces for rising salinity from late December as El Niño lowers flows.",
+   "key_findings": [
+    "Saltwater intrusion in the Mekong Delta is forecast to rise from the end of December 2026; in the week of 11–17 December it was still controlled by irrigation systems.",
+    "Strong El Niño and above-average temperatures are increasing saltwater intrusion from the very start of the dry season, and localities are told to stockpile fresh water."
+   ],
+   "cambodia_messages": [
+    "Low Mekong flows that drive early salinity downstream also signal a tight dry season for Cambodian farmers and fishers along the Mekong and Bassac, reinforcing the need for water rationing and pumping plans."
+   ],
+   "statements": [
+    {
+     "text": "Saltwater intrusion in the Mekong Delta is forecast to rise from the end of December 2026; in the week of 11–17 December it was still controlled by irrigation systems.",
+     "kind": "finding",
+     "theme": "Climate & water"
+    },
+    {
+     "text": "Strong El Niño and above-average temperatures are increasing saltwater intrusion from the very start of the dry season, and localities are told to stockpile fresh water.",
+     "kind": "finding",
+     "theme": "Climate & water"
+    },
+    {
+     "text": "Low Mekong flows that drive early salinity downstream also signal a tight dry season for Cambodian farmers and fishers along the Mekong and Bassac, reinforcing the need for water rationing and pumping plans.",
+     "kind": "message",
+     "theme": "Climate & water"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-22"
   },
   {
    "id": "fao-asmc-el-nino-agricultural-clock-dec-2026",

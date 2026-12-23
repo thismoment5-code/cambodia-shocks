@@ -1,10 +1,142 @@
 {
  "meta": {
-  "last_scan": "2026-12-21T23:42:14+00:00",
-  "scan_note": "8 new items added; 2 Khmer Times / Phnom Penh Post headlines",
+  "last_scan": "2026-12-22T23:43:00+00:00",
+  "scan_note": "7 new items added; 2 Khmer Times / Phnom Penh Post headlines",
   "schema": "v2"
  },
  "items": [
+  {
+   "id": "cambodia-dispatch-inflation-fuel-riel-dec-2026",
+   "title": "Imported fuel, not a weaker riel, drove Cambodian inflation while core prices rose about 3%",
+   "org": "Cambodia Dispatch",
+   "org_type": "Media",
+   "date": "2026-12-22",
+   "shocks": [
+    "ME crisis / fuel & fertilizer",
+    "Prices & markets",
+    "Macro / fiscal"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "media-local",
+   "category": "Media reports",
+   "summary": "Explainer compiling NIS, NBC, IMF and Ministry of Commerce data on Cambodia's 2026 inflation, fuel prices and government fuel relief measures.",
+   "url": "https://cambodiadispatch.com/markets/cambodia-inflation-2026-fuel-transport-riel/",
+   "headline": "Inflation hit 5.9% in October as fuel-driven transport costs rose 11.9%; food prices up 5.7%.",
+   "key_findings": [
+    "Headline inflation reached 5.9% in October 2026, after peaking at 7.2% in May, with transport costs up 11.9% and food and non-alcoholic drinks up 5.7% year on year.",
+    "Core inflation was about 3% in August–September, indicating that imported fuel rather than a weaker riel drove price rises.",
+    "Petrol was 4,000 riels and diesel 4,550 riels a litre on 15 December; government relief includes zero fuel import duty, a 6.5-cent-per-litre subsidy and VAT cuts, costing about US$52 million a month by IMF estimate."
+   ],
+   "cambodia_messages": [
+    "Food, with a 44.8% weight in the CPI basket, rose 5.7% in October, so poor households spending most of their income on food remain squeezed even as fuel prices ease."
+   ],
+   "statements": [
+    {
+     "text": "Headline inflation reached 5.9% in October 2026, after peaking at 7.2% in May, with transport costs up 11.9% and food and non-alcoholic drinks up 5.7% year on year.",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    },
+    {
+     "text": "Core inflation was about 3% in August–September, indicating that imported fuel rather than a weaker riel drove price rises.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "Petrol was 4,000 riels and diesel 4,550 riels a litre on 15 December; government relief includes zero fuel import duty, a 6.5-cent-per-litre subsidy and VAT cuts, costing about US$52 million a month by IMF estimate.",
+     "kind": "finding",
+     "theme": "Policy & response"
+    },
+    {
+     "text": "Food, with a 44.8% weight in the CPI basket, rose 5.7% in October, so poor households spending most of their income on food remain squeezed even as fuel prices ease.",
+     "kind": "message",
+     "theme": "Households & livelihoods"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-23"
+  },
+  {
+   "id": "cambodia-dispatch-growth-forecasts-dec-2026",
+   "title": "Exports held up while softer household spending slowed Cambodia's growth to about 3.5%",
+   "org": "Cambodia Dispatch",
+   "org_type": "Media",
+   "date": "2026-12-22",
+   "shocks": [
+    "Macro / fiscal",
+    "Remittances & migration",
+    "US tariffs / trade",
+    "El Niño / drought"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "media-local",
+   "category": "Media reports",
+   "summary": "Explainer comparing IMF, World Bank, ADB, NBC, AMRO and government growth forecasts for 2026–27 and the drivers of Cambodia's slowdown, including ADB's El Niño-related 2027 downgrade.",
+   "url": "https://cambodiadispatch.com/markets/cambodia-growth-forecast-2026-2027-world-bank-imf-adb/",
+   "headline": "Exports up 18% but falling tourism, remittances and credit pushed 2026 growth down to around 3.5%.",
+   "key_findings": [
+    "2026 growth forecasts range from 3.0% (IMF) and 3.5% (World Bank) to 3.9% (ADB) and about 4% (government), down from 5.3% in 2025.",
+    "Goods exports rose 18% to US$33.38 billion in January–November 2026, but international tourist arrivals fell 42.6% in January–October.",
+    "Remittances fell 23.6% to US$2.1 billion in 2025, with transfers from Thailand down 28.4%; the World Bank puts non-performing loans at almost 10%."
+   ],
+   "cambodia_messages": [
+    "Slower growth is driven by weaker household earnings from tourism, remittances and credit, so domestic demand and household incomes, not exports, are the pressure point for vulnerable families."
+   ],
+   "statements": [
+    {
+     "text": "2026 growth forecasts range from 3.0% (IMF) and 3.5% (World Bank) to 3.9% (ADB) and about 4% (government), down from 5.3% in 2025.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "Goods exports rose 18% to US$33.38 billion in January–November 2026, but international tourist arrivals fell 42.6% in January–October.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "Remittances fell 23.6% to US$2.1 billion in 2025, with transfers from Thailand down 28.4%; the World Bank puts non-performing loans at almost 10%.",
+     "kind": "finding",
+     "theme": "Remittances & migration"
+    },
+    {
+     "text": "Slower growth is driven by weaker household earnings from tourism, remittances and credit, so domestic demand and household incomes, not exports, are the pressure point for vulnerable families.",
+     "kind": "message",
+     "theme": "Households & livelihoods"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-23"
+  },
+  {
+   "id": "kt-cdri-sees-2027-growth-slowing-to-3-2-under-el-nino",
+   "title": "CDRI sees 2027 growth slowing to 3.2% under El Niño",
+   "org": "Khmer Times",
+   "org_type": "Media",
+   "date": "2026-12-22",
+   "shocks": [
+    "El Niño / drought",
+    "Macro / fiscal"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "media-local",
+   "category": "Media reports",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date approximate, estimated from the outlet's article sequence.",
+   "url": "https://www.khmertimeskh.com/502077554/cdri-sees-2027-growth-slowing-to-3-2-under-el-nino",
+   "headline": "CDRI sees 2027 growth slowing to 3.2% under El Niño",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: CDRI sees 2027 growth slowing to 3.2% under El Niño",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    }
+   ],
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-23"
+  },
   {
    "id": "mekongmemo-cambodia-20261221",
    "title": "Cambodia 20261221 (Mekong Memo Cambodia Weekly)",
@@ -1676,6 +1808,201 @@
    ],
    "origin": "Web scan",
    "added_at": "2026-12-22"
+  },
+  {
+   "id": "cdri-coc2026-el-nino-oil-forecasts",
+   "title": "Cambodia's Economic Forecasts, El Niño and Oil Prices (Cambodia Outlook Conference 2026)",
+   "org": "Cambodia Development Resource Institute (CDRI)",
+   "org_type": "Think tank / research",
+   "date": "2026-12-16",
+   "shocks": [
+    "El Niño / drought",
+    "ME crisis / fuel & fertilizer",
+    "Prices & markets",
+    "Macro / fiscal"
+   ],
+   "type": "Presentation",
+   "scope": "Cambodia",
+   "stream": "analysis",
+   "category": "Research & think tanks",
+   "summary": "CDRI Chief Economist Matthew McCartney presented CGE-model scenarios at the Cambodia Outlook Conference 2026, quantifying how El Niño and the oil price shock transmit through farm incomes, food prices and the wider economy, with policy mitigation options.",
+   "url": "https://drive.google.com/file/d/1C7Br6gqB4dQUGw2FjbrDzyiIW5hR3Rst/view?usp=drivesdk",
+   "headline": "CDRI: El Niño could cut 2027 growth to 3.2%, with fish and vegetable prices rising 7–8%.",
+   "key_findings": [
+    "CDRI's 40-sector CGE model projects that under El Niño Cambodia's 2027 GDP growth falls from 4.7% to 3.2%, with a total output loss of about US$1.8 billion over 2026–2030 before recovery in 2028.",
+    "About two-thirds of the El Niño loss falls outside agriculture; in 2027 hotels and restaurants (−2.9%) and electricity (−2.8%) are among the hardest-hit sectors as diesel replaces hydropower.",
+    "The model projects 2027 food price rises of 8.3% for fish, 7.2% for vegetables and 1.9% for rice, with a weaker Tonle Sap flood pulse hitting fish stocks for more than one season.",
+    "In the oil-shock scenario (Gulf oil and gas prices up 50%, regional fuel and fertiliser export curbs), 2026 real GDP is 1.16% below baseline and household consumption 3.93% lower."
+   ],
+   "cambodia_messages": [
+    "El Niño mainly reaches families through food prices and lost farm and fishing income, so CDRI calls for food price monitoring, reserve releases and anticipatory transfers alongside support to farmers, fish stocks and herds.",
+    "For the oil shock CDRI recommends targeted, time-limited household transfers rather than broad fuel subsidies, and securing fertiliser before the May–June 2027 planting window."
+   ],
+   "statements": [
+    {
+     "text": "CDRI's 40-sector CGE model projects that under El Niño Cambodia's 2027 GDP growth falls from 4.7% to 3.2%, with a total output loss of about US$1.8 billion over 2026–2030 before recovery in 2028.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy",
+     "short": "El Niño cuts 2027 growth from 4.7% to 3.2%; US$1.8bn lost 2026–30."
+    },
+    {
+     "text": "About two-thirds of the El Niño loss falls outside agriculture; in 2027 hotels and restaurants (−2.9%) and electricity (−2.8%) are among the hardest-hit sectors as diesel replaces hydropower.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy",
+     "short": "Two-thirds of El Niño losses fall outside farming; hotels and electricity hit."
+    },
+    {
+     "text": "The model projects 2027 food price rises of 8.3% for fish, 7.2% for vegetables and 1.9% for rice, with a weaker Tonle Sap flood pulse hitting fish stocks for more than one season.",
+     "kind": "finding",
+     "theme": "Food prices & markets",
+     "short": "El Niño lifts 2027 fish prices 8.3%, vegetables 7.2%, rice 1.9%."
+    },
+    {
+     "text": "In the oil-shock scenario (Gulf oil and gas prices up 50%, regional fuel and fertiliser export curbs), 2026 real GDP is 1.16% below baseline and household consumption 3.93% lower.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy",
+     "short": "Oil shock leaves 2026 GDP 1.16% and consumption 3.93% below baseline."
+    },
+    {
+     "text": "El Niño mainly reaches families through food prices and lost farm and fishing income, so CDRI calls for food price monitoring, reserve releases and anticipatory transfers alongside support to farmers, fish stocks and herds.",
+     "kind": "message",
+     "theme": "Policy & response",
+     "short": "Food price monitoring, reserves and anticipatory transfers needed to protect families."
+    },
+    {
+     "text": "For the oil shock CDRI recommends targeted, time-limited household transfers rather than broad fuel subsidies, and securing fertiliser before the May–June 2027 planting window.",
+     "kind": "message",
+     "theme": "Policy & response",
+     "short": "Use targeted transfers, not fuel subsidies; secure fertiliser before May–June planting."
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-23"
+  },
+  {
+   "id": "cdri-coc2026-water-future-mekong",
+   "title": "Cambodia's Water Future in a Changing Mekong and Climate: Toward a water resilient economy (Cambodia Outlook Conference 2026)",
+   "org": "Cambodia Development Resource Institute (CDRI)",
+   "org_type": "Think tank / research",
+   "date": "2026-12-16",
+   "shocks": [
+    "El Niño / drought",
+    "Macro / fiscal"
+   ],
+   "type": "Presentation",
+   "scope": "Cambodia",
+   "stream": "analysis",
+   "category": "Research & think tanks",
+   "summary": "Presentation by Dr Mak Sithirith (CDRI Centre for Natural Resources and Environment) on water security, irrigation performance, the Tonle Sap flood pulse and governance reforms, presented at the Cambodia Outlook Conference 2026.",
+   "url": "https://drive.google.com/file/d/1P3M-fjitdcZQwgB4vJX-m0zYm4zPJAG0/view?usp=drivesdk",
+   "headline": "CDRI: Tonle Sap reverse flow down 35% and most irrigation schemes failing, leaving farms exposed to drought.",
+   "key_findings": [
+    "CDRI cites a 35% decline in the Tonle Sap reverse flow (1962–72 versus 2010–18) and notes that about three-quarters of Cambodia's water arrives across borders.",
+    "Only about 400 of more than 2,355 irrigation schemes are fully functional and around 90% fall short of design, with US$0.85 billion invested against US$2 billion needed.",
+    "CDRI modelling finds stronger water governance (allocation and fisheries rules, irrigation fees, data sharing) roughly doubles the GDP gain from 0.34% to 0.64%."
+   ],
+   "cambodia_messages": [
+    "With El Niño weakening the flood pulse, failing irrigation and a shrinking Tonle Sap reverse flow leave rice and fish-dependent households exposed; fish and stored water act as key safety nets.",
+    "CDRI proposes district-level water governance with mandates and budgets, expanding river basin plans from 8 toward 27, and protecting the Tonle Sap flood pulse."
+   ],
+   "statements": [
+    {
+     "text": "CDRI cites a 35% decline in the Tonle Sap reverse flow (1962–72 versus 2010–18) and notes that about three-quarters of Cambodia's water arrives across borders.",
+     "kind": "finding",
+     "theme": "Climate & water",
+     "short": "Tonle Sap reverse flow down 35% since the 1960s."
+    },
+    {
+     "text": "Only about 400 of more than 2,355 irrigation schemes are fully functional and around 90% fall short of design, with US$0.85 billion invested against US$2 billion needed.",
+     "kind": "finding",
+     "theme": "Agriculture & fisheries",
+     "short": "Only about 400 of 2,355+ irrigation schemes fully functional."
+    },
+    {
+     "text": "CDRI modelling finds stronger water governance (allocation and fisheries rules, irrigation fees, data sharing) roughly doubles the GDP gain from 0.34% to 0.64%.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy",
+     "short": "Better water governance doubles GDP gain from 0.34% to 0.64%."
+    },
+    {
+     "text": "With El Niño weakening the flood pulse, failing irrigation and a shrinking Tonle Sap reverse flow leave rice and fish-dependent households exposed; fish and stored water act as key safety nets.",
+     "kind": "message",
+     "theme": "Households & livelihoods",
+     "short": "Weak irrigation and flood pulse leave rice and fish households exposed."
+    },
+    {
+     "text": "CDRI proposes district-level water governance with mandates and budgets, expanding river basin plans from 8 toward 27, and protecting the Tonle Sap flood pulse.",
+     "kind": "message",
+     "theme": "Policy & response",
+     "short": "Expand river basin plans from 8 toward 27; fund district water governance."
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-23"
+  },
+  {
+   "id": "unrc-coc2026-resilient-cambodia-ldc",
+   "title": "Building a resilient Cambodia for people and society: Preparing for a smooth and sustainable LDC graduation in 2029",
+   "org": "UN Resident Coordinator in Cambodia",
+   "org_type": "UN agency",
+   "date": "2026-12-16",
+   "shocks": [
+    "El Niño / drought",
+    "Thai border closure",
+    "Remittances & migration",
+    "US tariffs / trade",
+    "Macro / fiscal"
+   ],
+   "type": "Presentation",
+   "scope": "Cambodia",
+   "stream": "analysis",
+   "category": "UN & humanitarian",
+   "summary": "Presentation by UN Resident Coordinator Vladanka Andreeva at the Cambodia Outlook Conference 2026, setting compounding fuel, border, migration and El Niño shocks against LDC graduation risks and calling for shock-responsive social protection.",
+   "url": "https://drive.google.com/file/d/14Uu6NIz-oxOfbA8JWnEfXo3CeLo0Dx_e/view?usp=drivesdk",
+   "headline": "UN: compounding shocks hit returnees and farmers first; shock-responsive social protection must be ready before 2027 El Niño.",
+   "key_findings": [
+    "The UN Resident Coordinator lists overlapping shocks facing Cambodia: tariffs and higher fuel and food prices, the border closure with close to one million returning migrant workers, and floods, drought and a likely strong El Niño in 2027.",
+    "Without mitigation, LDC graduation could cut exports by about 2.4% (around US$770 million) and cost about 165,000 jobs by 2030, nearly six in ten held by women.",
+    "Citing UNDP modelling, growth could fall to 3.7% in 2026 under a fragmented recovery but reach 6.4% by 2029 under a transformative one built on skills, agriculture, small businesses and social protection."
+   ],
+   "cambodia_messages": [
+    "Returned migrants and their families, farmers facing climate and price shocks, women garment workers and informal workers (about three in four jobs) are the groups shocks hit first.",
+    "The UN calls for shock-responsive social protection, building on IDPoor and cash transfers, with finance ready before the next shock and early warning tied to disaggregated data."
+   ],
+   "statements": [
+    {
+     "text": "The UN Resident Coordinator lists overlapping shocks facing Cambodia: tariffs and higher fuel and food prices, the border closure with close to one million returning migrant workers, and floods, drought and a likely strong El Niño in 2027.",
+     "kind": "finding",
+     "theme": "Policy & response",
+     "short": "Fuel, border, migrant returns and a strong 2027 El Niño compound."
+    },
+    {
+     "text": "Without mitigation, LDC graduation could cut exports by about 2.4% (around US$770 million) and cost about 165,000 jobs by 2030, nearly six in ten held by women.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy",
+     "short": "Graduation risks 165,000 jobs and 2.4% lower exports by 2030."
+    },
+    {
+     "text": "Citing UNDP modelling, growth could fall to 3.7% in 2026 under a fragmented recovery but reach 6.4% by 2029 under a transformative one built on skills, agriculture, small businesses and social protection.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy",
+     "short": "Growth 3.7% in 2026 if recovery fragments; 6.4% by 2029 if transformative."
+    },
+    {
+     "text": "Returned migrants and their families, farmers facing climate and price shocks, women garment workers and informal workers (about three in four jobs) are the groups shocks hit first.",
+     "kind": "message",
+     "theme": "Households & livelihoods",
+     "short": "Returnees, farmers, women workers and informal workers are hit first."
+    },
+    {
+     "text": "The UN calls for shock-responsive social protection, building on IDPoor and cash transfers, with finance ready before the next shock and early warning tied to disaggregated data.",
+     "kind": "message",
+     "theme": "Policy & response",
+     "short": "Make IDPoor and cash transfers ready to scale before next shock."
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-23"
   },
   {
    "id": "fao-asmc-el-nino-agricultural-clock-dec-2026",
@@ -18871,6 +19198,35 @@
     }
    ],
    "stream": "analysis"
+  },
+  {
+   "id": "kt-cambodia-thailand-trade-inches-back-to-life-despite-border-shutdown",
+   "title": "Cambodia-Thailand trade inches back to life despite border shutdown",
+   "org": "Khmer Times",
+   "org_type": "Media",
+   "date": "2026-08-25",
+   "shocks": [
+    "Thai border closure",
+    "US tariffs / trade"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "media-local",
+   "category": "Media reports",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date approximate, estimated from the outlet's article sequence.",
+   "url": "https://www.khmertimeskh.com/501999148/cambodia-thailand-trade-inches-back-to-life-despite-border-shutdown/",
+   "headline": "Cambodia-Thailand trade inches back to life despite border shutdown",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: Cambodia-Thailand trade inches back to life despite border shutdown",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    }
+   ],
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-23"
   },
   {
    "id": "ap-energy-prices-education-tonle-sap-aug-2026",

@@ -1,10 +1,164 @@
 {
  "meta": {
-  "last_scan": "2026-12-22T23:43:00+00:00",
-  "scan_note": "7 new items added; 2 Khmer Times / Phnom Penh Post headlines",
+  "last_scan": "2026-12-23T23:43:32+00:00",
+  "scan_note": "6 new items added; 7 Khmer Times / Phnom Penh Post headlines",
   "schema": "v2"
  },
  "items": [
+  {
+   "id": "akp-cses-2025-26-results",
+   "title": "Cambodia's Population Estimated at 17.8 Million, Survey Finds (Cambodia Socio-Economic Survey 2025-2026)",
+   "org": "Ministry of Planning (National Institute of Statistics)",
+   "org_type": "Government",
+   "date": "2026-12-23",
+   "shocks": [
+    "El Niño / drought",
+    "Floods",
+    "Macro / fiscal"
+   ],
+   "type": "Government action",
+   "scope": "Cambodia",
+   "stream": "government",
+   "category": "Royal Government of Cambodia",
+   "speaker": "",
+   "reported_by": "Agence Kampuchea Presse (AKP)",
+   "summary": "The Ministry of Planning released headline results of the 2025-2026 Cambodia Socio-Economic Survey (12,338 households interviewed, June 2025 to May 2026), covering population, labour, housing, debt and climate impacts.",
+   "url": "https://www.akp.gov.kh/post/detail/390417",
+   "headline": "National survey finds 53.6% of households lost income to climate-related disasters and 38.1% carry debt.",
+   "key_findings": [
+    "About 53.6% of households reported income declines caused by climate-related disasters in the 2025-2026 survey round.",
+    "38.1% of households reported outstanding debt; food and beverages, housing, water, electricity and fuel dominate household spending.",
+    "Agriculture accounts for 28% of employment (services 41.7%, industry 30.3%), with labour force participation at 75.4%.",
+    "Cambodia's population is estimated at about 17.8 million in roughly 4.25 million households."
+   ],
+   "cambodia_messages": [
+    "With over half of households already reporting climate-related income losses and many indebted, a severe El Niño dry season could push indebted farm households into negative coping.",
+    "The survey gives an up-to-date baseline for targeting and sizing shock-responsive cash transfers and anticipatory action."
+   ],
+   "statements": [
+    {
+     "text": "About 53.6% of households reported income declines caused by climate-related disasters in the 2025-2026 survey round.",
+     "kind": "finding",
+     "theme": "Households & livelihoods"
+    },
+    {
+     "text": "38.1% of households reported outstanding debt; food and beverages, housing, water, electricity and fuel dominate household spending.",
+     "kind": "finding",
+     "theme": "Households & livelihoods"
+    },
+    {
+     "text": "Agriculture accounts for 28% of employment (services 41.7%, industry 30.3%), with labour force participation at 75.4%.",
+     "kind": "finding",
+     "theme": "Agriculture & fisheries"
+    },
+    {
+     "text": "Cambodia's population is estimated at about 17.8 million in roughly 4.25 million households.",
+     "kind": "finding",
+     "theme": "Households & livelihoods"
+    },
+    {
+     "text": "With over half of households already reporting climate-related income losses and many indebted, a severe El Niño dry season could push indebted farm households into negative coping.",
+     "kind": "message",
+     "theme": "Households & livelihoods"
+    },
+    {
+     "text": "The survey gives an up-to-date baseline for targeting and sizing shock-responsive cash transfers and anticipatory action.",
+     "kind": "message",
+     "theme": "Policy & response"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-24"
+  },
+  {
+   "id": "akp-maff-empower-banteay-meanchey-dec2026",
+   "title": "EMPOWER Project Helps Vulnerable Families Improve Livelihoods and Build Resilience in Banteay Meanchey",
+   "org": "Ministry of Agriculture, Forestry and Fisheries (MAFF)",
+   "org_type": "Government",
+   "date": "2026-12-23",
+   "shocks": [
+    "El Niño / drought",
+    "Thai border closure"
+   ],
+   "type": "High-level remark",
+   "scope": "Cambodia",
+   "stream": "government",
+   "category": "Royal Government of Cambodia",
+   "speaker": "Dith Tina, Minister of Agriculture, Forestry and Fisheries",
+   "reported_by": "Agence Kampuchea Presse (AKP)",
+   "summary": "Visiting Banteay Meanchey on 22 December, MAFF Minister Dith Tina said the EMPOWER project is helping poor and vulnerable households build livelihoods, raise incomes and strengthen food security, and inspected irrigation with farmers.",
+   "url": "https://www.akp.gov.kh/post/detail/390371",
+   "headline": "MAFF minister promotes EMPOWER livelihood support and checks irrigation in drought-stressed Banteay Meanchey border districts.",
+   "key_findings": [
+    "EMPOWER supports vegetable growing, livestock raising and mushroom production with equipment, materials and training in Soeur, Banteay Neang and Rohal communes (Mongkol Borei and Preah Netr Preah districts).",
+    "The minister inspected irrigation systems and discussed water use and shortages with farmers in Banteay Neang commune."
+   ],
+   "cambodia_messages": [
+    "Small-scale livelihood diversification in Mongkol Borei, where emergency pumping is already protecting dry-season rice, can help border households cope with drought and lost cross-border income."
+   ],
+   "statements": [
+    {
+     "text": "EMPOWER supports vegetable growing, livestock raising and mushroom production with equipment, materials and training in Soeur, Banteay Neang and Rohal communes (Mongkol Borei and Preah Netr Preah districts).",
+     "kind": "finding",
+     "theme": "Policy & response"
+    },
+    {
+     "text": "The minister inspected irrigation systems and discussed water use and shortages with farmers in Banteay Neang commune.",
+     "kind": "finding",
+     "theme": "Climate & water"
+    },
+    {
+     "text": "Small-scale livelihood diversification in Mongkol Borei, where emergency pumping is already protecting dry-season rice, can help border households cope with drought and lost cross-border income.",
+     "kind": "message",
+     "theme": "Households & livelihoods"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-24"
+  },
+  {
+   "id": "star-nation-anutin-border-checkpoints-dec23",
+   "title": "Anutin insists Koh Kut belongs to Thailand as maritime talks with Cambodia continue",
+   "org": "The Star (The Nation / ANN)",
+   "org_type": "Media",
+   "date": "2026-12-23",
+   "shocks": [
+    "Thai border closure"
+   ],
+   "type": "News",
+   "scope": "Regional",
+   "stream": "media-global",
+   "category": "Media reports",
+   "summary": "Thai Prime Minister Anutin Charnvirakul said any reopening of Thai–Cambodian border checkpoints must follow consultation with border residents and be lasting, and that no special reopening arrangements are under consideration.",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/23/anutin-insists-koh-kut-belongs-to-thailand-as-maritime-talks-with-cambodia-continue",
+   "headline": "Thai PM signals no near-term reopening of Cambodian border checkpoints; border trade worth nearly THB100bn a year remains at zero.",
+   "key_findings": [
+    "Thai–Cambodian border trade, previously worth nearly THB100bn a year, has fallen to zero since the closures, according to Anutin.",
+    "Thailand is not considering special arrangements to reopen checkpoints, says reopening must follow consultation with border residents, and will speed up the search for alternative export markets."
+   ],
+   "cambodia_messages": [
+    "With no reopening in sight, border-province households and returnees keep losing cross-border jobs and trade income into the El Niño dry season."
+   ],
+   "statements": [
+    {
+     "text": "Thai–Cambodian border trade, previously worth nearly THB100bn a year, has fallen to zero since the closures, according to Anutin.",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    },
+    {
+     "text": "Thailand is not considering special arrangements to reopen checkpoints, says reopening must follow consultation with border residents, and will speed up the search for alternative export markets.",
+     "kind": "finding",
+     "theme": "Policy & response"
+    },
+    {
+     "text": "With no reopening in sight, border-province households and returnees keep losing cross-border jobs and trade income into the El Niño dry season.",
+     "kind": "message",
+     "theme": "Households & livelihoods"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-24"
+  },
   {
    "id": "cambodia-dispatch-inflation-fuel-riel-dec-2026",
    "title": "Imported fuel, not a weaker riel, drove Cambodian inflation while core prices rose about 3%",
@@ -136,6 +290,55 @@
    ],
    "origin": "Headline monitoring",
    "added_at": "2026-12-23"
+  },
+  {
+   "id": "cambodia-daily-us-tariffs-section-301-dec2026",
+   "title": "Cambodia faces prospect of higher US tariffs over trade practices",
+   "org": "The Cambodia Daily",
+   "org_type": "Media",
+   "date": "2026-12-22",
+   "shocks": [
+    "US tariffs / trade"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "media-local",
+   "category": "Media reports",
+   "summary": "The Cambodia Daily reports that Washington is weighing tariffs of 18% or 25% on Cambodian goods in early 2027 if talks under a Section 301 investigation fail, citing five USTR concerns.",
+   "url": "https://english.cambodiadaily.com/2026/12/22/cambodia-faces-prospect-of-higher-us-tariffs-over-trade-practices/",
+   "headline": "US weighs 18% or 25% tariffs on Cambodian goods from early 2027 if Section 301 talks fail.",
+   "key_findings": [
+    "The US is considering import tariffs of 18% or 25% on Cambodia in early 2027 if negotiations under the Section 301 investigation do not resolve its concerns.",
+    "USTR concerns include Cambodia serving as a route for Chinese goods such as solar panels, clothing and tyres, export-oriented investment incentives and weak labour enforcement.",
+    "Cambodia exports more than $12bn a year to the US while importing under $400m of American goods."
+   ],
+   "cambodia_messages": [
+    "Higher tariffs could cut factory orders and jobs, removing a key income source for households already hit by lost remittances and drought."
+   ],
+   "statements": [
+    {
+     "text": "The US is considering import tariffs of 18% or 25% on Cambodia in early 2027 if negotiations under the Section 301 investigation do not resolve its concerns.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "USTR concerns include Cambodia serving as a route for Chinese goods such as solar panels, clothing and tyres, export-oriented investment incentives and weak labour enforcement.",
+     "kind": "finding",
+     "theme": "Policy & response"
+    },
+    {
+     "text": "Cambodia exports more than $12bn a year to the US while importing under $400m of American goods.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "Higher tariffs could cut factory orders and jobs, removing a key income source for households already hit by lost remittances and drought.",
+     "kind": "message",
+     "theme": "Households & livelihoods"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-24"
   },
   {
    "id": "mekongmemo-cambodia-20261221",
@@ -338,6 +541,114 @@
    ],
    "origin": "Headline monitoring",
    "added_at": "2026-12-22"
+  },
+  {
+   "id": "cambodia-dispatch-fuel-supply-imports-dec2026",
+   "title": "Singapore and Malaysia now carry Cambodia's fuel supply, and the import bill reached $3.59bn in eleven months",
+   "org": "Cambodia Dispatch",
+   "org_type": "Media",
+   "date": "2026-12-21",
+   "shocks": [
+    "ME crisis / fuel & fertilizer",
+    "Thai border closure",
+    "Prices & markets"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "media-local",
+   "category": "Media reports",
+   "summary": "Cambodia Dispatch reviews how fuel supply shifted after the Thai halt and 2026 export curbs, the January–November import bill and Ministry of Commerce pump prices, including those in force from 21 December 2026 to 1 January 2027.",
+   "url": "https://cambodiadispatch.com/trade/cambodia-fuel-imports-supply-singapore-malaysia/",
+   "headline": "Fuel imports hit $3.59bn in eleven months; diesel still about 12% above pre-conflict pump prices.",
+   "key_findings": [
+    "Fuel imports reached $3.59bn in January–November 2026, up 61%, including diesel at $1.88bn (+60%) and petrol at about $1.32bn (+75%).",
+    "From 21 December 2026 to 1 January 2027 petrol costs 3,900 riels a litre and diesel 4,300 riels, against about 3,850 riels before the Middle East conflict.",
+    "After halting Thai purchases in June 2025 and Vietnamese and Chinese export curbs in March 2026, importers turned mainly to Singapore and Malaysia; Cambodia has no refinery and under a month of stocks."
+   ],
+   "cambodia_messages": [
+    "Diesel, used for irrigation pumps, farm machinery and freight, remains costlier than before the conflict just as farmers pump water to save dry-season rice."
+   ],
+   "statements": [
+    {
+     "text": "Fuel imports reached $3.59bn in January–November 2026, up 61%, including diesel at $1.88bn (+60%) and petrol at about $1.32bn (+75%).",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "From 21 December 2026 to 1 January 2027 petrol costs 3,900 riels a litre and diesel 4,300 riels, against about 3,850 riels before the Middle East conflict.",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    },
+    {
+     "text": "After halting Thai purchases in June 2025 and Vietnamese and Chinese export curbs in March 2026, importers turned mainly to Singapore and Malaysia; Cambodia has no refinery and under a month of stocks.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "Diesel, used for irrigation pumps, farm machinery and freight, remains costlier than before the conflict just as farmers pump water to save dry-season rice.",
+     "kind": "message",
+     "theme": "Agriculture & fisheries"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-24"
+  },
+  {
+   "id": "cambodia-dispatch-non-garment-exports-2026",
+   "title": "Exports outside garments grew about 30% in 2026, carrying Cambodia's trade past all of 2025",
+   "org": "Cambodia Dispatch",
+   "org_type": "Media",
+   "date": "2026-12-21",
+   "shocks": [
+    "US tariffs / trade",
+    "ME crisis / fuel & fertilizer",
+    "Macro / fiscal"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "media-local",
+   "category": "Media reports",
+   "summary": "Cambodia Dispatch compiles Ministry of Commerce and customs data showing January–November trade above all of 2025, led by non-garment exports, with fuel accounting for a large part of the import rise.",
+   "url": "https://cambodiadispatch.com/trade/cambodia-trade-2026-non-garment-exports/",
+   "headline": "Jan–Nov trade reached about $71bn, with non-garment exports up roughly 30% while fuel inflated imports.",
+   "key_findings": [
+    "Total trade reached about $71bn in January–November 2026, up 20.7%, already above the 2025 total of $65.25bn.",
+    "Exports were $33.38bn (+17.9%) and imports $37.68bn (+23.2%), leaving a trade deficit of about $4.3bn.",
+    "Non-garment exports rose about 30% to roughly $17.5bn, while garments, footwear and travel goods earned $15.9bn (+7.3%).",
+    "Fuel imports of $3.28bn in January–October (+62%) account for about a fifth of the rise in imports."
+   ],
+   "cambodia_messages": [
+    "Export strength cushions the macro shock, but the gains are concentrated in factory corridors and do little for drought- and border-affected rural households."
+   ],
+   "statements": [
+    {
+     "text": "Total trade reached about $71bn in January–November 2026, up 20.7%, already above the 2025 total of $65.25bn.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "Exports were $33.38bn (+17.9%) and imports $37.68bn (+23.2%), leaving a trade deficit of about $4.3bn.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "Non-garment exports rose about 30% to roughly $17.5bn, while garments, footwear and travel goods earned $15.9bn (+7.3%).",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "Fuel imports of $3.28bn in January–October (+62%) account for about a fifth of the rise in imports.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "Export strength cushions the macro shock, but the gains are concentrated in factory corridors and do little for drought- and border-affected rural households.",
+     "kind": "message",
+     "theme": "Households & livelihoods"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-24"
   },
   {
    "id": "kt-dry-warm-weekend-forecast-for-cambodia",
@@ -25370,6 +25681,208 @@
      "theme": "Energy, inputs & economy"
     }
    ]
+  },
+  {
+   "id": "ppp-us-backed-iom-initiative-seeks-to-support-border-stability-through-humanitarian-recovery",
+   "title": "US-backed IOM initiative seeks to support border stability through humanitarian recovery",
+   "org": "Phnom Penh Post",
+   "org_type": "Media",
+   "date": "",
+   "shocks": [
+    "Thai border closure",
+    "Remittances & migration"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "media-local",
+   "category": "Media reports",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Publication date not confirmed.",
+   "url": "https://phnompenhpost.com/national/us-backed-iom-initiative-seeks-to-support-border-stability-through-humanitarian-recovery/",
+   "origin": "Headline monitoring",
+   "headline": "US-backed IOM initiative seeks to support border stability through humanitarian recovery",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: US-backed IOM initiative seeks to support border stability through humanitarian recovery",
+     "kind": "finding",
+     "theme": "Policy & response"
+    }
+   ],
+   "added_at": "2026-12-24"
+  },
+  {
+   "id": "ppp-boycott-reshaping-cambodian-thai-trade-industrial-imports-outweigh-consumer-goods",
+   "title": "Boycott reshaping Cambodian–Thai trade; industrial imports outweigh consumer goods",
+   "org": "Phnom Penh Post",
+   "org_type": "Media",
+   "date": "",
+   "shocks": [
+    "Thai border closure",
+    "Prices & markets"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "media-local",
+   "category": "Media reports",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Publication date not confirmed.",
+   "url": "https://phnompenhpost.com/business/boycott-reshaping-cambodian-thai-trade-industrial-imports-outweigh-consumer-goods/",
+   "origin": "Headline monitoring",
+   "headline": "Boycott reshaping Cambodian–Thai trade; industrial imports outweigh consumer goods",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: Boycott reshaping Cambodian–Thai trade; industrial imports outweigh consumer goods",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    }
+   ],
+   "added_at": "2026-12-24"
+  },
+  {
+   "id": "ppp-ambassador-thai-border-closure-dents-cambodias-appeal-to-japanese-investors",
+   "title": "Ambassador: Thai border closure dents Cambodia’s appeal to Japanese investors",
+   "org": "Phnom Penh Post",
+   "org_type": "Media",
+   "date": "",
+   "shocks": [
+    "Thai border closure",
+    "Macro / fiscal"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "media-local",
+   "category": "Media reports",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Publication date not confirmed.",
+   "url": "https://phnompenhpost.com/business/ambassador-thai-border-closure-dents-cambodias-appeal-to-japanese-investors/",
+   "origin": "Headline monitoring",
+   "headline": "Ambassador: Thai border closure dents Cambodia’s appeal to Japanese investors",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: Ambassador: Thai border closure dents Cambodia’s appeal to Japanese investors",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    }
+   ],
+   "added_at": "2026-12-24"
+  },
+  {
+   "id": "ppp-hun-sen-cambodia-never-asked-thailand-to-reopen-border",
+   "title": "Hun Sen: Cambodia never asked Thailand to reopen border, urges public not to be misled",
+   "org": "Phnom Penh Post",
+   "org_type": "Media",
+   "date": "",
+   "shocks": [
+    "Thai border closure"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "media-local",
+   "category": "Media reports",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Publication date not confirmed.",
+   "url": "https://phnompenhpost.com/national/hun-sen-cambodia-never-asked-thailand-to-reopen-border-urges-public-not-to-be-misled/",
+   "origin": "Headline monitoring",
+   "headline": "Hun Sen: Cambodia never asked Thailand to reopen border, urges public not to be misled",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: Hun Sen: Cambodia never asked Thailand to reopen border, urges public not to be misled",
+     "kind": "finding",
+     "theme": "Policy & response"
+    }
+   ],
+   "added_at": "2026-12-24"
+  },
+  {
+   "id": "ppp-consumer-boycott-drives-40-fall-in-cambodia-thailand-trade",
+   "title": "Consumer boycott drives 40% fall in Cambodia–Thailand trade",
+   "org": "Phnom Penh Post",
+   "org_type": "Media",
+   "date": "",
+   "shocks": [
+    "Thai border closure",
+    "Prices & markets"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "media-local",
+   "category": "Media reports",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Publication date not confirmed.",
+   "url": "https://phnompenhpost.com/business/consumer-boycott-drives-40-fall-in-cambodia-thailand-trade/",
+   "origin": "Headline monitoring",
+   "headline": "Consumer boycott drives 40% fall in Cambodia–Thailand trade",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: Consumer boycott drives 40% fall in Cambodia–Thailand trade",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    }
+   ],
+   "added_at": "2026-12-24"
+  },
+  {
+   "id": "ppp-kampong-spue-noodle-factory-positions-indonesia-to-fill-gap-left-by-plunging-thai-imports",
+   "title": "Kampong Spue noodle factory positions Indonesia to fill gap left by plunging Thai imports",
+   "org": "Phnom Penh Post",
+   "org_type": "Media",
+   "date": "",
+   "shocks": [
+    "Thai border closure",
+    "Prices & markets"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "media-local",
+   "category": "Media reports",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Publication date not confirmed.",
+   "url": "https://phnompenhpost.com/national/kampong-spue-noodle-factory-positions-indonesia-to-fill-gap-left-by-plunging-thai-imports/",
+   "origin": "Headline monitoring",
+   "headline": "Kampong Spue noodle factory positions Indonesia to fill gap left by plunging Thai imports",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: Kampong Spue noodle factory positions Indonesia to fill gap left by plunging Thai imports",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    }
+   ],
+   "added_at": "2026-12-24"
+  },
+  {
+   "id": "ppp-boycott-of-thai-products-driving-steep-decline-in-bilateral-trade",
+   "title": "Boycott of Thai products driving steep decline in bilateral trade",
+   "org": "Phnom Penh Post",
+   "org_type": "Media",
+   "date": "",
+   "shocks": [
+    "Thai border closure",
+    "Prices & markets"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "media-local",
+   "category": "Media reports",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Publication date not confirmed.",
+   "url": "https://phnompenhpost.com/business/boycott-of-thai-products-driving-steep-decline-in-bilateral-trade/",
+   "origin": "Headline monitoring",
+   "headline": "Boycott of Thai products driving steep decline in bilateral trade",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: Boycott of Thai products driving steep decline in bilateral trade",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    }
+   ],
+   "added_at": "2026-12-24"
   }
  ],
  "sources": [

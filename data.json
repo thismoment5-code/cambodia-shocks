@@ -1,10 +1,104 @@
 {
  "meta": {
-  "last_scan": "2026-12-23T23:43:32+00:00",
-  "scan_note": "6 new items added; 7 Khmer Times / Phnom Penh Post headlines",
+  "last_scan": "2026-12-24T23:43:19+00:00",
+  "scan_note": "7 new items added; 2 Khmer Times / Phnom Penh Post headlines",
   "schema": "v2"
  },
  "items": [
+  {
+   "id": "cambodianess-prahok-season-fish-prices-drop",
+   "title": "Prahok Season Starts with Fish Prices Drop",
+   "org": "Cambodianess",
+   "org_type": "Media",
+   "date": "2026-12-24",
+   "shocks": [
+    "El Niño / drought",
+    "Prices & markets"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "media-local",
+   "category": "Media reports",
+   "summary": "Cambodianess reports that the prahok fish-paste season opened with lower prices for small trey riel fish, more fish but smaller sizes, and fewer buyers, while the Fisheries Administration warned of hotter conditions into 2027.",
+   "url": "https://cambodianess.com/article/prahok-season-starts-with-fish-prices-drop",
+   "headline": "Prahok fish prices fall to about 1,000–1,200 riel/kg as catches rise, but officials warn heat may shrink breeding areas.",
+   "key_findings": [
+    "Trey riel used for prahok sells for about 1,000–1,200 riel/kg this season, down from about 1,500 riel last year; fish are plentiful but smaller and one trader estimated buyers fell 10–20%.",
+    "Fisheries Administration director-general Poum Sotha said the 2026 catch rose about 10% on last year, but expects hotter conditions from late 2026 through 2027 that could leave some conservation areas shallow and threaten breeding fish."
+   ],
+   "cambodia_messages": [
+    "Cheap prahok fish now helps households stock a key protein source, but a weak 2027 flood pulse under El Niño could cut next season's catch and fishing income."
+   ],
+   "statements": [
+    {
+     "text": "Trey riel used for prahok sells for about 1,000–1,200 riel/kg this season, down from about 1,500 riel last year; fish are plentiful but smaller and one trader estimated buyers fell 10–20%.",
+     "kind": "finding",
+     "theme": "Food prices & markets"
+    },
+    {
+     "text": "Fisheries Administration director-general Poum Sotha said the 2026 catch rose about 10% on last year, but expects hotter conditions from late 2026 through 2027 that could leave some conservation areas shallow and threaten breeding fish.",
+     "kind": "finding",
+     "theme": "Agriculture & fisheries"
+    },
+    {
+     "text": "Cheap prahok fish now helps households stock a key protein source, but a weak 2027 flood pulse under El Niño could cut next season's catch and fishing income.",
+     "kind": "message",
+     "theme": "Households & livelihoods"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-25"
+  },
+  {
+   "id": "camboja-20000-displaced-tea-banh-bangkok-visit",
+   "title": "20,000 Cambodians Remain Displaced as Tea Banh's Bangkok Visit Renews Hope for Border Talks",
+   "org": "CamboJA News",
+   "org_type": "Media",
+   "date": "2026-12-24",
+   "shocks": [
+    "Thai border closure",
+    "Remittances & migration"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "media-local",
+   "category": "Media reports",
+   "summary": "CamboJA reports that about 20,000 people displaced by the 2025 Thai–Cambodian fighting still cannot return home as the ceasefire nears its first anniversary, with families relying on social assistance and aid while boundary talks remain stalled.",
+   "url": "https://cambojanews.com/20000-cambodians-remain-displaced-as-tea-banhs-bangkok-visit-renews-hope-for-border-talks/",
+   "headline": "About 20,000 border residents remain displaced a year after the ceasefire, living on aid and reduced incomes.",
+   "key_findings": [
+    "About 20,000 conflict-displaced Cambodians have still not returned home as the 27 December 2025 ceasefire nears its first anniversary; the conflict displaced nearly a million people on both sides.",
+    "Displaced vendors interviewed report incomes roughly halved, with families relying on government social assistance and humanitarian aid such as 250,000 riel and about 25 kg of rice.",
+    "Cambodia says it has sent 14 notes requesting a special Joint Boundary Commission meeting without reply; Thai PM Anutin called Tea Banh's 22 December Bangkok visit a positive signal for talks."
+   ],
+   "cambodia_messages": [
+    "Protracted displacement leaves border households dependent on aid and social transfers going into an El Niño dry season, so they should stay priority targets for assistance."
+   ],
+   "statements": [
+    {
+     "text": "About 20,000 conflict-displaced Cambodians have still not returned home as the 27 December 2025 ceasefire nears its first anniversary; the conflict displaced nearly a million people on both sides.",
+     "kind": "finding",
+     "theme": "Households & livelihoods"
+    },
+    {
+     "text": "Displaced vendors interviewed report incomes roughly halved, with families relying on government social assistance and humanitarian aid such as 250,000 riel and about 25 kg of rice.",
+     "kind": "finding",
+     "theme": "Households & livelihoods"
+    },
+    {
+     "text": "Cambodia says it has sent 14 notes requesting a special Joint Boundary Commission meeting without reply; Thai PM Anutin called Tea Banh's 22 December Bangkok visit a positive signal for talks.",
+     "kind": "finding",
+     "theme": "Policy & response"
+    },
+    {
+     "text": "Protracted displacement leaves border households dependent on aid and social transfers going into an El Niño dry season, so they should stay priority targets for assistance.",
+     "kind": "message",
+     "theme": "Policy & response"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-25"
+  },
   {
    "id": "akp-cses-2025-26-results",
    "title": "Cambodia's Population Estimated at 17.8 Million, Survey Finds (Cambodia Socio-Economic Survey 2025-2026)",
@@ -158,6 +252,49 @@
    ],
    "origin": "Web scan",
    "added_at": "2026-12-24"
+  },
+  {
+   "id": "cambodianess-factory-workers-heat-risks",
+   "title": "Cambodia's Factory Workers Face Growing Heat Health Risks as Temperatures Rise",
+   "org": "Cambodianess",
+   "org_type": "Media",
+   "date": "2026-12-23",
+   "shocks": [
+    "El Niño / drought"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "media-local",
+   "category": "Media reports",
+   "summary": "Cambodianess reports that El Niño is expected to push temperatures up through April–May 2027, raising heat-stress risks for garment, footwear and travel-goods workers, and lists workplace cooling measures.",
+   "url": "https://cambodianess.com/article/cambodias-factory-workers-face-growing-heat-health-risks-as-temperatures-rise",
+   "headline": "El Niño heat expected to rise until April–May 2027, raising health risks for Cambodia's garment and footwear workers.",
+   "key_findings": [
+    "El Niño is expected to affect Cambodia through the first half of 2027, with temperatures rising from January until April or May.",
+    "A Mekong Independent report found the heat index frequently reached dangerous levels, and a union report recorded exhaustion, headaches and fainting among garment, footwear and travel-goods workers in hot months, especially March 2026."
+   ],
+   "cambodia_messages": [
+    "Heat stress threatens the health, productivity and earnings of factory workers, many from rural households that rely on their wages, during the El Niño hot season."
+   ],
+   "statements": [
+    {
+     "text": "El Niño is expected to affect Cambodia through the first half of 2027, with temperatures rising from January until April or May.",
+     "kind": "finding",
+     "theme": "Climate & water"
+    },
+    {
+     "text": "A Mekong Independent report found the heat index frequently reached dangerous levels, and a union report recorded exhaustion, headaches and fainting among garment, footwear and travel-goods workers in hot months, especially March 2026.",
+     "kind": "finding",
+     "theme": "Households & livelihoods"
+    },
+    {
+     "text": "Heat stress threatens the health, productivity and earnings of factory workers, many from rural households that rely on their wages, during the El Niño hot season.",
+     "kind": "message",
+     "theme": "Households & livelihoods"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-25"
   },
   {
    "id": "cambodia-dispatch-inflation-fuel-riel-dec-2026",
@@ -339,6 +476,95 @@
    ],
    "origin": "Web scan",
    "added_at": "2026-12-24"
+  },
+  {
+   "id": "siem-reap-heat-warning-dec16-24-2026",
+   "title": "Siem Reap Heat Warning: Temperatures of 37 to 39°C Forecast Through December 24",
+   "org": "Siem Reap Provincial Department of Water Resources and Meteorology",
+   "org_type": "Government",
+   "date": "2026-12-22",
+   "shocks": [
+    "El Niño / drought"
+   ],
+   "type": "Government action",
+   "scope": "Cambodia",
+   "stream": "government",
+   "category": "Royal Government of Cambodia",
+   "speaker": "",
+   "reported_by": "CEO Cambodia News (Cambodia Expats Online)",
+   "summary": "Siem Reap's provincial water resources and meteorology department warned of a heat wave with maxima of 37–39°C from 16 to 24 December, in what is normally one of the coolest months, and issued health, farming and water-saving advice.",
+   "url": "https://cambodiaexpatsonline.com/post697911.html",
+   "headline": "Siem Reap warns of unusual December heat wave of 37–39°C and urges farmers and households to save water.",
+   "key_findings": [
+    "Maximum temperatures of 37–39°C were forecast in Siem Reap from 16 to 24 December 2026, matching a similar warning for Phnom Penh the previous week, although December is normally among the coolest months.",
+    "The department advised avoiding heavy outdoor work from 11 a.m. to 3 p.m., extra care for children, older people and pregnant women, watering crops early or late, shading livestock and using water sparingly."
+   ],
+   "cambodia_messages": [
+    "Out-of-season heat in the cool season raises water demand and heat stress for dry-season crops, livestock and outdoor workers before the expected February–April El Niño peak."
+   ],
+   "statements": [
+    {
+     "text": "Maximum temperatures of 37–39°C were forecast in Siem Reap from 16 to 24 December 2026, matching a similar warning for Phnom Penh the previous week, although December is normally among the coolest months.",
+     "kind": "finding",
+     "theme": "Climate & water"
+    },
+    {
+     "text": "The department advised avoiding heavy outdoor work from 11 a.m. to 3 p.m., extra care for children, older people and pregnant women, watering crops early or late, shading livestock and using water sparingly.",
+     "kind": "finding",
+     "theme": "Policy & response"
+    },
+    {
+     "text": "Out-of-season heat in the cool season raises water demand and heat stress for dry-season crops, livestock and outdoor workers before the expected February–April El Niño peak.",
+     "kind": "message",
+     "theme": "Climate & water"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-25"
+  },
+  {
+   "id": "oilprice-brent-surges-94-pre-christmas",
+   "title": "Brent Surges to $94 in Pre-Christmas Rally",
+   "org": "OilPrice.com",
+   "org_type": "Media",
+   "date": "2026-12-22",
+   "shocks": [
+    "ME crisis / fuel & fertilizer",
+    "Prices & markets"
+   ],
+   "type": "News",
+   "scope": "Global",
+   "stream": "media-global",
+   "category": "Media reports",
+   "summary": "OilPrice.com reports that Brent rose by about US$10 to US$94 a barrel in the week before Christmas on tanker strikes in Iraqi waters, Houthi attacks on Saudi export terminals and a tense US–Iran standoff.",
+   "url": "https://oilprice.com/Energy/Crude-Oil/Brent-Surges-to-94-in-Pre-Christmas-Rally.html",
+   "headline": "Brent jumps about $10 to $94 a barrel before Christmas as Gulf tanker and Saudi terminal attacks revive supply fears.",
+   "key_findings": [
+    "ICE Brent rose about US$10 to US$94 a barrel during the week before Christmas 2026.",
+    "Drivers cited include strikes on tankers in Iraqi waters, Houthi attacks on Saudi product export terminals and a US–Iran standoff; Qatar's LNG flows through Hormuz resume only occasionally."
+   ],
+   "cambodia_messages": [
+    "A renewed crude rally could reverse the recent fall in Cambodia's pump prices in January, raising transport, irrigation-pumping and food costs for households."
+   ],
+   "statements": [
+    {
+     "text": "ICE Brent rose about US$10 to US$94 a barrel during the week before Christmas 2026.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "Drivers cited include strikes on tankers in Iraqi waters, Houthi attacks on Saudi product export terminals and a US–Iran standoff; Qatar's LNG flows through Hormuz resume only occasionally.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "A renewed crude rally could reverse the recent fall in Cambodia's pump prices in January, raising transport, irrigation-pumping and food costs for households.",
+     "kind": "message",
+     "theme": "Food prices & markets"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-25"
   },
   {
    "id": "mekongmemo-cambodia-20261221",
@@ -651,6 +877,116 @@
    "added_at": "2026-12-24"
   },
   {
+   "id": "moc-fuel-prices-dec21-2026",
+   "title": "Fuel Prices: Gasoline 3,900 Riel a Liter and Diesel 4,300 Riel From December 21 to January 1",
+   "org": "Ministry of Commerce",
+   "org_type": "Government",
+   "date": "2026-12-21",
+   "shocks": [
+    "ME crisis / fuel & fertilizer",
+    "Prices & markets",
+    "Macro / fiscal"
+   ],
+   "type": "Government action",
+   "scope": "Cambodia",
+   "stream": "government",
+   "category": "Royal Government of Cambodia",
+   "speaker": "",
+   "reported_by": "CEO Cambodia News (Cambodia Expats Online)",
+   "summary": "The Ministry of Commerce set retail fuel prices for 21 December 2026 to 1 January 2027, cutting both gasoline and diesel while keeping fuel tax relief in place.",
+   "url": "https://cambodiaexpatsonline.com/post697915.html",
+   "headline": "Diesel cut to 4,300 riel and gasoline to 3,900 riel until 1 January, with fuel tax relief kept in place.",
+   "key_findings": [
+    "From 1 p.m. on 21 December 2026 to 1 January 2027, regular gasoline is set at 3,900 riel per litre (down from 4,000) and diesel at 4,300 riel (down from 4,550).",
+    "The government keeps its 6.5 US cent per litre price reduction and takes off a further 1 cent; customs duty and the additional levy on fuel stay at zero.",
+    "Excise tax is cut from 30% to 15% on gasoline and from 4% to zero on diesel; VAT falls from 10% to 4% on gasoline and to zero on diesel."
+   ],
+   "cambodia_messages": [
+    "Lower diesel eases transport, pumping and milling costs as farmers irrigate dry-season rice under El Niño, though the relief depends on costly tax cuts while Brent has rebounded."
+   ],
+   "statements": [
+    {
+     "text": "From 1 p.m. on 21 December 2026 to 1 January 2027, regular gasoline is set at 3,900 riel per litre (down from 4,000) and diesel at 4,300 riel (down from 4,550).",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "The government keeps its 6.5 US cent per litre price reduction and takes off a further 1 cent; customs duty and the additional levy on fuel stay at zero.",
+     "kind": "finding",
+     "theme": "Policy & response"
+    },
+    {
+     "text": "Excise tax is cut from 30% to 15% on gasoline and from 4% to zero on diesel; VAT falls from 10% to 4% on gasoline and to zero on diesel.",
+     "kind": "finding",
+     "theme": "Policy & response"
+    },
+    {
+     "text": "Lower diesel eases transport, pumping and milling costs as farmers irrigate dry-season rice under El Niño, though the relief depends on costly tax cuts while Brent has rebounded.",
+     "kind": "message",
+     "theme": "Energy, inputs & economy"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-25"
+  },
+  {
+   "id": "kt-preah-vihear-employment-centre-opens-for-returning-workers",
+   "title": "Preah Vihear employment centre opens for returning workers",
+   "org": "Khmer Times",
+   "org_type": "Media",
+   "date": "2026-12-21",
+   "shocks": [
+    "Thai border closure",
+    "Remittances & migration"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "media-local",
+   "category": "Media reports",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date approximate, estimated from the outlet's article sequence.",
+   "url": "https://www.khmertimeskh.com/502076159/preah-vihear-employment-centre-opens-for-returning-workers",
+   "headline": "Preah Vihear employment centre opens for returning workers",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: Preah Vihear employment centre opens for returning workers",
+     "kind": "finding",
+     "theme": "Policy & response"
+    }
+   ],
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-25"
+  },
+  {
+   "id": "kt-warm-weather-continues-during-the-cool-season",
+   "title": "Warm weather continues during the cool season",
+   "org": "Khmer Times",
+   "org_type": "Media",
+   "date": "2026-12-20",
+   "shocks": [
+    "El Niño / drought"
+   ],
+   "type": "News",
+   "scope": "Cambodia",
+   "stream": "media-local",
+   "category": "Media reports",
+   "summary": "Headline only; the outlet blocks automated reading, so findings were not extracted. Date approximate, estimated from the outlet's article sequence.",
+   "url": "https://www.khmertimeskh.com/502075897/warm-weather-continues-during-the-cool-season",
+   "headline": "Warm weather continues during the cool season",
+   "key_findings": [],
+   "cambodia_messages": [],
+   "statements": [
+    {
+     "text": "Headline only, full article not reviewed: Warm weather continues during the cool season",
+     "kind": "finding",
+     "theme": "Climate & water"
+    }
+   ],
+   "origin": "Headline monitoring",
+   "added_at": "2026-12-25"
+  },
+  {
    "id": "kt-dry-warm-weekend-forecast-for-cambodia",
    "title": "Dry, warm weekend forecast for Cambodia",
    "org": "Khmer Times",
@@ -677,6 +1013,51 @@
      "theme": "Climate & water"
     }
    ]
+  },
+  {
+   "id": "tbn-el-nino-energy-crisis-vietnam-mekong-delta-rice",
+   "title": "El Nino and Energy Crisis Threaten Vietnam's Mekong Delta Rice Crop",
+   "org": "Thailand Business News",
+   "org_type": "Media",
+   "date": "2026-12-19",
+   "shocks": [
+    "El Niño / drought",
+    "ME crisis / fuel & fertilizer",
+    "Prices & markets"
+   ],
+   "type": "News",
+   "scope": "Regional",
+   "stream": "media-global",
+   "category": "Media reports",
+   "summary": "Thailand Business News reports that El Niño, low Mekong flows and higher energy and fertilizer costs form a compound shock to Vietnam's Mekong Delta rice crop.",
+   "url": "https://www.thailand-business-news.com/news/346639-el-nino-and-energy-crisis-threaten-vietnams-mekong-delta-rice-crop",
+   "headline": "Downstream Mekong Delta faces El Niño, low flows and 30% higher fertilizer costs, putting 350,000 ha of rice at risk.",
+   "key_findings": [
+    "Official forecasts put about 350,000 ha of Mekong Delta rice, roughly 1.6 million tonnes of milled rice, at risk.",
+    "Vietnam's fertilizer costs reportedly rose about 30%, hydropower output is lower, and reduced releases from Chinese dams have left downstream reservoirs below prior-year levels."
+   ],
+   "cambodia_messages": [
+    "Cambodia shares the same low Mekong flows; a smaller Delta crop could lift demand for Cambodian paddy and raise domestic rice prices for poor net buyers."
+   ],
+   "statements": [
+    {
+     "text": "Official forecasts put about 350,000 ha of Mekong Delta rice, roughly 1.6 million tonnes of milled rice, at risk.",
+     "kind": "finding",
+     "theme": "Agriculture & fisheries"
+    },
+    {
+     "text": "Vietnam's fertilizer costs reportedly rose about 30%, hydropower output is lower, and reduced releases from Chinese dams have left downstream reservoirs below prior-year levels.",
+     "kind": "finding",
+     "theme": "Energy, inputs & economy"
+    },
+    {
+     "text": "Cambodia shares the same low Mekong flows; a smaller Delta crop could lift demand for Cambodian paddy and raise domestic rice prices for poor net buyers.",
+     "kind": "message",
+     "theme": "Food prices & markets"
+    }
+   ],
+   "origin": "Web scan",
+   "added_at": "2026-12-25"
   },
   {
    "id": "kt-fao-warns-of-2027-rainfall-deficit-as-el-nino-weakens",
